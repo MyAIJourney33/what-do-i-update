@@ -61,9 +61,36 @@
    "links": [
     "https://www.synology.com/en-global/security/advisory/Synology_SA_24_20"
    ]
+  },
+  "CVE-2026-86950": {
+   "title": "Make sure your Apple devices are up to date",
+   "why": "Apple fixed a flaw that may have been used in very targeted attacks. A booby-trapped file could run code on your iPhone, iPad or Mac. If you're on the latest version, you're already protected.",
+   "source": "Apple security notes, Sep 28, 2026",
+   "fixed": "iOS and iPadOS 26.7.1, macOS Tahoe 26.7.1, macOS Sequoia 15.8.1, or anything newer",
+   "links": [
+    "https://support.apple.com/en-us/149226",
+    "https://support.apple.com/en-us/149228",
+    "https://support.apple.com/en-us/149229"
+   ]
   }
  },
  "items": [
+  {
+   "id": "dwp-2026-11",
+   "date": "2026-11-28",
+   "title": "UK benefits office DWP confirms a cyberattack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you get UK benefits or a state pension: DWP says hackers tried to get into its systems, so it took some online services offline. It says payments continue as normal; call your usual benefit line for help. DWP never asks for personal or financial details by text or email.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Register, Nov 27, 2026; DWP statement on GOV.UK, updated Nov 28, 2026",
+   "links": [
+    "https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522",
+    "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
+   ]
+  },
   {
    "id": "pcloud-pass-2026-11",
    "date": "2026-11-28",
