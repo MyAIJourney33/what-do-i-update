@@ -85,10 +85,10 @@
    "reach": "maybe",
    "if_affected": "If you get UK benefits or a state pension: DWP says hackers tried to get into its systems, so it took some online services offline. It says payments continue as normal; call your usual benefit line for help. DWP never asks for personal or financial details by text or email.",
    "if_not": "Nothing for you to do.",
-   "source": "The Register, Nov 27, 2026; DWP statement on GOV.UK, updated Nov 28, 2026",
+   "source": "DWP statement on GOV.UK, updated Nov 28, 2026; The Register, Nov 27, 2026",
    "links": [
-    "https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522",
-    "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
+    "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+    "https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522"
    ]
   },
   {
@@ -105,6 +105,21 @@
    ],
    "reach": "maybe",
    "kind": "hack"
+  },
+  {
+   "id": "jagex-2026-11",
+   "date": "2026-11-28",
+   "title": "RuneScape maker Jagex says hackers got into its systems",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you play RuneScape: this was a hack. Jagex says emails, scrambled passwords and login-app codes may have been taken, but no payment details. Jagex says to change your password and any reused ones, and set up two-step login again.",
+   "if_not": "Nothing for you to do.",
+   "source": "Jagex (RuneScape) notice, Nov 28, 2026",
+   "links": [
+    "https://secure.runescape.com/m=news/november-28-downtime"
+   ]
   },
   {
    "id": "collegeboard-2026-11",
@@ -583,6 +598,22 @@
     "https://bleepingcomputer.com/news/microsoft/massive-microsoft-365-outage-disrupts-outlook-teams-copilot-worldwide"
    ],
    "kind": "outage"
+  },
+  {
+   "id": "expedia-2026-11",
+   "date": "2026-11-12",
+   "title": "Expedia says hackers got in through a vendor",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have an Expedia account: this was a hack. Expedia says attackers got in through an outside data company and it contained the issue. A hacker group claims it took hundreds of millions of records; Expedia hasn't said what was taken. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Skift, Nov 12, 2026",
+   "reported_by": "a travel news site",
+   "links": [
+    "https://skift.com/2026/11/12/expedia-confirms-cyberattack-through-third-party-vendor/"
+   ]
   },
   {
    "id": "holiday-scams-2026-11",
