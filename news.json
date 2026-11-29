@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -105,6 +105,22 @@
    ],
    "reach": "maybe",
    "kind": "hack"
+  },
+  {
+   "id": "collegeboard-2026-11",
+   "date": "2026-11-27",
+   "title": "College Board says hackers got into some accounts",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you or your child have a College Board account (SAT, AP, CSS Profile): this was a hack. College Board says hackers saw names and emails for a small group of users and reset some passwords. It says test scores weren't touched and to expect password reset notices.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Nov 28, 2026; College Board security update, Nov 27, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "https://newsroom.collegeboard.org/securityupdate"
+   ]
   },
   {
    "id": "airforce-cloudone-2026-11",
