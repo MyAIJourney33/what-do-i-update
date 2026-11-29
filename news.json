@@ -122,6 +122,21 @@
    ]
   },
   {
+   "id": "qdir-desktopok-2026-11",
+   "date": "2026-11-27",
+   "title": "Q-Dir and DesktopOK downloads hid remote-control malware",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "If you use Q-Dir or DesktopOK on Windows: this was a hack. Researchers at AhnLab say some recent installers and updates from the maker's own site added hidden remote-control malware. They say reinstalling may not remove it; update your antivirus and run a full scan.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Hacker News (citing AhnLab), Nov 27, 2026",
+   "links": [
+    "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html"
+   ],
+   "reach": "maybe",
+   "kind": "hack"
+  },
+  {
    "id": "collegeboard-2026-11",
    "date": "2026-11-27",
    "title": "College Board says hackers got into some accounts",
