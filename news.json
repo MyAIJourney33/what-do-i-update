@@ -107,6 +107,21 @@
    "kind": "hack"
   },
   {
+   "id": "jagex-2026-11",
+   "date": "2026-11-28",
+   "title": "RuneScape maker Jagex says hackers got into its systems",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you play RuneScape: this was a hack. Jagex says emails, scrambled passwords and login-app codes may have been taken, but no payment details. Jagex says to change your password and any reused ones, and set up two-step login again.",
+   "if_not": "Nothing for you to do.",
+   "source": "Jagex (RuneScape) notice, Nov 28, 2026",
+   "links": [
+    "https://secure.runescape.com/m=news/november-28-downtime"
+   ]
+  },
+  {
    "id": "collegeboard-2026-11",
    "date": "2026-11-27",
    "title": "College Board says hackers got into some accounts",

@@ -18,6 +18,7 @@ Data updated Nov 29, 2026.
 ## News
 
 - [pCloud says hackers hit its password manager](https://whatdoiupdate.com/news/pcloud-pass-2026-11.html): Heads up. Might affect you. Nov 28, 2026.
+- [RuneScape maker Jagex says hackers got into its systems](https://whatdoiupdate.com/news/jagex-2026-11.html): Heads up. Might affect you. Nov 28, 2026.
 - [UK benefits office DWP confirms a cyberattack](https://whatdoiupdate.com/news/dwp-2026-11.html): Heads up. Might affect you. Nov 28, 2026.
 - [Swiss agency says AI-run hacks broke into companies](https://whatdoiupdate.com/news/swiss-ai-attacks-2026-11.html): Heads up. Not home devices. Nov 27, 2026.
 - [Hong Kong's Octopus card says hackers took customer data](https://whatdoiupdate.com/news/octopus-2026-11.html): Heads up. Might affect you. Nov 27, 2026.
@@ -41,7 +42,6 @@ Data updated Nov 29, 2026.
 - [Chrome fixes a critical flaw; restart to finish](https://whatdoiupdate.com/news/chrome-158-2026-11.html): Heads up. Affects: Chrome. Nov 23, 2026.
 - [GL.iNet routers hacked through its cloud service](https://whatdoiupdate.com/news/glinet-goodcloud-2026-11.html): Heads up. Might affect you. Nov 20, 2026.
 - [FBI police database reported hacked](https://whatdoiupdate.com/news/fbi-ncic-2026-11.html): Heads up. Not home devices. Nov 20, 2026.
-- [Software checkout firm says card numbers were stolen](https://whatdoiupdate.com/news/cleverbridge-2026-11.html): Heads up. Might affect you. Nov 20, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
