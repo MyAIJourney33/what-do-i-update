@@ -323,6 +323,22 @@
    ]
   },
   {
+   "id": "mycolorado-2026-11",
+   "date": "2026-11-25",
+   "title": "Colorado says hackers accessed myColorado app documents",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use the myColorado app: this was a hack. The state says uploaded documents like passports, vehicle registrations and insurance cards were accessed for roughly 100,000 people, but not payment information. The app is offline, and the state says it will notify those affected directly.",
+   "if_not": "Nothing for you to do.",
+   "source": "SecurityWeek, Nov 27, 2026; Colorado Office of Information Technology, Nov 25, 2026",
+   "links": [
+    "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
+    "https://oit.colorado.gov/press-releases/office-of-information-technology-oit-provides-status-update-on-mycolorado"
+   ]
+  },
+  {
    "id": "bostonsci-2026-11",
    "date": "2026-11-25",
    "title": "Boston Scientific says hackers took some personal data",
@@ -475,6 +491,21 @@
     "https://cyberscoop.com/cia-odni-osint-data-breach/"
    ],
    "kind": "hack"
+  },
+  {
+   "id": "turnitin-2026-11",
+   "date": "2026-11-23",
+   "title": "Turnitin says someone got into some of its systems",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're a student or teacher who uses Turnitin: the company says it found unauthorized activity in some customer-facing systems. It hasn't said whether any data was taken, and says its systems are safe to use. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "SecurityWeek (quoting Turnitin's CEO letter of Nov 23), Nov 25, 2026",
+   "links": [
+    "https://www.securityweek.com/plagiarism-checker-turnitin-investigating-cyberattack/"
+   ]
   },
   {
    "id": "chrome-158-2026-11",
