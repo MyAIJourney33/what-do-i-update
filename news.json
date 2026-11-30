@@ -76,6 +76,53 @@
  },
  "items": [
   {
+   "id": "google-authenticator-ios-2026-11",
+   "date": "2026-11-30",
+   "title": "Google Authenticator update crashes on iPhones",
+   "kind": "outage",
+   "affects": [
+    "iphone"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "If you use Google Authenticator on iOS 27: this is a bug, not a hack. Version 5.2.2 crashes on launch, hiding your sign-in codes. BleepingComputer says don't delete the app, which can erase unsynced codes, and hold off on updating it until Google fixes it.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Nov 30, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/"
+   ]
+  },
+  {
+   "id": "giving-tuesday-scams-2026-11",
+   "date": "2026-11-30",
+   "title": "FTC warns of fake charities on Giving Tuesday",
+   "kind": "scam",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you plan to donate this season: not a hack, just scam season. The FTC says to look up a charity before giving, donate through its own website instead of a link you were sent, and skip anyone who wants only cash, gift cards, wire transfers or crypto.",
+   "if_not": "Nothing for you to do.",
+   "source": "Federal Trade Commission, Nov 30, 2026",
+   "links": [
+    "https://consumer.ftc.gov/consumer-alerts/2026/11/how-avoid-charity-scams-when-donating-giving-tuesday"
+   ]
+  },
+  {
+   "id": "dm-bazaarvoice-2026-11",
+   "date": "2026-11-29",
+   "title": "German drugstore dm says its review vendor was hacked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've ordered online from dm in Germany or elsewhere in Europe: this was a hack at Bazaarvoice, its product-review vendor. dm says first names, emails, order numbers and amounts were exposed, not passwords or payment details. It says it never asks for those by email.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Nov 30, 2026; dm newsroom, Nov 29, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+    "https://newsroom.dm.de/pressreleases/cyberangriff-auf-grossen-internationalen-dienstleister-dm-informiert-kundinnen-und-kunden-3484428"
+   ]
+  },
+  {
    "id": "pacific-blue-cross-2026-11",
    "date": "2026-11-28",
    "title": "Pacific Blue Cross says a cyber incident took it offline",
@@ -192,11 +239,12 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you or your child have a College Board account (SAT, AP, CSS Profile): this was a hack. College Board says hackers saw names and emails for a small group of users and reset some passwords. It says test scores weren't touched and to expect password reset notices.",
+   "if_affected": "If you or your child have a College Board account (SAT, AP, CSS Profile): this was a hack. College Board says hackers saw basic account info and reset some passwords, not test scores. New accounts and CSS Profile are paused for now; expect password reset notices.",
    "if_not": "Nothing for you to do.",
-   "source": "BleepingComputer, Nov 28, 2026; College Board security update, Nov 27, 2026",
+   "source": "BleepingComputer, Nov 28, 2026; PBS NewsHour (AP), Nov 30, 2026; College Board security update, Nov 27, 2026",
    "links": [
     "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "https://www.pbs.org/newshour/education/nonprofit-that-runs-sat-says-some-student-accounts-were-hacked",
     "https://newsroom.collegeboard.org/securityupdate"
    ]
   },
@@ -339,6 +387,36 @@
    ]
   },
   {
+   "id": "flightcentre-2026-11",
+   "date": "2026-11-26",
+   "title": "Flight Centre says hotel booking records were accessed",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you booked a hotel through Flight Centre, Travel Associates or Cruiseabout: this was a hack at a booking vendor. The company says most records held only names, a few had passport details or birth dates, and no card data was taken. It warns of unexpected booking messages.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Register, Nov 26, 2026; Flight Centre statement to the ASX, Nov 26, 2026",
+   "links": [
+    "https://www.theregister.com/security/2026/11/26/significant-number-of-customer-records-pwned-in-flight-centre-travel-group-breach/5312360",
+    "https://announcements.asx.com.au/asxpdf/20261126/pdf/07731r59zrz6zd.pdf"
+   ]
+  },
+  {
+   "id": "rackspace-spot-2026-11",
+   "date": "2026-11-26",
+   "title": "Rackspace shuts its Spot cloud service after a hack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "A cloud service for businesses and developers, not your devices. Nothing to update.",
+   "source": "The Register, Nov 26, 2026",
+   "links": [
+    "https://www.theregister.com/cyber-crime/2026/11/26/rackspace-pulls-plug-on-spot-cloud-service-after-security-breach/5312352"
+   ]
+  },
+  {
    "id": "mycolorado-2026-11",
    "date": "2026-11-25",
    "title": "Colorado says hackers accessed myColorado app documents",
@@ -420,13 +498,14 @@
   {
    "id": "allstate-outage-2026-11",
    "date": "2026-11-25",
-   "title": "Allstate's website and app have been down for days",
+   "title": "Allstate's website and app were down for a week",
    "affects": [],
    "verdict": "heads_up",
-   "if_affected": "If you have Allstate insurance: its website and app have been down since Nov 23. Allstate hasn't said why. It says it is still handling claims by phone and at local offices, and you won't lose coverage or pay late fees if the outage blocks a payment.",
+   "if_affected": "If you have Allstate insurance: its website and app went down Nov 23. TechCrunch says customer logins worked again on Nov 30, but Allstate still hasn't said why. It says you won't lose coverage or pay late fees, and local offices can help by phone.",
    "if_not": "Nothing for you to do.",
-   "source": "TechCrunch, Nov 25, 2026",
+   "source": "TechCrunch, Nov 30, 2026; TechCrunch, Nov 25, 2026",
    "links": [
+    "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
     "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/"
    ],
    "reach": "maybe",
@@ -462,6 +541,21 @@
    "reported_by": "a cybersecurity news site",
    "links": [
     "https://cybernews.com/security/burger-king-owner-ransomware-claims/"
+   ]
+  },
+  {
+   "id": "gatwick-autopay-2026-11",
+   "date": "2026-11-25",
+   "title": "Gatwick drop-off payment service was hacked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've used AutoPay at London Gatwick's drop-off zone: this was a hack at the supplier that runs it. Gatwick says names, contact and vehicle details and, rarely, payment records were exposed. AutoPay is off for now. It warns of messages asking for payment or bank details.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Register, Nov 25, 2026",
+   "links": [
+    "https://www.theregister.com/security/2026/11/25/gatwick-drop-off-customers-personal-data-exposed-in-supplier-breach/5312060"
    ]
   },
   {
@@ -511,15 +605,16 @@
   {
    "id": "turnitin-2026-11",
    "date": "2026-11-23",
-   "title": "Turnitin says someone got into some of its systems",
+   "title": "Turnitin says hackers may have seen names and emails",
    "kind": "hack",
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you're a student or teacher who uses Turnitin: the company says it found unauthorized activity in some customer-facing systems. It hasn't said whether any data was taken, and says its systems are safe to use. Nothing to update.",
+   "if_affected": "If you're a student or teacher who uses Turnitin: this was a hack. Turnitin says names and emails of some users may have been exposed, with no sign papers were accessed. It says its systems are safe to use and schools get details by Dec. 14. Nothing to update.",
    "if_not": "Nothing for you to do.",
-   "source": "SecurityWeek (quoting Turnitin's CEO letter of Nov 23), Nov 25, 2026",
+   "source": "BleepingComputer, Nov 30, 2026; SecurityWeek (quoting Turnitin's CEO letter of Nov 23), Nov 25, 2026",
    "links": [
+    "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
     "https://www.securityweek.com/plagiarism-checker-turnitin-investigating-cyberattack/"
    ]
   },
@@ -645,9 +740,9 @@
    "verdict": "heads_up",
    "if_affected": "If you get USDA farm payments: hackers got into a USDA payment system. Nothing to update. Check any message about your account with your local office.",
    "if_not": "Nothing for you to do.",
-   "source": "Nextgov/FCW, Nov 2026; DTN, Nov 24, 2026",
-   "reported_by": "a government tech news site",
+   "source": "SecurityWeek, Nov 27, 2026; Nextgov/FCW, Nov 2026; DTN, Nov 24, 2026",
    "links": [
+    "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
     "https://www.nextgov.com/cybersecurity/2026/11/usda-grapples-security-breach-it-staff-take-multiple-systems-offline/417350/",
     "https://www.dtnpf.com/agriculture/web/ag/columns/washington-insider/article/2026/11/24/usda-cybersecurity-incident-leaves-4"
    ],
@@ -741,6 +836,22 @@
     "https://www.mass.gov/news/outsmart-scammers-this-holiday-season"
    ],
    "kind": "scam"
+  },
+  {
+   "id": "uber-drivers-2026-11",
+   "date": "2026-11-10",
+   "title": "Uber says a vendor hack exposed drivers' license data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you drive for Uber: this was a hack at an Uber vendor. Uber is notifying drivers whose names, addresses, birth dates and license numbers were taken, nearly 150,000 people per TechCrunch, and offering free credit monitoring through Cyberscout.",
+   "if_not": "Nothing for you to do.",
+   "source": "California Attorney General breach list (Uber notice, Nov 10, 2026); TechCrunch, Nov 16, 2026",
+   "links": [
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-632751",
+    "https://techcrunch.com/2026/11/16/uber-confirms-hackers-stole-thousands-of-drivers-license-information-in-data-breach/"
+   ]
   },
   {
    "id": "freezers-2026-11",
