@@ -138,6 +138,22 @@
    ]
   },
   {
+   "id": "telegram-ios-2026-11",
+   "date": "2026-11-27",
+   "title": "Telegram warns iPhones on old iOS can be hacked by websites",
+   "affects": [
+    "iphone"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "If your iPhone isn't up to date: this is a warning, not a Telegram hack. Telegram's CEO says iPhones on older iOS are being hacked, sometimes just by opening a website; he shared no details. Telegram says to open Settings › General › Software Update and install the latest iOS.",
+   "if_not": "Nothing for you to do.",
+   "source": "Telegram (Pavel Durov's official channel), Nov 27, 2026",
+   "links": [
+    "https://t.me/durov/575"
+   ],
+   "kind": "fix"
+  },
+  {
    "id": "easydns-2026-11",
    "date": "2026-11-27",
    "title": "easyDNS says hackers took customer data",

@@ -21,6 +21,7 @@ Data updated Nov 30, 2026.
 - [Pacific Blue Cross says a cyber incident took it offline](https://whatdoiupdate.com/news/pacific-blue-cross-2026-11.html): Heads up. Might affect you. Nov 28, 2026.
 - [RuneScape maker Jagex says hackers got into its systems](https://whatdoiupdate.com/news/jagex-2026-11.html): Heads up. Might affect you. Nov 28, 2026.
 - [UK benefits office DWP confirms a cyberattack](https://whatdoiupdate.com/news/dwp-2026-11.html): Heads up. Might affect you. Nov 28, 2026.
+- [Telegram warns iPhones on old iOS can be hacked by websites](https://whatdoiupdate.com/news/telegram-ios-2026-11.html): Heads up. Affects: iPhone. Nov 27, 2026.
 - [Swiss agency says AI-run hacks broke into companies](https://whatdoiupdate.com/news/swiss-ai-attacks-2026-11.html): Heads up. Not home devices. Nov 27, 2026.
 - [Q-Dir and DesktopOK downloads hid remote-control malware](https://whatdoiupdate.com/news/qdir-desktopok-2026-11.html): Heads up. Might affect you. Nov 27, 2026.
 - [Hong Kong's Octopus card says hackers took customer data](https://whatdoiupdate.com/news/octopus-2026-11.html): Heads up. Might affect you. Nov 27, 2026.
@@ -41,7 +42,6 @@ Data updated Nov 30, 2026.
 - [Boston Scientific says hackers took some personal data](https://whatdoiupdate.com/news/bostonsci-2026-11.html): Heads up. Might affect you. Nov 25, 2026.
 - [Allstate's website and app have been down for days](https://whatdoiupdate.com/news/allstate-outage-2026-11.html): Heads up. Might affect you. Nov 25, 2026.
 - [1Password says hackers took customer names and emails](https://whatdoiupdate.com/news/1password-2026-11.html): Heads up. Affects: Password manager (1Password, Bitwarden, LastPass, iCloud Keychain). Nov 25, 2026.
-- [Unclassified CIA system reported hacked](https://whatdoiupdate.com/news/cia-odni-2026-11.html): Heads up. Not home devices. Nov 24, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
