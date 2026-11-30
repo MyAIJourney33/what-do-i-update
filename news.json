@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -76,6 +76,22 @@
  },
  "items": [
   {
+   "id": "pacific-blue-cross-2026-11",
+   "date": "2026-11-28",
+   "title": "Pacific Blue Cross says a cyber incident took it offline",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have Pacific Blue Cross benefits in B.C.: this was a cyber incident. Its website is down and it hasn't said whether data was taken. It asks members to hold claims and receipts for now, and says it never asks for passwords or banking details.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Nov 30, 2026; Pacific Blue Cross notice, Nov 28, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+    "https://www.pac.bluecross.ca/"
+   ]
+  },
+  {
    "id": "dwp-2026-11",
    "date": "2026-11-28",
    "title": "UK benefits office DWP confirms a cyberattack",
@@ -119,6 +135,22 @@
    "source": "Jagex (RuneScape) notice, Nov 28, 2026",
    "links": [
     "https://secure.runescape.com/m=news/november-28-downtime"
+   ]
+  },
+  {
+   "id": "easydns-2026-11",
+   "date": "2026-11-27",
+   "title": "easyDNS says hackers took customer data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have an easyDNS account: this was a hack. easyDNS says contact details and limited billing data were taken, but no full card numbers. It says easyMail users should change their mailbox password, and it will reset account passwords at next login. Expect phishing.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Nov 30, 2026; easyDNS notice, Nov 27, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+    "https://easydns.com/blog/2026/11/27/easydns-data-breach/"
    ]
   },
   {
@@ -225,6 +257,22 @@
    "source": "The Hacker News, Nov 27, 2026",
    "links": [
     "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html"
+   ]
+  },
+  {
+   "id": "newbalance-jp-2026-11",
+   "date": "2026-11-26",
+   "title": "New Balance Japan says a vendor hack exposed 3.7M records",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you shop at New Balance's Japan online store: this was a hack at a marketing vendor. The company says birth dates, gender and purchases were exposed, not names, cards or passwords. It's emailing those affected and says it never asks for card details or passwords.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Nov 29, 2026; New Balance Japan notice, Nov 26, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    "https://company.newbalance.jp/press/2026/p-74134"
    ]
   },
   {
