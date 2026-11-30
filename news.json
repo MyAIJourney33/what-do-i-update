@@ -394,7 +394,7 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you booked a hotel through Flight Centre, Travel Associates or Cruiseabout: this was a hack at a booking vendor. The company says most records held only names, a few had passport details or birth dates, and no card data was taken. It warns of unexpected booking messages.",
+   "if_affected": "If you booked a hotel through Flight Centre, Travel Associates or Cruiseabout: this was a hack at a booking vendor. The company says most records held only names, a few had passport details or birth dates, and it has found no access to card data. It warns of unexpected booking messages.",
    "if_not": "Nothing for you to do.",
    "source": "The Register, Nov 26, 2026; Flight Centre statement to the ASX, Nov 26, 2026",
    "links": [
