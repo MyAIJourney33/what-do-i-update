@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -76,6 +76,22 @@
  },
  "items": [
   {
+   "id": "canada-nexcol-2026-11",
+   "date": "2026-11-30",
+   "title": "Canada says AI-aided hackers got into its networks",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use Government of Canada online services: this was a hack. Canada says attackers using AI tools got into its networks and breached an export permit system. It may take some public web pages and services offline while it patches. It hasn't said whether data was taken.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Hacker News, Dec 1, 2026; Global Affairs Canada statement, Nov 30, 2026",
+   "links": [
+    "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+    "https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html"
+   ]
+  },
+  {
    "id": "google-authenticator-ios-2026-11",
    "date": "2026-11-30",
    "title": "Google Authenticator update crashes on iPhones",
@@ -104,6 +120,21 @@
    "source": "Federal Trade Commission, Nov 30, 2026",
    "links": [
     "https://consumer.ftc.gov/consumer-alerts/2026/11/how-avoid-charity-scams-when-donating-giving-tuesday"
+   ]
+  },
+  {
+   "id": "jera-2026-11",
+   "date": "2026-11-29",
+   "title": "Japan's biggest power producer JERA says data was taken",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "A Japanese power company's business data, not your devices or accounts. JERA says email addresses and business partner data may have leaked, power supply wasn't affected, and it found no card data taken. Nothing to update.",
+   "source": "SecurityWeek, Dec 1, 2026; JERA notice, Nov 30, 2026",
+   "links": [
+    "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
+    "https://www.jera.co.jp/news/notice/20261130_2616"
    ]
   },
   {
@@ -146,11 +177,12 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you get UK benefits or a state pension: DWP says hackers tried to get into its systems, so it took some online services offline. It says payments continue as normal; call your usual benefit line for help. DWP never asks for personal or financial details by text or email.",
+   "if_affected": "If you get UK benefits or a state pension: this was a cyberattack. The UK government says payments are continuing, but new claims are still disrupted, and there's no evidence yet that personal data was taken. DWP never asks for personal or financial details by text or email.",
    "if_not": "Nothing for you to do.",
-   "source": "DWP statement on GOV.UK, updated Nov 28, 2026; The Register, Nov 27, 2026",
+   "source": "DWP statement on GOV.UK, updated Nov 28, 2026; TechCrunch, Nov 30, 2026; The Register, Nov 27, 2026",
    "links": [
     "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+    "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled",
     "https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522"
    ]
   },

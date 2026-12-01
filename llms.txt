@@ -19,6 +19,8 @@ Data updated Dec 1, 2026.
 
 - [Google Authenticator update crashes on iPhones](https://whatdoiupdate.com/news/google-authenticator-ios-2026-11.html): Heads up. Affects: iPhone. Nov 30, 2026.
 - [FTC warns of fake charities on Giving Tuesday](https://whatdoiupdate.com/news/giving-tuesday-scams-2026-11.html): Heads up. Might affect you. Nov 30, 2026.
+- [Canada says AI-aided hackers got into its networks](https://whatdoiupdate.com/news/canada-nexcol-2026-11.html): Heads up. Might affect you. Nov 30, 2026.
+- [Japan's biggest power producer JERA says data was taken](https://whatdoiupdate.com/news/jera-2026-11.html): Heads up. Not home devices. Nov 29, 2026.
 - [German drugstore dm says its review vendor was hacked](https://whatdoiupdate.com/news/dm-bazaarvoice-2026-11.html): Heads up. Might affect you. Nov 29, 2026.
 - [pCloud says hackers hit its password manager](https://whatdoiupdate.com/news/pcloud-pass-2026-11.html): Heads up. Might affect you. Nov 28, 2026.
 - [Pacific Blue Cross says a cyber incident took it offline](https://whatdoiupdate.com/news/pacific-blue-cross-2026-11.html): Heads up. Might affect you. Nov 28, 2026.
@@ -40,8 +42,6 @@ Data updated Dec 1, 2026.
 - [Flight Centre says hotel booking records were accessed](https://whatdoiupdate.com/news/flightcentre-2026-11.html): Heads up. Might affect you. Nov 26, 2026.
 - [FIFA says hackers took personal and business data](https://whatdoiupdate.com/news/fifa-2026-11.html): Heads up. Might affect you. Nov 26, 2026.
 - [Todoist says hackers took some users' emails](https://whatdoiupdate.com/news/todoist-2026-11.html): Heads up. Might affect you. Nov 25, 2026.
-- [See's Candies says stolen files reached the dark web](https://whatdoiupdate.com/news/sees-2026-11.html): Heads up. Might affect you. Nov 25, 2026.
-- [Hackers claim they hit Burger King's owner](https://whatdoiupdate.com/news/rbi-claim-2026-11.html): Heads up (unconfirmed). Might affect you. Nov 25, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
