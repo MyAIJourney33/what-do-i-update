@@ -116,10 +116,10 @@
    "reach": "maybe",
    "if_affected": "If you've ordered online from dm in Germany or elsewhere in Europe: this was a hack at Bazaarvoice, its product-review vendor. dm says first names, emails, order numbers and amounts were exposed, not passwords or payment details. It says it never asks for those by email.",
    "if_not": "Nothing for you to do.",
-   "source": "BleepingComputer, Nov 30, 2026; dm newsroom, Nov 29, 2026",
+   "source": "dm newsroom, Nov 29, 2026; BleepingComputer, Nov 30, 2026",
    "links": [
-    "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-    "https://newsroom.dm.de/pressreleases/cyberangriff-auf-grossen-internationalen-dienstleister-dm-informiert-kundinnen-und-kunden-3484428"
+    "https://newsroom.dm.de/pressreleases/cyberangriff-auf-grossen-internationalen-dienstleister-dm-informiert-kundinnen-und-kunden-3484428",
+    "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/"
    ]
   },
   {
@@ -396,10 +396,10 @@
    "reach": "maybe",
    "if_affected": "If you booked a hotel through Flight Centre, Travel Associates or Cruiseabout: this was a hack at a booking vendor. The company says most records held only names, a few had passport details or birth dates, and it has found no access to card data. It warns of unexpected booking messages.",
    "if_not": "Nothing for you to do.",
-   "source": "The Register, Nov 26, 2026; Flight Centre statement to the ASX, Nov 26, 2026",
+   "source": "Flight Centre via ASX announcements, Nov 26, 2026; The Register, Nov 26, 2026",
    "links": [
-    "https://www.theregister.com/security/2026/11/26/significant-number-of-customer-records-pwned-in-flight-centre-travel-group-breach/5312360",
-    "https://announcements.asx.com.au/asxpdf/20261126/pdf/07731r59zrz6zd.pdf"
+    "https://announcements.asx.com.au/asxpdf/20261126/pdf/07731r59zrz6zd.pdf",
+    "https://www.theregister.com/security/2026/11/26/significant-number-of-customer-records-pwned-in-flight-centre-travel-group-breach/5312360"
    ]
   },
   {
