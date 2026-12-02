@@ -17,9 +17,12 @@ Data updated Dec 1, 2026.
 
 ## News
 
-- [Google Authenticator update crashes on iPhones](https://whatdoiupdate.com/news/google-authenticator-ios-2026-11.html): Heads up. Affects: iPhone. Nov 30, 2026.
+- [FBI warns of fake investors targeting startups](https://whatdoiupdate.com/news/ic3-vc-crypto-2026-12.html): Heads up. Might affect you. Dec 1, 2026.
+- [WhatsApp warns old iOS lets websites hack iPhones](https://whatdoiupdate.com/news/whatsapp-ios-2026-11.html): Heads up. Affects: iPhone. Nov 30, 2026.
+- [Wealth firm Osaic says hackers took clients' SSNs](https://whatdoiupdate.com/news/osaic-2026-11.html): Heads up. Might affect you. Nov 30, 2026.
+- [Google fixes Authenticator crash on iPhones](https://whatdoiupdate.com/news/google-authenticator-ios-2026-11.html): Heads up. Affects: iPhone. Nov 30, 2026.
 - [FTC warns of fake charities on Giving Tuesday](https://whatdoiupdate.com/news/giving-tuesday-scams-2026-11.html): Heads up. Might affect you. Nov 30, 2026.
-- [Canada says AI-aided hackers got into its networks](https://whatdoiupdate.com/news/canada-nexcol-2026-11.html): Heads up. Might affect you. Nov 30, 2026.
+- [Canada says AI-aided hackers took some government data](https://whatdoiupdate.com/news/canada-nexcol-2026-11.html): Heads up. Might affect you. Nov 30, 2026.
 - [Japan's biggest power producer JERA says data was taken](https://whatdoiupdate.com/news/jera-2026-11.html): Heads up. Not home devices. Nov 29, 2026.
 - [German drugstore dm says its review vendor was hacked](https://whatdoiupdate.com/news/dm-bazaarvoice-2026-11.html): Heads up. Might affect you. Nov 29, 2026.
 - [pCloud says hackers hit its password manager](https://whatdoiupdate.com/news/pcloud-pass-2026-11.html): Heads up. Might affect you. Nov 28, 2026.
@@ -35,13 +38,10 @@ Data updated Dec 1, 2026.
 - [College Board says hackers got into some accounts](https://whatdoiupdate.com/news/collegeboard-2026-11.html): Heads up. Might affect you. Nov 27, 2026.
 - [ChromeOS long-term version gets the Chrome flaw fix](https://whatdoiupdate.com/news/chromeos-lts-2026-11.html): Heads up. Affects: Chromebook. Nov 27, 2026.
 - [Air Force cloud system reported hacked](https://whatdoiupdate.com/news/airforce-cloudone-2026-11.html): Heads up. Might affect you. Nov 27, 2026.
+- [Car-loan credit checker 700Credit reports a hack](https://whatdoiupdate.com/news/700credit-2026-11.html): Heads up. Might affect you. Nov 27, 2026.
 - [Hackers claim they took 166M USA Today records](https://whatdoiupdate.com/news/usatoday-2026-11.html): Heads up (unconfirmed). Might affect you. Nov 26, 2026.
 - [Business software maker SAP confirms a cyberattack](https://whatdoiupdate.com/news/sap-2026-11.html): Heads up. Might affect you. Nov 26, 2026.
 - [Rackspace shuts its Spot cloud service after a hack](https://whatdoiupdate.com/news/rackspace-spot-2026-11.html): Heads up. Not home devices. Nov 26, 2026.
-- [New Balance Japan says a vendor hack exposed 3.7M records](https://whatdoiupdate.com/news/newbalance-jp-2026-11.html): Heads up. Might affect you. Nov 26, 2026.
-- [Flight Centre says hotel booking records were accessed](https://whatdoiupdate.com/news/flightcentre-2026-11.html): Heads up. Might affect you. Nov 26, 2026.
-- [FIFA says hackers took personal and business data](https://whatdoiupdate.com/news/fifa-2026-11.html): Heads up. Might affect you. Nov 26, 2026.
-- [Todoist says hackers took some users' emails](https://whatdoiupdate.com/news/todoist-2026-11.html): Heads up. Might affect you. Nov 25, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 

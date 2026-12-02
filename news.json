@@ -76,34 +76,82 @@
  },
  "items": [
   {
-   "id": "canada-nexcol-2026-11",
+   "id": "ic3-vc-crypto-2026-12",
+   "date": "2026-12-01",
+   "title": "FBI warns of fake investors targeting startups",
+   "kind": "scam",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you run a startup: this is a scam, not a hack. The FBI says crooks posing as European venture capitalists negotiate for months, then ask for proof of funds in cryptocurrency and drain the wallet. The FBI says to verify investors through third parties and be wary of anyone who only wants crypto.",
+   "if_not": "Nothing for you to do.",
+   "source": "FBI IC3 PSA I-120126-PSA, Dec 1, 2026",
+   "links": [
+    "https://www.ic3.gov/PSA/2026/PSA261201"
+   ]
+  },
+  {
+   "id": "whatsapp-ios-2026-11",
    "date": "2026-11-30",
-   "title": "Canada says AI-aided hackers got into its networks",
+   "title": "WhatsApp warns old iOS lets websites hack iPhones",
+   "kind": "fix",
+   "affects": [
+    "iphone"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "If your iPhone isn't up to date: this is a warning, not a WhatsApp hack. WhatsApp says malware is infecting iPhones on older iOS through malicious websites, and it will soon require an update to keep using the app. WhatsApp urges updating iOS: Settings › General › Software Update.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Hacker News, Dec 1, 2026",
+   "links": [
+    "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
+   ]
+  },
+  {
+   "id": "osaic-2026-11",
+   "date": "2026-11-30",
+   "title": "Wealth firm Osaic says hackers took clients' SSNs",
    "kind": "hack",
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you use Government of Canada online services: this was a hack. Canada says attackers using AI tools got into its networks and breached an export permit system. It may take some public web pages and services offline while it patches. It hasn't said whether data was taken.",
+   "if_affected": "If Osaic Wealth sends you a breach letter: this was a hack. Osaic says someone got into its systems Nov 1 to 9 and accessed names, Social Security numbers, account numbers, phone numbers and emails. It's offering free credit monitoring and says to watch your statements and credit reports.",
    "if_not": "Nothing for you to do.",
-   "source": "The Hacker News, Dec 1, 2026; Global Affairs Canada statement, Nov 30, 2026",
+   "source": "California Attorney General breach list (Osaic Wealth notice), Nov 30, 2026",
+   "links": [
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-633513"
+   ]
+  },
+  {
+   "id": "canada-nexcol-2026-11",
+   "date": "2026-11-30",
+   "title": "Canada says AI-aided hackers took some government data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you used Canada's export permit system or other federal online services: this was a hack. Prime Minister Carney says some government data was compromised and everyone affected will be contacted. Canada may take some public web pages and services offline while it patches.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Hacker News, Dec 1, 2026; Reuters (via Yahoo News), Dec 1, 2026; Global Affairs Canada statement, Nov 30, 2026",
    "links": [
     "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+    "https://www.yahoo.com/news/articles/carney-says-hackers-breached-canadian-194435868.html",
     "https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html"
    ]
   },
   {
    "id": "google-authenticator-ios-2026-11",
    "date": "2026-11-30",
-   "title": "Google Authenticator update crashes on iPhones",
+   "title": "Google fixes Authenticator crash on iPhones",
    "kind": "outage",
    "affects": [
     "iphone"
    ],
    "verdict": "heads_up",
-   "if_affected": "If you use Google Authenticator on iOS 27: this is a bug, not a hack. Version 5.2.2 crashes on launch, hiding your sign-in codes. BleepingComputer says don't delete the app, which can erase unsynced codes, and hold off on updating it until Google fixes it.",
+   "if_affected": "If you use Google Authenticator on iOS 27: this was a bug, not a hack. Version 5.2.2 crashed on launch, hiding your sign-in codes. Google says the fix is version 5.2.3 in the App Store, and your codes stay intact after updating.",
    "if_not": "Nothing for you to do.",
-   "source": "BleepingComputer, Nov 30, 2026",
+   "source": "TechCrunch, Dec 1, 2026; BleepingComputer, Nov 30, 2026",
    "links": [
+    "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
     "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/"
    ]
   },
@@ -214,6 +262,21 @@
    "source": "Jagex (RuneScape) notice, Nov 28, 2026",
    "links": [
     "https://secure.runescape.com/m=news/november-28-downtime"
+   ]
+  },
+  {
+   "id": "700credit-2026-11",
+   "date": "2026-11-27",
+   "title": "Car-loan credit checker 700Credit reports a hack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you applied for car financing at a dealership: this was a hack. 700Credit says someone got into its web app in late October; data may include names, Social Security numbers, birth dates, driver's licenses and credit reports. It will mail free credit monitoring offers and recommends a fraud alert.",
+   "if_not": "Nothing for you to do.",
+   "source": "California Attorney General breach list (700Credit notice), Nov 27, 2026",
+   "links": [
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-633471"
    ]
   },
   {
@@ -666,6 +729,21 @@
     "https://chromereleases.googleblog.com/2026/11/chrome-for-android-update_0411169060.html"
    ],
    "kind": "fix"
+  },
+  {
+   "id": "bell-canada-2026-11",
+   "date": "2026-11-20",
+   "title": "Bell Canada says hackers took business customer data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If your company buys network services from Bell: this was a hack. Bell says attackers took business contact details like names, work emails and phone numbers from an ordering system, but no passwords. Bell says customer services weren't affected and warns of people pretending to be Bell.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Nov 20, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/"
+   ]
   },
   {
    "id": "glinet-goodcloud-2026-11",
