@@ -76,6 +76,83 @@
  },
  "items": [
   {
+   "id": "lifestance-2026-12",
+   "date": "2026-12-02",
+   "title": "Therapy provider LifeStance confirms a data breach",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're a LifeStance Health patient: this was a hack. LifeStance says someone got its data through an outside vendor's site and it has no sign health records were accessed. The email some patients got overnight came from the hackers, not LifeStance.",
+   "if_not": "Nothing for you to do.",
+   "source": "TechCrunch, Dec 2, 2026",
+   "links": [
+    "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/"
+   ]
+  },
+  {
+   "id": "card-theft-2026-12",
+   "date": "2026-12-02",
+   "title": "Stolen card details from UK and EU banks found online",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have a card from a UK, Spanish, Australian or Canadian bank: this was a hack of payment processors, not the banks. Researchers found hundreds of thousands of stolen card numbers, including Barclays, Lloyds, HSBC, Revolut, Monzo, BBVA and CommBank cards. The Register notes banks usually refund fraud reported quickly.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Register (citing SOCRadar), Dec 2, 2026",
+   "links": [
+    "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012"
+   ]
+  },
+  {
+   "id": "foxconn-2026-12",
+   "date": "2026-12-02",
+   "title": "Foxconn confirms hackers broke into its servers",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you work for or applied to Foxconn: this was a hack. Foxconn says hackers got into some servers and company data appeared on the dark web; a gang claims it took employee and job applicant records. Foxconn says the servers are secured and work continues normally.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer (Foxconn statement), Dec 2, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+   ]
+  },
+  {
+   "id": "omni-insurance-2026-12",
+   "date": "2026-12-02",
+   "title": "Omni Insurance reports a breach affecting 1.49 million",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're an Omni Insurance customer: this was a hack. Omni told Oregon regulators someone got into its systems Oct 8 to 11 and 1.49 million people were affected. It hasn't said what information was involved. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "SecurityWeek, Dec 2, 2026",
+   "links": [
+    "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/"
+   ]
+  },
+  {
+   "id": "android-17-qpr2-2026-12",
+   "date": "2026-12-01",
+   "title": "Pixel's Android 17 update fixes no-tap flaws",
+   "kind": "fix",
+   "affects": [
+    "pixel"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "Google fixed serious flaws in Android 17 that could run code on your phone with no tap from you. Google says hackers aren't using them. You're protected once Settings › About phone shows a security patch level of December 1, 2026 or later; install updates when your phone offers them.",
+   "if_not": "Nothing for you to do.",
+   "source": "Android 17 QPR2 Security Release Notes (published Dec 1, 2026); The Hacker News, Dec 2, 2026",
+   "links": [
+    "https://source.android.com/docs/security/bulletin/android-17-qpr2",
+    "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
+   ]
+  },
+  {
    "id": "msstore-fake-2fa-2026-12",
    "date": "2026-12-01",
    "title": "Fake sign-in code apps on Microsoft Store hid malware",
@@ -106,6 +183,22 @@
    ]
   },
   {
+   "id": "proliance-2026-11",
+   "date": "2026-11-30",
+   "title": "Surgery group Proliance says hackers took patient data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've been a Proliance Surgeons patient: this was a hack. Proliance says files with names, birth dates, medical record numbers, diagnosis and insurance details were taken; SecurityWeek says 1.69 million people are affected. Proliance recommends reviewing your credit reports and financial accounts.",
+   "if_not": "Nothing for you to do.",
+   "source": "California Attorney General breach list (Proliance Surgeons notice), Nov 30, 2026; SecurityWeek, Dec 2, 2026",
+   "links": [
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-633493",
+    "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/"
+   ]
+  },
+  {
    "id": "whatsapp-ios-2026-11",
    "date": "2026-11-30",
    "title": "WhatsApp warns old iOS lets websites hack iPhones",
@@ -130,11 +223,12 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If Osaic Wealth sends you a breach letter: this was a hack. Osaic says someone got into its systems Nov 1 to 9 and accessed names, Social Security numbers, account numbers, phone numbers and emails. It's offering free credit monitoring and says to watch your statements and credit reports.",
+   "if_affected": "If Osaic Wealth sends you a breach letter: this was a hack. Osaic says someone got into its systems Nov 1 to 9 and accessed names, Social Security numbers, account numbers, phone numbers and emails; 3.3 million people are affected. It's offering free credit monitoring and says to watch your statements and credit reports.",
    "if_not": "Nothing for you to do.",
-   "source": "California Attorney General breach list (Osaic Wealth notice), Nov 30, 2026",
+   "source": "California Attorney General breach list (Osaic Wealth notice), Nov 30, 2026; BleepingComputer, Dec 2, 2026",
    "links": [
-    "https://oag.ca.gov/ecrime/databreach/reports/sb24-633513"
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-633513",
+    "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
    ]
   },
   {
@@ -256,10 +350,11 @@
    "title": "pCloud says hackers hit its password manager",
    "affects": [],
    "verdict": "heads_up",
-   "if_affected": "If you use pCloud Pass: pCloud says a cyberattack exposed a small number of users' emails and someone tried to log in. It says stored passwords stayed encrypted and pCloud's cloud storage wasn't affected. It warns of phishing asking for your Master Password or recovery words.",
+   "if_affected": "If you use pCloud Pass: pCloud now says attackers saw account emails and a fully encrypted copy of users' vault data, which it says can't be read without your master password. BleepingComputer advises changing your master password if you use it elsewhere.",
    "if_not": "Nothing for you to do.",
-   "source": "The Hacker News, Nov 28, 2026",
+   "source": "BleepingComputer, Dec 2, 2026; The Hacker News, Nov 28, 2026",
    "links": [
+    "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
     "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
    ],
    "reach": "maybe",
