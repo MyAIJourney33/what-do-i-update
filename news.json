@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -76,6 +76,21 @@
  },
  "items": [
   {
+   "id": "msstore-fake-2fa-2026-12",
+   "date": "2026-12-01",
+   "title": "Fake sign-in code apps on Microsoft Store hid malware",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you installed 2FA Code Engine, Velora Auth, Vespera Auth or Ascalora on Windows: this was malware. Researchers say these Microsoft Store apps hid backdoors; they're removed. BleepingComputer says to treat accounts added to those authenticators as at risk: change their passwords and re-add them in a trusted authenticator.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer (citing Palo Alto Networks Unit 42), Dec 1, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/"
+   ]
+  },
+  {
    "id": "ic3-vc-crypto-2026-12",
    "date": "2026-12-01",
    "title": "FBI warns of fake investors targeting startups",
@@ -99,10 +114,11 @@
     "iphone"
    ],
    "verdict": "heads_up",
-   "if_affected": "If your iPhone isn't up to date: this is a warning, not a WhatsApp hack. WhatsApp says malware is infecting iPhones on older iOS through malicious websites, and it will soon require an update to keep using the app. WhatsApp urges updating iOS: Settings › General › Software Update.",
+   "if_affected": "If your iPhone isn't up to date: this is a warning, not a WhatsApp hack. WhatsApp says malware is infecting iPhones on older iOS through malicious websites, and it's now signing out people on vulnerable iOS until they update. WhatsApp urges updating iOS: Settings › General › Software Update.",
    "if_not": "Nothing for you to do.",
-   "source": "The Hacker News, Dec 1, 2026",
+   "source": "BleepingComputer, Dec 2, 2026; The Hacker News, Dec 1, 2026",
    "links": [
+    "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
     "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
    ]
   },
