@@ -17,6 +17,7 @@ Data updated Dec 2, 2026.
 
 ## News
 
+- [Fake sign-in code apps on Microsoft Store hid malware](https://whatdoiupdate.com/news/msstore-fake-2fa-2026-12.html): Heads up. Might affect you. Dec 1, 2026.
 - [FBI warns of fake investors targeting startups](https://whatdoiupdate.com/news/ic3-vc-crypto-2026-12.html): Heads up. Might affect you. Dec 1, 2026.
 - [WhatsApp warns old iOS lets websites hack iPhones](https://whatdoiupdate.com/news/whatsapp-ios-2026-11.html): Heads up. Affects: iPhone. Nov 30, 2026.
 - [Wealth firm Osaic says hackers took clients' SSNs](https://whatdoiupdate.com/news/osaic-2026-11.html): Heads up. Might affect you. Nov 30, 2026.
@@ -41,7 +42,6 @@ Data updated Dec 2, 2026.
 - [Car-loan credit checker 700Credit reports a hack](https://whatdoiupdate.com/news/700credit-2026-11.html): Heads up. Might affect you. Nov 27, 2026.
 - [Hackers claim they took 166M USA Today records](https://whatdoiupdate.com/news/usatoday-2026-11.html): Heads up (unconfirmed). Might affect you. Nov 26, 2026.
 - [Business software maker SAP confirms a cyberattack](https://whatdoiupdate.com/news/sap-2026-11.html): Heads up. Might affect you. Nov 26, 2026.
-- [Rackspace shuts its Spot cloud service after a hack](https://whatdoiupdate.com/news/rackspace-spot-2026-11.html): Heads up. Not home devices. Nov 26, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
