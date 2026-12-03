@@ -17,15 +17,18 @@ Data updated Dec 3, 2026.
 
 ## News
 
+- [Accenture looks into hackers' claim of stolen client files](https://whatdoiupdate.com/news/accenture-inc-claim-2026-12.html): Heads up. Not home devices. Dec 3, 2026.
 - [Omni Insurance reports a breach affecting 1.49 million](https://whatdoiupdate.com/news/omni-insurance-2026-12.html): Heads up. Might affect you. Dec 2, 2026.
 - [Therapy provider LifeStance confirms a data breach](https://whatdoiupdate.com/news/lifestance-2026-12.html): Heads up. Might affect you. Dec 2, 2026.
 - [Foxconn confirms hackers broke into its servers](https://whatdoiupdate.com/news/foxconn-2026-12.html): Heads up. Might affect you. Dec 2, 2026.
 - [Stolen card details from UK and EU banks found online](https://whatdoiupdate.com/news/card-theft-2026-12.html): Heads up. Might affect you. Dec 2, 2026.
+- [State Bar of Texas says a course site was hacked](https://whatdoiupdate.com/news/texas-bar-2026-12.html): Heads up. Might affect you. Dec 1, 2026.
 - [Fake sign-in code apps on Microsoft Store hid malware](https://whatdoiupdate.com/news/msstore-fake-2fa-2026-12.html): Heads up. Might affect you. Dec 1, 2026.
 - [FBI warns of fake investors targeting startups](https://whatdoiupdate.com/news/ic3-vc-crypto-2026-12.html): Heads up. Might affect you. Dec 1, 2026.
 - [Pixel's Android 17 update fixes no-tap flaws](https://whatdoiupdate.com/news/android-17-qpr2-2026-12.html): Heads up. Affects: Google Pixel. Dec 1, 2026.
 - [WhatsApp warns old iOS lets websites hack iPhones](https://whatdoiupdate.com/news/whatsapp-ios-2026-11.html): Heads up. Affects: iPhone. Nov 30, 2026.
 - [Surgery group Proliance says hackers took patient data](https://whatdoiupdate.com/news/proliance-2026-11.html): Heads up. Might affect you. Nov 30, 2026.
+- [Port of Rotterdam says hackers saw staff contact details](https://whatdoiupdate.com/news/port-rotterdam-2026-11.html): Heads up. Might affect you. Nov 30, 2026.
 - [Wealth firm Osaic says hackers took clients' SSNs](https://whatdoiupdate.com/news/osaic-2026-11.html): Heads up. Might affect you. Nov 30, 2026.
 - [Google fixes Authenticator crash on iPhones](https://whatdoiupdate.com/news/google-authenticator-ios-2026-11.html): Heads up. Affects: iPhone. Nov 30, 2026.
 - [FTC warns of fake charities on Giving Tuesday](https://whatdoiupdate.com/news/giving-tuesday-scams-2026-11.html): Heads up. Might affect you. Nov 30, 2026.
@@ -39,9 +42,6 @@ Data updated Dec 3, 2026.
 - [Telegram warns iPhones on old iOS can be hacked by websites](https://whatdoiupdate.com/news/telegram-ios-2026-11.html): Heads up. Affects: iPhone. Nov 27, 2026.
 - [Swiss agency says AI-run hacks broke into companies](https://whatdoiupdate.com/news/swiss-ai-attacks-2026-11.html): Heads up. Not home devices. Nov 27, 2026.
 - [Q-Dir and DesktopOK downloads hid remote-control malware](https://whatdoiupdate.com/news/qdir-desktopok-2026-11.html): Heads up. Might affect you. Nov 27, 2026.
-- [Hong Kong's Octopus card says hackers took customer data](https://whatdoiupdate.com/news/octopus-2026-11.html): Heads up. Might affect you. Nov 27, 2026.
-- [Lloyds and Bank of Scotland apps went down in the UK](https://whatdoiupdate.com/news/lloyds-outage-2026-11.html): Heads up. Might affect you. Nov 27, 2026.
-- [easyDNS says hackers took customer data](https://whatdoiupdate.com/news/easydns-2026-11.html): Heads up. Might affect you. Nov 27, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 

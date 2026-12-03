@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -76,6 +76,20 @@
  },
  "items": [
   {
+   "id": "accenture-inc-claim-2026-12",
+   "date": "2026-12-03",
+   "title": "Accenture looks into hackers' claim of stolen client files",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "A consulting firm's work for one business client, not your devices or accounts. A ransomware group claims it took files; Accenture says it is investigating and the matter involves only one client's environment. Nothing to update.",
+   "source": "SecurityWeek (Accenture statement), Dec 3, 2026",
+   "links": [
+    "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/"
+   ]
+  },
+  {
    "id": "lifestance-2026-12",
    "date": "2026-12-02",
    "title": "Therapy provider LifeStance confirms a data breach",
@@ -136,6 +150,21 @@
    ]
   },
   {
+   "id": "texas-bar-2026-12",
+   "date": "2026-12-01",
+   "title": "State Bar of Texas says a course site was hacked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bought a course on TexasBarCLE: this was a hack. The State Bar says information on about 3,439 customers was affected and it will notify them. It took texasbar.com offline over separate suspicious activity and sees no sign attorney data was affected.",
+   "if_not": "Nothing for you to do.",
+   "source": "State Bar of Texas statement, Dec 1, 2026",
+   "links": [
+    "https://blog.texasbar.com/2026/12/articles/news/statement-regarding-state-bar-of-texas-websites/"
+   ]
+  },
+  {
    "id": "android-17-qpr2-2026-12",
    "date": "2026-12-01",
    "title": "Pixel's Android 17 update fixes no-tap flaws",
@@ -180,6 +209,22 @@
    "source": "FBI IC3 PSA I-120126-PSA, Dec 1, 2026",
    "links": [
     "https://www.ic3.gov/PSA/2026/PSA261201"
+   ]
+  },
+  {
+   "id": "port-rotterdam-2026-11",
+   "date": "2026-11-30",
+   "title": "Port of Rotterdam says hackers saw staff contact details",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you work for the Port of Rotterdam Authority: this was a hack. It says employees' names, job titles, work phone numbers and emails were accessed. It says shipping wasn't affected and it has no sign customer or supplier data was taken.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 3, 2026; Port of Rotterdam Authority statement, Nov 30, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+    "https://www.portofrotterdam.com/en/news-and-press-releases/port-rotterdam-authority-investigates-cyber-incident"
    ]
   },
   {
