@@ -150,6 +150,21 @@
    ]
   },
   {
+   "id": "texas-bar-2026-12",
+   "date": "2026-12-01",
+   "title": "State Bar of Texas says a course site was hacked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bought a course on TexasBarCLE: this was a hack. The State Bar says information on about 3,439 customers was affected and it will notify them. It took texasbar.com offline over separate suspicious activity and sees no sign attorney data was affected.",
+   "if_not": "Nothing for you to do.",
+   "source": "State Bar of Texas statement, Dec 1, 2026",
+   "links": [
+    "https://blog.texasbar.com/2026/12/articles/news/statement-regarding-state-bar-of-texas-websites/"
+   ]
+  },
+  {
    "id": "android-17-qpr2-2026-12",
    "date": "2026-12-01",
    "title": "Pixel's Android 17 update fixes no-tap flaws",
