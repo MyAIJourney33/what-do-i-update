@@ -76,6 +76,95 @@
  },
  "items": [
   {
+   "id": "doordash-2026-12",
+   "date": "2026-12-03",
+   "title": "DoorDash says hackers used AI tools to get user data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use DoorDash: this was a hack. DoorDash says attackers got mostly names, emails, phone numbers and delivery addresses, not passwords, payment cards or full bank details. It says to watch for phishing and that it will never ask for your password or sign-in codes.",
+   "if_not": "Nothing for you to do.",
+   "source": "DoorDash help center notice, Dec 3, 2026",
+   "links": [
+    "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident"
+   ]
+  },
+  {
+   "id": "ftc-home-warranty-2026-12",
+   "date": "2026-12-03",
+   "title": "FTC warns of fake home warranty letters",
+   "kind": "scam",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you own a home: not a hack, a mail scam. The FTC says letters marked \"final notice\" may falsely claim ties to your mortgage or utility company. It says to call that company at a number you know, not one on the letter.",
+   "if_not": "Nothing for you to do.",
+   "source": "Federal Trade Commission, Dec 3, 2026",
+   "links": [
+    "https://consumer.ftc.gov/consumer-alerts/2026/12/home-warranty-letter-may-not-be-what-it-seems"
+   ]
+  },
+  {
+   "id": "aba-2026-12",
+   "date": "2026-12-03",
+   "title": "American Bar Association site down after cyberattack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use the American Bar Association's website: it has been offline since Nov 24 after what the ABA calls AI-powered malicious activity. The ABA hasn't said whether any data was taken. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer (ABA statement), Dec 3, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
+   ]
+  },
+  {
+   "id": "meta-ads-fake-apps-2026-12",
+   "date": "2026-12-03",
+   "title": "Fake Meta Ads Manager iPhone apps stole Facebook logins",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you manage Facebook or Instagram ads on an iPhone: a researcher found 19 fake Ads Manager apps on the App Store that took over Facebook accounts, even with two-factor on. Apple removed them. Some showed as ads above Meta's real app.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 3, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/"
+   ]
+  },
+  {
+   "id": "bank-ssn-trackers-2026-12",
+   "date": "2026-12-03",
+   "title": "Some bank sites sent applicants' SSNs to Reddit and X",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you applied online for an account at Northwest Bank or CIT Bank: not a hack. Researchers found those sites sent applicants' details, including Social Security numbers, to ad platforms. Northwest says it paused the campaign; CIT's owner didn't comment. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "TechCrunch, Dec 3, 2026",
+   "links": [
+    "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
+   ]
+  },
+  {
+   "id": "nvidia-inc-claim-2026-12",
+   "date": "2026-12-03",
+   "title": "Ransomware group claims it stole Nvidia files",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "A chipmaker's business files, not your devices or accounts. A ransomware group claims it took 650 GB of Nvidia software and project files; The Register says it hasn't verified the claims and Nvidia didn't comment. Nothing to update.",
+   "source": "The Register, Dec 3, 2026",
+   "links": [
+    "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398"
+   ]
+  },
+  {
    "id": "accenture-inc-claim-2026-12",
    "date": "2026-12-03",
    "title": "Accenture looks into hackers' claim of stolen client files",
@@ -87,6 +176,36 @@
    "source": "SecurityWeek (Accenture statement), Dec 3, 2026",
    "links": [
     "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/"
+   ]
+  },
+  {
+   "id": "seven-eleven-2026-12",
+   "date": "2026-12-02",
+   "title": "7-Eleven says hackers reached franchise applicant files",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you applied to run a 7-Eleven franchise: this was a hack. 7-Eleven says someone got into systems holding franchisee documents in April, including names and addresses from applications. It offers 24 months of free IDX identity protection. The notice is about applicants, not store customers.",
+   "if_not": "Nothing for you to do.",
+   "source": "California Attorney General breach list (7-Eleven notice), Dec 2, 2026",
+   "links": [
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-633728"
+   ]
+  },
+  {
+   "id": "onbe-2026-12",
+   "date": "2026-12-02",
+   "title": "Prepaid card firm Onbe says logins may have been taken",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have a prepaid card from a company program run by Onbe: this was a hack. Onbe says someone may have accessed usernames, passwords and emails on one of its platforms in October. It took the platform offline and rebuilt it, and says to review your account statements.",
+   "if_not": "Nothing for you to do.",
+   "source": "California Attorney General breach list (Onbe notice), Dec 2, 2026",
+   "links": [
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-633753"
    ]
   },
   {
@@ -147,6 +266,67 @@
    "source": "SecurityWeek, Dec 2, 2026",
    "links": [
     "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/"
+   ]
+  },
+  {
+   "id": "fat-brands-2026-12",
+   "date": "2026-12-01",
+   "title": "FAT Brands reports an April hack of its network",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you get a breach letter from FAT Brands, which sold its restaurant chains in June: this was a hack. It says files were taken April 10 to 14 and told Oregon 49,424 people were affected. It offers free Kroll credit monitoring.",
+   "if_not": "Nothing for you to do.",
+   "source": "California Attorney General breach list (FAT Brands notice), Dec 1, 2026; Oregon Department of Justice breach list, Dec 1, 2026",
+   "links": [
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-633683",
+    "https://justice.oregon.gov/consumer/databreach/"
+   ]
+  },
+  {
+   "id": "2redbeans-2026-12",
+   "date": "2026-12-01",
+   "title": "Dating app 2RedBeans says 1.3M profiles were copied",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have a 2RedBeans account: this was a hack. It says profile details, photos, emails, verified phone numbers and IP addresses were copied from about 1.3 million accounts; passwords, payment details and messages weren't. It says to be careful with anyone asking you for money.",
+   "if_not": "Nothing for you to do.",
+   "source": "California Attorney General breach list (2RedBeans notice), Dec 1, 2026",
+   "links": [
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-633690"
+   ]
+  },
+  {
+   "id": "cibc-usa-2026-12",
+   "date": "2026-12-01",
+   "title": "CIBC Bank USA says ex-employee uploaded customer file",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank with CIBC Bank USA: not a hack. CIBC says a former employee uploaded a file with some customers' personal information to an outside storage site, and it was removed. CIBC sees no unusual account activity and offers two years of free Experian monitoring.",
+   "if_not": "Nothing for you to do.",
+   "source": "California Attorney General breach list (CIBC Bank USA notice), Dec 1, 2026",
+   "links": [
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-633620"
+   ]
+  },
+  {
+   "id": "csea-2026-12",
+   "date": "2026-12-01",
+   "title": "California state workers' union CSEA reports a breach",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you get a breach letter from CSEA, California's state employees' union: this was a cyber incident. CSEA says files with names, addresses and Social Security numbers may have been taken in August. It offers free LifeLock monitoring and suggests a fraud alert or credit freeze.",
+   "if_not": "Nothing for you to do.",
+   "source": "California Attorney General breach list (CSEA notice), Dec 1, 2026",
+   "links": [
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-633638"
    ]
   },
   {
@@ -284,12 +464,12 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you used Canada's export permit system or other federal online services: this was a hack. Prime Minister Carney says some government data was compromised and everyone affected will be contacted. Canada may take some public web pages and services offline while it patches.",
+   "if_affected": "If you used Canada's export permit system or other federal online services: this was a hack. Canada says about 125,000 export permit documents were affected and it notified the roughly 4,600 people and organizations involved. Some public sites and services may go offline while it patches.",
    "if_not": "Nothing for you to do.",
-   "source": "The Hacker News, Dec 1, 2026; Reuters (via Yahoo News), Dec 1, 2026; Global Affairs Canada statement, Nov 30, 2026",
+   "source": "SecurityWeek, Dec 2, 2026; The Hacker News, Dec 1, 2026; Global Affairs Canada statement, Nov 30, 2026",
    "links": [
+    "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
     "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-    "https://www.yahoo.com/news/articles/carney-says-hackers-breached-canadian-194435868.html",
     "https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html"
    ]
   },
@@ -380,13 +560,13 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you get UK benefits or a state pension: this was a cyberattack. The UK government says payments are continuing, but new claims are still disrupted, and there's no evidence yet that personal data was taken. DWP never asks for personal or financial details by text or email.",
+   "if_affected": "If you get UK benefits or a state pension: this was a cyberattack. DWP says Universal Credit is back online, other services may be patchy, and payments continue as normal. It found no evidence customer data or passwords were accessed. DWP never asks for personal details by text or email.",
    "if_not": "Nothing for you to do.",
-   "source": "DWP statement on GOV.UK, updated Nov 28, 2026; TechCrunch, Nov 30, 2026; The Register, Nov 27, 2026",
+   "source": "DWP statement on GOV.UK, updated Dec 2, 2026; The Register, Dec 3, 2026; TechCrunch, Nov 30, 2026",
    "links": [
     "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
-    "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled",
-    "https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522"
+    "https://www.theregister.com/public-sector/2026/12/03/uk-social-security-system-restores-universal-credit-but-cyberattack-recovery-drags-on/5314203",
+    "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled"
    ]
   },
   {
