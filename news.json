@@ -76,6 +76,21 @@
  },
  "items": [
   {
+   "id": "globe-and-mail-2026-12",
+   "date": "2026-12-03",
+   "title": "Globe and Mail says hackers saw subscriber contact info",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're a Globe and Mail customer: this was a hack. The Globe says someone got into an internal system on Nov 22 and saw names, emails, phone numbers and postal codes, not passwords or card details. It says to watch for phishing.",
+   "if_not": "Nothing for you to do.",
+   "source": "CBC News (Globe and Mail statement), Dec 3, 2026",
+   "links": [
+    "https://www.cbc.ca/news/business/globeandmail-hack-reader-9.7446604"
+   ]
+  },
+  {
    "id": "doordash-2026-12",
    "date": "2026-12-03",
    "title": "DoorDash says hackers used AI tools to get user data",
@@ -176,6 +191,21 @@
    "source": "SecurityWeek (Accenture statement), Dec 3, 2026",
    "links": [
     "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/"
+   ]
+  },
+  {
+   "id": "perplexity-ai-attack-2026-12",
+   "date": "2026-12-02",
+   "title": "Perplexity says it blocked an AI hacking agent",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "An attack on Perplexity's servers that failed. Perplexity says an automated AI agent probed its systems for two weeks but reached no internal services, customer data or secrets. Nothing to update.",
+   "source": "BleepingComputer, Dec 2, 2026; Perplexity report, Dec 2, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+    "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
    ]
   },
   {
@@ -503,6 +533,21 @@
    "source": "Federal Trade Commission, Nov 30, 2026",
    "links": [
     "https://consumer.ftc.gov/consumer-alerts/2026/11/how-avoid-charity-scams-when-donating-giving-tuesday"
+   ]
+  },
+  {
+   "id": "ghana-banks-2026-11",
+   "date": "2026-11-29",
+   "title": "Ghana's central bank cuts limits after bank cyberattacks",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank or use mobile money in Ghana: this was a wave of cyberattacks. The Bank of Ghana says deposits look safe but daily limits are temporarily lower; visit a branch for bigger transactions. It says never share your PIN, password or OTP.",
+   "if_not": "Nothing for you to do.",
+   "source": "Bank of Ghana press release, Nov 29, 2026",
+   "links": [
+    "https://www.bog.gov.gh/wp-content/uploads/2026/11/PRESS-RELEASE-RECENT-CYBER-ATTACKS-AND-SERVICE-DISRUPTIONS-MEASURES-TO-SAFEGUARD-THE-FINANCIAL-SYSTEM-AND-PROTECT-CUSTOMERS-FUNDS-29112026-1.pdf"
    ]
   },
   {
