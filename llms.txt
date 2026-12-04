@@ -17,6 +17,7 @@ Data updated Dec 4, 2026.
 
 ## News
 
+- [Woolworths says hackers reached 14M Australian records](https://whatdoiupdate.com/news/woolworths-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Ransomware group claims it stole Nvidia files](https://whatdoiupdate.com/news/nvidia-inc-claim-2026-12.html): Heads up. Not home devices. Dec 3, 2026.
 - [Fake Meta Ads Manager iPhone apps stole Facebook logins](https://whatdoiupdate.com/news/meta-ads-fake-apps-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
 - [Globe and Mail says hackers saw subscriber contact info](https://whatdoiupdate.com/news/globe-and-mail-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
@@ -41,7 +42,6 @@ Data updated Dec 4, 2026.
 - [Pixel's Android 17 update fixes no-tap flaws](https://whatdoiupdate.com/news/android-17-qpr2-2026-12.html): Heads up. Affects: Google Pixel. Dec 1, 2026.
 - [Dating app 2RedBeans says 1.3M profiles were copied](https://whatdoiupdate.com/news/2redbeans-2026-12.html): Heads up. Might affect you. Dec 1, 2026.
 - [WhatsApp warns old iOS lets websites hack iPhones](https://whatdoiupdate.com/news/whatsapp-ios-2026-11.html): Heads up. Affects: iPhone. Nov 30, 2026.
-- [Surgery group Proliance says hackers took patient data](https://whatdoiupdate.com/news/proliance-2026-11.html): Heads up. Might affect you. Nov 30, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
