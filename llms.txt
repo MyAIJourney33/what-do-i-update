@@ -17,7 +17,17 @@ Data updated Dec 3, 2026.
 
 ## News
 
+- [Ransomware group claims it stole Nvidia files](https://whatdoiupdate.com/news/nvidia-inc-claim-2026-12.html): Heads up. Not home devices. Dec 3, 2026.
+- [Fake Meta Ads Manager iPhone apps stole Facebook logins](https://whatdoiupdate.com/news/meta-ads-fake-apps-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
+- [Globe and Mail says hackers saw subscriber contact info](https://whatdoiupdate.com/news/globe-and-mail-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
+- [FTC warns of fake home warranty letters](https://whatdoiupdate.com/news/ftc-home-warranty-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
+- [DoorDash says hackers used AI tools to get user data](https://whatdoiupdate.com/news/doordash-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
+- [Some bank sites sent applicants' SSNs to Reddit and X](https://whatdoiupdate.com/news/bank-ssn-trackers-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
 - [Accenture looks into hackers' claim of stolen client files](https://whatdoiupdate.com/news/accenture-inc-claim-2026-12.html): Heads up. Not home devices. Dec 3, 2026.
+- [American Bar Association site down after cyberattack](https://whatdoiupdate.com/news/aba-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
+- [7-Eleven says hackers reached franchise applicant files](https://whatdoiupdate.com/news/seven-eleven-2026-12.html): Heads up. Might affect you. Dec 2, 2026.
+- [Perplexity says it blocked an AI hacking agent](https://whatdoiupdate.com/news/perplexity-ai-attack-2026-12.html): Heads up. Not home devices. Dec 2, 2026.
+- [Prepaid card firm Onbe says logins may have been taken](https://whatdoiupdate.com/news/onbe-2026-12.html): Heads up. Might affect you. Dec 2, 2026.
 - [Omni Insurance reports a breach affecting 1.49 million](https://whatdoiupdate.com/news/omni-insurance-2026-12.html): Heads up. Might affect you. Dec 2, 2026.
 - [Therapy provider LifeStance confirms a data breach](https://whatdoiupdate.com/news/lifestance-2026-12.html): Heads up. Might affect you. Dec 2, 2026.
 - [Foxconn confirms hackers broke into its servers](https://whatdoiupdate.com/news/foxconn-2026-12.html): Heads up. Might affect you. Dec 2, 2026.
@@ -25,23 +35,13 @@ Data updated Dec 3, 2026.
 - [State Bar of Texas says a course site was hacked](https://whatdoiupdate.com/news/texas-bar-2026-12.html): Heads up. Might affect you. Dec 1, 2026.
 - [Fake sign-in code apps on Microsoft Store hid malware](https://whatdoiupdate.com/news/msstore-fake-2fa-2026-12.html): Heads up. Might affect you. Dec 1, 2026.
 - [FBI warns of fake investors targeting startups](https://whatdoiupdate.com/news/ic3-vc-crypto-2026-12.html): Heads up. Might affect you. Dec 1, 2026.
+- [FAT Brands reports an April hack of its network](https://whatdoiupdate.com/news/fat-brands-2026-12.html): Heads up. Might affect you. Dec 1, 2026.
+- [California state workers' union CSEA reports a breach](https://whatdoiupdate.com/news/csea-2026-12.html): Heads up. Might affect you. Dec 1, 2026.
+- [CIBC Bank USA says ex-employee uploaded customer file](https://whatdoiupdate.com/news/cibc-usa-2026-12.html): Heads up. Might affect you. Dec 1, 2026.
 - [Pixel's Android 17 update fixes no-tap flaws](https://whatdoiupdate.com/news/android-17-qpr2-2026-12.html): Heads up. Affects: Google Pixel. Dec 1, 2026.
+- [Dating app 2RedBeans says 1.3M profiles were copied](https://whatdoiupdate.com/news/2redbeans-2026-12.html): Heads up. Might affect you. Dec 1, 2026.
 - [WhatsApp warns old iOS lets websites hack iPhones](https://whatdoiupdate.com/news/whatsapp-ios-2026-11.html): Heads up. Affects: iPhone. Nov 30, 2026.
 - [Surgery group Proliance says hackers took patient data](https://whatdoiupdate.com/news/proliance-2026-11.html): Heads up. Might affect you. Nov 30, 2026.
-- [Port of Rotterdam says hackers saw staff contact details](https://whatdoiupdate.com/news/port-rotterdam-2026-11.html): Heads up. Might affect you. Nov 30, 2026.
-- [Wealth firm Osaic says hackers took clients' SSNs](https://whatdoiupdate.com/news/osaic-2026-11.html): Heads up. Might affect you. Nov 30, 2026.
-- [Google fixes Authenticator crash on iPhones](https://whatdoiupdate.com/news/google-authenticator-ios-2026-11.html): Heads up. Affects: iPhone. Nov 30, 2026.
-- [FTC warns of fake charities on Giving Tuesday](https://whatdoiupdate.com/news/giving-tuesday-scams-2026-11.html): Heads up. Might affect you. Nov 30, 2026.
-- [Canada says AI-aided hackers took some government data](https://whatdoiupdate.com/news/canada-nexcol-2026-11.html): Heads up. Might affect you. Nov 30, 2026.
-- [Japan's biggest power producer JERA says data was taken](https://whatdoiupdate.com/news/jera-2026-11.html): Heads up. Not home devices. Nov 29, 2026.
-- [German drugstore dm says its review vendor was hacked](https://whatdoiupdate.com/news/dm-bazaarvoice-2026-11.html): Heads up. Might affect you. Nov 29, 2026.
-- [pCloud says hackers hit its password manager](https://whatdoiupdate.com/news/pcloud-pass-2026-11.html): Heads up. Might affect you. Nov 28, 2026.
-- [Pacific Blue Cross says a cyber incident took it offline](https://whatdoiupdate.com/news/pacific-blue-cross-2026-11.html): Heads up. Might affect you. Nov 28, 2026.
-- [RuneScape maker Jagex says hackers got into its systems](https://whatdoiupdate.com/news/jagex-2026-11.html): Heads up. Might affect you. Nov 28, 2026.
-- [UK benefits office DWP confirms a cyberattack](https://whatdoiupdate.com/news/dwp-2026-11.html): Heads up. Might affect you. Nov 28, 2026.
-- [Telegram warns iPhones on old iOS can be hacked by websites](https://whatdoiupdate.com/news/telegram-ios-2026-11.html): Heads up. Affects: iPhone. Nov 27, 2026.
-- [Swiss agency says AI-run hacks broke into companies](https://whatdoiupdate.com/news/swiss-ai-attacks-2026-11.html): Heads up. Not home devices. Nov 27, 2026.
-- [Q-Dir and DesktopOK downloads hid remote-control malware](https://whatdoiupdate.com/news/qdir-desktopok-2026-11.html): Heads up. Might affect you. Nov 27, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
