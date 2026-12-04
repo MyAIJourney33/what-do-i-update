@@ -76,6 +76,67 @@
  },
  "items": [
   {
+   "id": "maritz-sce-ev-2026-12",
+   "date": "2026-12-04",
+   "title": "Hack hit Edison's used-EV rebate applications",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you applied for Southern California Edison's Pre-Owned EV Rebate: this was a hack. Program operator Maritz says someone took application data Oct 5 to 12 through a site setting it has since fixed. It's offering free credit monitoring by letter. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "California Attorney General breach list (Maritz notice), Dec 4, 2026",
+   "links": [
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-633907"
+   ]
+  },
+  {
+   "id": "ers-texas-2026-12",
+   "date": "2026-12-04",
+   "title": "Texas state retirement portal ERS OnLine is down",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're a Texas state employee or retiree with ERS: its ERS OnLine member portal is unavailable, and ERS says it has no estimate for when it's back. ERS says members can call its member line, listed on its own site, for help. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Employees Retirement System of Texas website notice, Dec 4, 2026",
+   "links": [
+    "https://ers.texas.gov/"
+   ]
+  },
+  {
+   "id": "tceq-2026-12",
+   "date": "2026-12-04",
+   "title": "Texas environmental agency TCEQ hit by an IT outage",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you deal with Texas's environmental agency (TCEQ) for permits, licenses or complaints: its website is down. TCEQ calls it an IT outage that may affect some services and says staff are working to fix it. It says to call its main line for help. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Texas Commission on Environmental Quality website notice, Dec 4, 2026",
+   "links": [
+    "https://www.tceq.texas.gov/"
+   ]
+  },
+  {
+   "id": "cdff-2026-12",
+   "date": "2026-12-03",
+   "title": "ChristianDatingForFree says hackers copied member data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have a ChristianDatingForFree account: this was a hack. The site says usernames, emails, profile details and some passwords were copied, and it reset all passwords. It says to set a new one, change any reused password, and never send money to someone met online.",
+   "if_not": "Nothing for you to do.",
+   "source": "California Attorney General breach list (ChristianDatingForFree notice), Dec 3, 2026; Oregon Department of Justice breach list, Dec 3, 2026",
+   "links": [
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-633868",
+    "https://justice.oregon.gov/consumer/databreach/"
+   ]
+  },
+  {
    "id": "woolworths-2026-12",
    "date": "2026-12-04",
    "title": "Woolworths says hackers reached 14M Australian records",
