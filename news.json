@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -75,6 +75,22 @@
   }
  },
  "items": [
+  {
+   "id": "woolworths-2026-12",
+   "date": "2026-12-04",
+   "title": "Woolworths says hackers reached 14M Australian records",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're a Woolworths or Everyday Rewards member in Australia: this was a hack. Woolworths says criminals reached names, birth dates, addresses, emails, phone numbers and rewards card numbers, not cards, bank details or passwords. The rewards app and site are limited for now. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 4, 2026; Woolworths Group media release, Dec 4, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+    "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html"
+   ]
+  },
   {
    "id": "globe-and-mail-2026-12",
    "date": "2026-12-03",
