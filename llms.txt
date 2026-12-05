@@ -17,13 +17,17 @@ Data updated Dec 5, 2026.
 
 ## News
 
+- [FBI warns hackers use AI tools to attack organizations](https://whatdoiupdate.com/news/fbi-ai-attacks-2026-12.html): Heads up. Not home devices. Dec 5, 2026.
+- [OpenAI and Anthropic say they found the encryption flaws](https://whatdoiupdate.com/news/ai-labs-crypto-2026-12.html): Heads up. Not home devices. Dec 5, 2026.
 - [Woolworths says hackers reached 14M Australian records](https://whatdoiupdate.com/news/woolworths-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Texas environmental agency TCEQ hit by an IT outage](https://whatdoiupdate.com/news/tceq-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Fake Roblox tools on YouTube spread password stealers](https://whatdoiupdate.com/news/roblox-youtube-malware-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Attackers target fixed flaws in clinic records app OpenEMR](https://whatdoiupdate.com/news/openemr-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
+- [NRG Energy says hackers took some customer data](https://whatdoiupdate.com/news/nrg-energy-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Hack hit Edison's used-EV rebate applications](https://whatdoiupdate.com/news/maritz-sce-ev-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Project Gutenberg offline after a break-in defaced pages](https://whatdoiupdate.com/news/gutenberg-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [G.SKILL's website handed out malware-laced downloads](https://whatdoiupdate.com/news/gskill-downloads-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
+- [GL.iNet adds steps for owners after its router hack](https://whatdoiupdate.com/news/glinet-update-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Texas state retirement portal ERS OnLine is down](https://whatdoiupdate.com/news/ers-texas-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Ransomware group claims it stole Nvidia files](https://whatdoiupdate.com/news/nvidia-inc-claim-2026-12.html): Heads up. Not home devices. Dec 3, 2026.
 - [Fake Meta Ads Manager iPhone apps stole Facebook logins](https://whatdoiupdate.com/news/meta-ads-fake-apps-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
@@ -38,10 +42,6 @@ Data updated Dec 5, 2026.
 - [Perplexity says it blocked an AI hacking agent](https://whatdoiupdate.com/news/perplexity-ai-attack-2026-12.html): Heads up. Not home devices. Dec 2, 2026.
 - [Prepaid card firm Onbe says logins may have been taken](https://whatdoiupdate.com/news/onbe-2026-12.html): Heads up. Might affect you. Dec 2, 2026.
 - [Omni Insurance reports a breach affecting 1.49 million](https://whatdoiupdate.com/news/omni-insurance-2026-12.html): Heads up. Might affect you. Dec 2, 2026.
-- [Therapy provider LifeStance confirms a data breach](https://whatdoiupdate.com/news/lifestance-2026-12.html): Heads up. Might affect you. Dec 2, 2026.
-- [Foxconn confirms hackers broke into its servers](https://whatdoiupdate.com/news/foxconn-2026-12.html): Heads up. Might affect you. Dec 2, 2026.
-- [US agencies warn AI may weaken some encryption](https://whatdoiupdate.com/news/crypto-warning-2026-12.html): Heads up. Not home devices. Dec 2, 2026.
-- [Stolen card details from UK and EU banks found online](https://whatdoiupdate.com/news/card-theft-2026-12.html): Heads up. Might affect you. Dec 2, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
