@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -75,6 +75,36 @@
   }
  },
  "items": [
+  {
+   "id": "gutenberg-2026-12",
+   "date": "2026-12-04",
+   "title": "Project Gutenberg offline after a break-in defaced pages",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you read free e-books on Project Gutenberg: this was a hack. Someone used an old staff login on Nov 15 to link popular book pages to porn sites, and the site has been offline since. Its director says no data was stolen. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Register, Dec 4, 2026",
+   "links": [
+    "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326"
+   ]
+  },
+  {
+   "id": "openemr-2026-12",
+   "date": "2026-12-04",
+   "title": "Attackers target fixed flaws in clinic records app OpenEMR",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If your doctor's office uses OpenEMR records software: researchers at VulnCheck say attackers began using flaws disclosed last month within a day. Patients have nothing to update; VulnCheck says anyone running OpenEMR should update it.",
+   "if_not": "Nothing for you to do.",
+   "source": "CyberScoop, Dec 4, 2026",
+   "links": [
+    "https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/"
+   ]
+  },
   {
    "id": "maritz-sce-ev-2026-12",
    "date": "2026-12-04",
@@ -903,22 +933,6 @@
    "source": "BleepingComputer, Nov 26, 2026",
    "links": [
     "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/"
-   ],
-   "reach": "maybe",
-   "kind": "hack"
-  },
-  {
-   "id": "usatoday-2026-11",
-   "date": "2026-11-26",
-   "title": "Hackers claim they took 166M USA Today records",
-   "affects": [],
-   "verdict": "heads_up",
-   "if_affected": "If you have a USA Today account: a hacker group claims it took 166M records. No breach is confirmed. Expect fake account or payment emails; the FTC says to contact companies through a number or website you know is real.",
-   "if_not": "Nothing for you to do.",
-   "source": "Forbes, Nov 26, 2026",
-   "reported_by": "a business news site",
-   "links": [
-    "https://www.forbes.com/sites/larsdaniel/2026/11/26/usa-today-data-breach-claim-hackers-say-they-have-166-million-records/"
    ],
    "reach": "maybe",
    "kind": "hack"
