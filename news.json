@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -76,6 +76,111 @@
  },
  "items": [
   {
+   "id": "gskill-downloads-2026-12",
+   "date": "2026-12-04",
+   "title": "G.SKILL's website handed out malware-laced downloads",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you downloaded software from G.SKILL's website, like its Trident Z lighting app: this was a hack. BleepingComputer says download links were swapped for a Windows backdoor. It says to avoid G.SKILL downloads for now; if you installed one, disconnect that PC and change passwords from another device.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 4, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+   ]
+  },
+  {
+   "id": "roblox-youtube-malware-2026-12",
+   "date": "2026-12-04",
+   "title": "Fake Roblox tools on YouTube spread password stealers",
+   "kind": "scam",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If someone in your home plays Roblox: this is a scam. Researchers found 820 YouTube videos pushing fake Roblox tools that install a Chrome add-on stealing logins. BleepingComputer advises getting extensions only from the Chrome Web Store and skipping unofficial game tools.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer (Check Point research), Dec 4, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
+   ]
+  },
+  {
+   "id": "gutenberg-2026-12",
+   "date": "2026-12-04",
+   "title": "Project Gutenberg offline after a break-in defaced pages",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you read free e-books on Project Gutenberg: this was a hack. Someone used an old staff login on Nov 15 to link popular book pages to porn sites, and the site has been offline since. Its director says no data was stolen. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Register, Dec 4, 2026",
+   "links": [
+    "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326"
+   ]
+  },
+  {
+   "id": "openemr-2026-12",
+   "date": "2026-12-04",
+   "title": "Attackers target fixed flaws in clinic records app OpenEMR",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If your doctor's office uses OpenEMR records software: researchers at VulnCheck say attackers began using flaws disclosed last month within a day. Patients have nothing to update; VulnCheck says anyone running OpenEMR should update it.",
+   "if_not": "Nothing for you to do.",
+   "source": "CyberScoop, Dec 4, 2026",
+   "links": [
+    "https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/"
+   ]
+  },
+  {
+   "id": "maritz-sce-ev-2026-12",
+   "date": "2026-12-04",
+   "title": "Hack hit Edison's used-EV rebate applications",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you applied for Southern California Edison's Pre-Owned EV Rebate: this was a hack. Program operator Maritz says someone took application data Oct 5 to 12 through a site setting it has since fixed. It's offering free credit monitoring by letter. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "California Attorney General breach list (Maritz notice), Dec 4, 2026",
+   "links": [
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-633907"
+   ]
+  },
+  {
+   "id": "ers-texas-2026-12",
+   "date": "2026-12-04",
+   "title": "Texas state retirement portal ERS OnLine is down",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're a Texas state employee or retiree with ERS: its ERS OnLine member portal is unavailable, and ERS says it has no estimate for when it's back. ERS says members can call its member line, listed on its own site, for help. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Employees Retirement System of Texas website notice, Dec 4, 2026",
+   "links": [
+    "https://ers.texas.gov/"
+   ]
+  },
+  {
+   "id": "tceq-2026-12",
+   "date": "2026-12-04",
+   "title": "Texas environmental agency TCEQ hit by an IT outage",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you deal with Texas's environmental agency (TCEQ) for permits, licenses or complaints: its website is down. TCEQ calls it an IT outage that may affect some services and says staff are working to fix it. It says to call its main line for help. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Texas Commission on Environmental Quality website notice, Dec 4, 2026",
+   "links": [
+    "https://www.tceq.texas.gov/"
+   ]
+  },
+  {
    "id": "woolworths-2026-12",
    "date": "2026-12-04",
    "title": "Woolworths says hackers reached 14M Australian records",
@@ -89,6 +194,22 @@
    "links": [
     "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
     "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html"
+   ]
+  },
+  {
+   "id": "cdff-2026-12",
+   "date": "2026-12-03",
+   "title": "ChristianDatingForFree says hackers copied member data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have a ChristianDatingForFree account: this was a hack. The site says usernames, emails, profile details and some passwords were copied, and it reset all passwords. It says to set a new one, change any reused password, and never send money to someone met online.",
+   "if_not": "Nothing for you to do.",
+   "source": "California Attorney General breach list (ChristianDatingForFree notice), Dec 3, 2026; Oregon Department of Justice breach list, Dec 3, 2026",
+   "links": [
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-633868",
+    "https://justice.oregon.gov/consumer/databreach/"
    ]
   },
   {
@@ -207,6 +328,20 @@
    "source": "SecurityWeek (Accenture statement), Dec 3, 2026",
    "links": [
     "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/"
+   ]
+  },
+  {
+   "id": "crypto-warning-2026-12",
+   "date": "2026-12-02",
+   "title": "US agencies warn AI may weaken some encryption",
+   "kind": "fix",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "A warning to governments and tech companies, not a hack of your devices. NSA, CISA and the White House cyber office say there's no immediate, widespread threat. Companies like Google are upgrading their security. Nothing to update; ignore anyone selling a fix.",
+   "source": "BleepingComputer, Dec 4, 2026 (quoting the NSA, CISA and ONCD joint statement, Dec 2, 2026)",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
    ]
   },
   {
@@ -842,22 +977,6 @@
    "source": "BleepingComputer, Nov 26, 2026",
    "links": [
     "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/"
-   ],
-   "reach": "maybe",
-   "kind": "hack"
-  },
-  {
-   "id": "usatoday-2026-11",
-   "date": "2026-11-26",
-   "title": "Hackers claim they took 166M USA Today records",
-   "affects": [],
-   "verdict": "heads_up",
-   "if_affected": "If you have a USA Today account: a hacker group claims it took 166M records. No breach is confirmed. Expect fake account or payment emails; the FTC says to contact companies through a number or website you know is real.",
-   "if_not": "Nothing for you to do.",
-   "source": "Forbes, Nov 26, 2026",
-   "reported_by": "a business news site",
-   "links": [
-    "https://www.forbes.com/sites/larsdaniel/2026/11/26/usa-today-data-breach-claim-hackers-say-they-have-166-million-records/"
    ],
    "reach": "maybe",
    "kind": "hack"
