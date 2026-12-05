@@ -19,9 +19,11 @@ Data updated Dec 5, 2026.
 
 - [Woolworths says hackers reached 14M Australian records](https://whatdoiupdate.com/news/woolworths-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Texas environmental agency TCEQ hit by an IT outage](https://whatdoiupdate.com/news/tceq-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
+- [Fake Roblox tools on YouTube spread password stealers](https://whatdoiupdate.com/news/roblox-youtube-malware-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Attackers target fixed flaws in clinic records app OpenEMR](https://whatdoiupdate.com/news/openemr-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Hack hit Edison's used-EV rebate applications](https://whatdoiupdate.com/news/maritz-sce-ev-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Project Gutenberg offline after a break-in defaced pages](https://whatdoiupdate.com/news/gutenberg-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
+- [G.SKILL's website handed out malware-laced downloads](https://whatdoiupdate.com/news/gskill-downloads-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Texas state retirement portal ERS OnLine is down](https://whatdoiupdate.com/news/ers-texas-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Ransomware group claims it stole Nvidia files](https://whatdoiupdate.com/news/nvidia-inc-claim-2026-12.html): Heads up. Not home devices. Dec 3, 2026.
 - [Fake Meta Ads Manager iPhone apps stole Facebook logins](https://whatdoiupdate.com/news/meta-ads-fake-apps-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
@@ -38,10 +40,8 @@ Data updated Dec 5, 2026.
 - [Omni Insurance reports a breach affecting 1.49 million](https://whatdoiupdate.com/news/omni-insurance-2026-12.html): Heads up. Might affect you. Dec 2, 2026.
 - [Therapy provider LifeStance confirms a data breach](https://whatdoiupdate.com/news/lifestance-2026-12.html): Heads up. Might affect you. Dec 2, 2026.
 - [Foxconn confirms hackers broke into its servers](https://whatdoiupdate.com/news/foxconn-2026-12.html): Heads up. Might affect you. Dec 2, 2026.
+- [US agencies warn AI may weaken some encryption](https://whatdoiupdate.com/news/crypto-warning-2026-12.html): Heads up. Not home devices. Dec 2, 2026.
 - [Stolen card details from UK and EU banks found online](https://whatdoiupdate.com/news/card-theft-2026-12.html): Heads up. Might affect you. Dec 2, 2026.
-- [State Bar of Texas says a course site was hacked](https://whatdoiupdate.com/news/texas-bar-2026-12.html): Heads up. Might affect you. Dec 1, 2026.
-- [Fake sign-in code apps on Microsoft Store hid malware](https://whatdoiupdate.com/news/msstore-fake-2fa-2026-12.html): Heads up. Might affect you. Dec 1, 2026.
-- [FBI warns of fake investors targeting startups](https://whatdoiupdate.com/news/ic3-vc-crypto-2026-12.html): Heads up. Might affect you. Dec 1, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
