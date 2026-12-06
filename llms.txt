@@ -87,6 +87,10 @@ Data updated Dec 6, 2026.
 - [iPad](https://whatdoiupdate.com/devices/ipad.html): update this week
 - [iPhone](https://whatdoiupdate.com/devices/iphone.html): update this week
 
+## Common questions
+
+- [Do I need to update my PDF reader right now?](https://whatdoiupdate.com/questions/pdf-reader.html)
+
 ## More
 
 - [All devices](https://whatdoiupdate.com/devices/)
