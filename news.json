@@ -76,6 +76,21 @@
  },
  "items": [
   {
+   "id": "interac-2026-12",
+   "date": "2026-12-05",
+   "title": "Interac says hackers reached some bank reporting tools",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank in Canada: this was a hack. Interac says attackers reached back-office tools, not Debit or e-Transfer, and saw names, emails and some card numbers without names for fewer than 3,600 bank customers. It says no action is needed; watch for unexpected emails, texts or calls.",
+   "if_not": "Nothing for you to do.",
+   "source": "Interac statement, Dec 5, 2026",
+   "links": [
+    "https://www.interac.ca/en/content/news/interac-statement-on-data-security-incident-payment-and-verification-services-not-affected/"
+   ]
+  },
+  {
    "id": "fbi-ai-attacks-2026-12",
    "date": "2026-12-05",
    "title": "FBI warns hackers use AI tools to attack organizations",
@@ -538,6 +553,35 @@
    "source": "SecurityWeek, Dec 2, 2026",
    "links": [
     "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/"
+   ]
+  },
+  {
+   "id": "greece-ministries-2026-12",
+   "date": "2026-12-01",
+   "title": "Greece says Chinese hackers may have hit two ministries",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "Government networks, not your devices. Greece's cybersecurity chief says a known Chinese group may be behind an attack on the foreign and justice ministries, Reuters reports. Nothing to update.",
+   "source": "Reuters, Dec 1, 2026",
+   "links": [
+    "https://www.internazionale.it/ultime-notizie-reuters/2026/12/01/greek-agency-says-chinese-group-may-be-behind-cyberattack-on-government-ministries"
+   ]
+  },
+  {
+   "id": "xerox-uk-qr-2026-12",
+   "date": "2026-12-01",
+   "title": "Xerox says don't scan old QR labels on some UK printers",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use a Xerox printer in the UK, at work or school: not a hack. Xerox says a web address on old service labels expired and is no longer theirs. It says not to scan those QR codes and is replacing the labels; use Xerox's usual support channels.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer (Xerox statement), Dec 1, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/"
    ]
   },
   {

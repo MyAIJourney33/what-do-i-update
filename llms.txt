@@ -17,6 +17,7 @@ Data updated Dec 6, 2026.
 
 ## News
 
+- [Interac says hackers reached some bank reporting tools](https://whatdoiupdate.com/news/interac-2026-12.html): Heads up. Might affect you. Dec 5, 2026.
 - [FBI warns hackers use AI tools to attack organizations](https://whatdoiupdate.com/news/fbi-ai-attacks-2026-12.html): Heads up. Not home devices. Dec 5, 2026.
 - [OpenAI and Anthropic say they found the encryption flaws](https://whatdoiupdate.com/news/ai-labs-crypto-2026-12.html): Heads up. Not home devices. Dec 5, 2026.
 - [Woolworths says hackers reached 14M Australian records](https://whatdoiupdate.com/news/woolworths-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
@@ -41,7 +42,6 @@ Data updated Dec 6, 2026.
 - [Accenture looks into hackers' claim of stolen client files](https://whatdoiupdate.com/news/accenture-inc-claim-2026-12.html): Heads up. Not home devices. Dec 3, 2026.
 - [American Bar Association site down after cyberattack](https://whatdoiupdate.com/news/aba-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
 - [7-Eleven says hackers reached franchise applicant files](https://whatdoiupdate.com/news/seven-eleven-2026-12.html): Heads up. Might affect you. Dec 2, 2026.
-- [Perplexity says it blocked an AI hacking agent](https://whatdoiupdate.com/news/perplexity-ai-attack-2026-12.html): Heads up. Not home devices. Dec 2, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
