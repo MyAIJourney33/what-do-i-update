@@ -30,6 +30,7 @@ Data updated Dec 6, 2026.
 - [G.SKILL's website handed out malware-laced downloads](https://whatdoiupdate.com/news/gskill-downloads-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [GL.iNet adds steps for owners after its router hack](https://whatdoiupdate.com/news/glinet-update-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Texas state retirement portal ERS OnLine is down](https://whatdoiupdate.com/news/ers-texas-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
+- [US officials link CIA and FBI hacks to China, NYT says](https://whatdoiupdate.com/news/china-ai-agencies-2026-12.html): Heads up. Not home devices. Dec 4, 2026.
 - [Ransomware group claims it stole Nvidia files](https://whatdoiupdate.com/news/nvidia-inc-claim-2026-12.html): Heads up. Not home devices. Dec 3, 2026.
 - [Fake Meta Ads Manager iPhone apps stole Facebook logins](https://whatdoiupdate.com/news/meta-ads-fake-apps-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
 - [Globe and Mail says hackers saw subscriber contact info](https://whatdoiupdate.com/news/globe-and-mail-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
@@ -41,7 +42,6 @@ Data updated Dec 6, 2026.
 - [American Bar Association site down after cyberattack](https://whatdoiupdate.com/news/aba-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
 - [7-Eleven says hackers reached franchise applicant files](https://whatdoiupdate.com/news/seven-eleven-2026-12.html): Heads up. Might affect you. Dec 2, 2026.
 - [Perplexity says it blocked an AI hacking agent](https://whatdoiupdate.com/news/perplexity-ai-attack-2026-12.html): Heads up. Not home devices. Dec 2, 2026.
-- [Prepaid card firm Onbe says logins may have been taken](https://whatdoiupdate.com/news/onbe-2026-12.html): Heads up. Might affect you. Dec 2, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 

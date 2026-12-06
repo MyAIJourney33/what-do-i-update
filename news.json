@@ -106,6 +106,20 @@
    ]
   },
   {
+   "id": "china-ai-agencies-2026-12",
+   "date": "2026-12-04",
+   "title": "US officials link CIA and FBI hacks to China, NYT says",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "Government networks, not your devices. The New York Times reports, citing US officials, that hackers tied to China likely used an AI hacking tool in recent break-ins at US agencies, including the CIA and FBI. Reuters says it couldn't confirm the report. Nothing to update.",
+   "source": "Reuters (citing The New York Times), Dec 4, 2026",
+   "links": [
+    "https://www.internazionale.it/ultime-notizie-reuters/2026/12/04/chinese-linked-hackers-said-to-have-hacked-several-us-agencies-nyt-reports"
+   ]
+  },
+  {
    "id": "roche-claim-2026-12",
    "date": "2026-12-04",
    "title": "Roche looks into hackers' claim of stolen patient data",
