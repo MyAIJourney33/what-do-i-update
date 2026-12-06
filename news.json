@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -75,6 +75,83 @@
   }
  },
  "items": [
+  {
+   "id": "fbi-ai-attacks-2026-12",
+   "date": "2026-12-05",
+   "title": "FBI warns hackers use AI tools to attack organizations",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "A warning to governments and businesses, not a hack of your devices. The FBI says hackers are using AI tools to speed up break-ins at organizations, including government and police agencies. Nothing to update.",
+   "source": "FBI IC3 PSA I-120526-PSA, Dec 5, 2026; The Hacker News, Dec 5, 2026",
+   "links": [
+    "https://www.ic3.gov/PSA/2026/PSA261205",
+    "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+   ]
+  },
+  {
+   "id": "ai-labs-crypto-2026-12",
+   "date": "2026-12-05",
+   "title": "OpenAI and Anthropic say they found the encryption flaws",
+   "kind": "fix",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "A follow-up to this week's encryption warning, not a hack of your devices. The two AI companies say their researchers found the weaknesses, which have always existed, and that they aren't an immediate threat to the public. Nothing to update.",
+   "source": "The Hacker News, Dec 5, 2026; Anthropic and OpenAI joint statement, Dec 5, 2026",
+   "links": [
+    "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+    "https://www.anthropic.com/news/joint-statement-cryptography"
+   ]
+  },
+  {
+   "id": "roche-claim-2026-12",
+   "date": "2026-12-04",
+   "title": "Roche looks into hackers' claim of stolen patient data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've dealt with drugmaker Roche as a patient, worker or partner: a hacker group claims it took data on patients, staff and partners. Roche says it is looking into reports of a possible incident and that medicine supplies continue. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters (Roche statement), Dec 4, 2026; pharmaphorum, Dec 4, 2026",
+   "links": [
+    "https://www.reuters.com/business/healthcare-pharmaceuticals/roche-activates-security-protocols-after-potential-cyber-attack-2026-12-04/",
+    "https://pharmaphorum.com/news/roche-hit-cyberattack-hackers-seeking-ransom"
+   ]
+  },
+  {
+   "id": "nrg-energy-2026-12",
+   "date": "2026-12-04",
+   "title": "NRG Energy says hackers took some customer data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're an NRG Energy customer, or asked it for a quote: this was a hack. NRG told regulators someone took names, addresses and birth dates; it believes financial details are safe. It says power service wasn't affected and it will notify people as required. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "NRG Energy SEC filing (Form 8-K), Dec 4, 2026",
+   "links": [
+    "https://www.sec.gov/Archives/edgar/data/0001013871/000110465926134787/tm2631255d1_8k.htm"
+   ]
+  },
+  {
+   "id": "glinet-update-2026-12",
+   "date": "2026-12-04",
+   "title": "GL.iNet adds steps for owners after its router hack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have a GL.iNet router or KVM box: GL.iNet says last month's hack put malware on some devices, and that odd connections in device logs Nov 20 to 21 were its own repair work. It says to update the firmware and, if you used GoodCloud, change the admin password and VPN keys.",
+   "if_not": "Nothing for you to do.",
+   "source": "GL.iNet security notices, Dec 4, 2026 (GoodCloud incident timeline and update)",
+   "links": [
+    "https://www.gl-inet.com/en-us/blogs/blog/goodcloud-security-incident-timeline-and-update-2026-12-04",
+    "https://forum.gl-inet.com/t/goodcloud-security-incident-timeline-and-update/73605"
+   ]
+  },
   {
    "id": "gskill-downloads-2026-12",
    "date": "2026-12-04",
@@ -570,6 +647,21 @@
    "source": "FBI IC3 PSA I-120126-PSA, Dec 1, 2026",
    "links": [
     "https://www.ic3.gov/PSA/2026/PSA261201"
+   ]
+  },
+  {
+   "id": "mysupport-spyware-2026-11",
+   "date": "2026-11-30",
+   "title": "Spy app posing as a phone helper sat on the App Store",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're in Italy and installed an iPhone app called MySupport: researchers say it was spyware that could turn on the microphone and copy photos, contacts and WhatsApp chats. It was downloaded fewer than 5,000 times and is no longer on the App Store.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Hacker News (Osservatorio Nessuno research), Dec 5, 2026",
+   "links": [
+    "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
    ]
   },
   {
@@ -1137,22 +1229,6 @@
     "https://www.nextgov.com/cybersecurity/2026/11/treasurys-financial-crimes-bureau-takes-systems-offline-after-hack/417442/"
    ],
    "kind": "hack"
-  },
-  {
-   "id": "rbi-claim-2026-11",
-   "date": "2026-11-25",
-   "title": "Hackers claim they hit Burger King's owner",
-   "kind": "hack",
-   "affects": [],
-   "verdict": "heads_up",
-   "reach": "maybe",
-   "if_affected": "If you've contacted Burger King, Tim Hortons, Popeyes or Firehouse Subs customer support: a ransomware group claims it took support records, including names, contacts, birth dates and partial card numbers. The company hasn't confirmed a breach.",
-   "if_not": "Nothing for you to do.",
-   "source": "Cybernews, Nov 2026",
-   "reported_by": "a cybersecurity news site",
-   "links": [
-    "https://cybernews.com/security/burger-king-owner-ransomware-claims/"
-   ]
   },
   {
    "id": "gatwick-autopay-2026-11",
