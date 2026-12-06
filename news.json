@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -103,6 +103,22 @@
    "links": [
     "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
     "https://www.anthropic.com/news/joint-statement-cryptography"
+   ]
+  },
+  {
+   "id": "roche-claim-2026-12",
+   "date": "2026-12-04",
+   "title": "Roche looks into hackers' claim of stolen patient data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've dealt with drugmaker Roche as a patient, worker or partner: a hacker group claims it took data on patients, staff and partners. Roche says it is looking into reports of a possible incident and that medicine supplies continue. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters (Roche statement), Dec 4, 2026; pharmaphorum, Dec 4, 2026",
+   "links": [
+    "https://www.reuters.com/business/healthcare-pharmaceuticals/roche-activates-security-protocols-after-potential-cyber-attack-2026-12-04/",
+    "https://pharmaphorum.com/news/roche-hit-cyberattack-hackers-seeking-ransom"
    ]
   },
   {
@@ -1213,22 +1229,6 @@
     "https://www.nextgov.com/cybersecurity/2026/11/treasurys-financial-crimes-bureau-takes-systems-offline-after-hack/417442/"
    ],
    "kind": "hack"
-  },
-  {
-   "id": "rbi-claim-2026-11",
-   "date": "2026-11-25",
-   "title": "Hackers claim they hit Burger King's owner",
-   "kind": "hack",
-   "affects": [],
-   "verdict": "heads_up",
-   "reach": "maybe",
-   "if_affected": "If you've contacted Burger King, Tim Hortons, Popeyes or Firehouse Subs customer support: a ransomware group claims it took support records, including names, contacts, birth dates and partial card numbers. The company hasn't confirmed a breach.",
-   "if_not": "Nothing for you to do.",
-   "source": "Cybernews, Nov 2026",
-   "reported_by": "a cybersecurity news site",
-   "links": [
-    "https://cybernews.com/security/burger-king-owner-ransomware-claims/"
-   ]
   },
   {
    "id": "gatwick-autopay-2026-11",
