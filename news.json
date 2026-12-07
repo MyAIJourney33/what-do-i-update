@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -76,6 +76,49 @@
  },
  "items": [
   {
+   "id": "lg-energy-2026-12",
+   "date": "2026-12-07",
+   "title": "LG battery maker shut its factories after a cyberattack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "Factory systems at a battery maker, not your devices or accounts. LG Energy Solution says it shut down battery production at home and abroad after a cyberattack a day earlier. Nothing to update.",
+   "source": "Reuters, Dec 7, 2026",
+   "links": [
+    "https://www.internazionale.it/ultime-notizie-reuters/2026/12/07/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans"
+   ]
+  },
+  {
+   "id": "whi-ipo-2026-12",
+   "date": "2026-12-07",
+   "title": "Cyberattack stalls Japan's biggest stock listing of 2026",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "A company's stock listing, not your devices. Reuters reports, citing people familiar with it, that Japanese software firm WHI Holdings is unlikely to price its share sale on schedule after a cyberattack last week. Nothing to update.",
+   "source": "Reuters, Dec 7, 2026",
+   "links": [
+    "https://www.internazionale.it/ultime-notizie-reuters/2026/12/07/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans"
+   ]
+  },
+  {
+   "id": "109-cinemas-2026-12",
+   "date": "2026-12-05",
+   "title": "Japan's 109 Cinemas closes for three days after a hack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you go to 109 Cinemas in Japan: this was a hack. Owner Tokyu says it will close locations for three days this week. It hasn't said whether customer data was taken. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters, Dec 7, 2026",
+   "links": [
+    "https://www.internazionale.it/ultime-notizie-reuters/2026/12/07/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans"
+   ]
+  },
+  {
    "id": "mixpanel-2026-12",
    "date": "2026-12-05",
    "title": "Mixpanel says hackers got in through a software flaw",
@@ -133,6 +176,21 @@
    "links": [
     "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
     "https://www.anthropic.com/news/joint-statement-cryptography"
+   ]
+  },
+  {
+   "id": "inmate-data-2026-12",
+   "date": "2026-12-04",
+   "title": "Hackers took US jail data and sent bomb threats",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you or someone you message is held in a US county jail: this was a hack. Reuters reports an Iran-linked group took inmate photos, calls and texts from several jails, and sent bomb threats through inmate tablets. The jail tech company wouldn't confirm a breach. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters, Dec 4, 2026",
+   "links": [
+    "https://www.internazionale.it/ultime-notizie-reuters/2026/12/04/exclusive-iran-linked-hackers-steal-us-inmate-data-send-bomb-threats-to-jails"
    ]
   },
   {
@@ -324,9 +382,9 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you're a Woolworths or Everyday Rewards member in Australia: this was a hack. Woolworths says criminals reached names, birth dates, addresses, emails, phone numbers and rewards card numbers, not cards, bank details or passwords. The rewards app and site are limited for now. Nothing to update.",
+   "if_affected": "If you're a Woolworths or Everyday Rewards member in Australia: this was a hack. Names, birth dates, addresses, emails, phones and rewards card numbers were taken, not bank details or passwords. Woolworths says a sample appeared on the dark web, not yet verified, and warns of scam calls, texts and emails.",
    "if_not": "Nothing for you to do.",
-   "source": "BleepingComputer, Dec 4, 2026; Woolworths Group media release, Dec 4, 2026",
+   "source": "BleepingComputer, Dec 4, 2026; Woolworths Group updates, Dec 4 and Dec 7, 2026",
    "links": [
     "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
     "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html"
@@ -1595,22 +1653,6 @@
    "kind": "outage"
   },
   {
-   "id": "expedia-2026-11",
-   "date": "2026-11-12",
-   "title": "Expedia says hackers got in through a vendor",
-   "kind": "hack",
-   "affects": [],
-   "verdict": "heads_up",
-   "reach": "maybe",
-   "if_affected": "If you have an Expedia account: this was a hack. Expedia says attackers got in through an outside data company and it contained the issue. A hacker group claims it took hundreds of millions of records; Expedia hasn't said what was taken. Nothing to update.",
-   "if_not": "Nothing for you to do.",
-   "source": "Skift, Nov 12, 2026",
-   "reported_by": "a travel news site",
-   "links": [
-    "https://skift.com/2026/11/12/expedia-confirms-cyberattack-through-third-party-vendor/"
-   ]
-  },
-  {
    "id": "holiday-scams-2026-11",
    "date": "2026-11-10",
    "title": "Black Friday scam texts and fake stores",
@@ -1674,6 +1716,22 @@
     "https://source.android.com/docs/security/bulletin/2026/2026-11-01"
    ],
    "kind": "fix"
+  },
+  {
+   "id": "jaxa-2026-11",
+   "date": "2026-11-01",
+   "date_label": "November 2026",
+   "title": "Japan's space agency JAXA says hackers saw user data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have an account with JAXA, Japan's space agency: this was a hack. JAXA said late last month an attack reached satellite data and user information. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters, Dec 7, 2026",
+   "links": [
+    "https://www.internazionale.it/ultime-notizie-reuters/2026/12/07/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans"
+   ]
   },
   {
    "id": "binance-2026-10",
