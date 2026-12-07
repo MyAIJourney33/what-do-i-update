@@ -3,6 +3,11 @@
  "corrections": [
   {
    "date": "2026-12-07",
+   "what": "For older iPhones (6s through X, and the first iPhone SE) and some older iPads, the app said they stopped getting security updates in March 2025 or earlier (September 2024 for the iPad Air 2, and September 2026 for two iPad Pro models).",
+   "fix": "Apple's own security notes show their last update was May 11, 2026, so the app now shows that date. They still don't get security updates. Alerts were not affected."
+  },
+  {
+   "date": "2026-12-07",
    "what": "The iPhone and iPad pages listed iPhone XR, XS, XS Max and iPad (7th generation) as no longer getting security updates and said to plan to replace them, and the app showed the same for those models.",
    "fix": "Apple released a security update for these four models on Nov 9, 2026 (iOS and iPadOS 18.7.12). They now show as still getting updates. Alerts were not affected."
   },
