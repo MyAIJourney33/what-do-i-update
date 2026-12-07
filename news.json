@@ -77,6 +77,52 @@
  },
  "items": [
   {
+   "id": "agco-ptx-2026-12",
+   "date": "2026-12-07",
+   "title": "Farm gear maker AGCO says a hack delayed PTx orders",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're waiting on AGCO PTx precision farming gear: this was a hack. AGCO says some PTx sites are offline and some orders are delayed. It says it has no evidence that PTx products already in use were affected. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "AGCO SEC filing (Form 8-K), Dec 7, 2026",
+   "links": [
+    "https://www.sec.gov/Archives/edgar/data/880266/000110465926135257/agco-20261206x8k.htm"
+   ]
+  },
+  {
+   "id": "doordash-hibp-2026-12",
+   "date": "2026-12-07",
+   "title": "DoorDash's stolen data holds 274 million emails",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use DoorDash: this is the same hack, now bigger. Have I Been Pwned found 273.9 million email addresses in the stolen data, with names, phone numbers and delivery addresses. DoorDash says passwords and payment cards weren't taken, and it will never ask for your password or sign-in codes.",
+   "if_not": "Nothing for you to do.",
+   "source": "DoorDash help center notice, Dec 3, 2026; The Register and TechCrunch (Have I Been Pwned count), Dec 7, 2026",
+   "links": [
+    "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+    "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
+    "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+   ]
+  },
+  {
+   "id": "nhn-cloud-2026-12",
+   "date": "2026-12-07",
+   "title": "South Korea's NHN Cloud says hackers got into servers",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "A South Korean cloud company's servers, not your devices. NHN Cloud says it hasn't confirmed that any personal data was taken. Nothing to update.",
+   "source": "BleepingComputer, Dec 7, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+   ]
+  },
+  {
    "id": "lg-energy-2026-12",
    "date": "2026-12-07",
    "title": "LG battery maker shut its factories after a cyberattack",
@@ -102,6 +148,21 @@
    "source": "Reuters, Dec 7, 2026",
    "links": [
     "https://www.internazionale.it/ultime-notizie-reuters/2026/12/07/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans"
+   ]
+  },
+  {
+   "id": "exchange-owa-2026-12",
+   "date": "2026-12-06",
+   "title": "Hackers use an unpatched flaw in Exchange email servers",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If your workplace runs its own Microsoft Exchange email server: Microsoft says hackers are using a flaw in Outlook on the web and there's no patch yet. It says to keep its emergency mitigation turned on. Microsoft's cloud Exchange Online isn't affected.",
+   "if_not": "Nothing for you to do.",
+   "source": "SecurityWeek, Dec 7, 2026",
+   "links": [
+    "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
    ]
   },
   {
@@ -642,6 +703,22 @@
    "source": "SecurityWeek, Dec 2, 2026",
    "links": [
     "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/"
+   ]
+  },
+  {
+   "id": "wp-rocket-2026-12",
+   "date": "2026-12-01",
+   "title": "Hackers target the WordPress plugin WP Rocket",
+   "kind": "fix",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you run a WordPress site with the WP Rocket plugin: hackers are using a flaw its maker fixed in version 3.24.2, so update the plugin. Patchstack says the update doesn't remove files attackers planted earlier, so check your site.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Hacker News, Dec 1, 2026; SecurityWeek",
+   "links": [
+    "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+    "https://securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching"
    ]
   },
   {
