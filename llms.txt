@@ -8,7 +8,7 @@ Data updated Dec 7, 2026.
 
 ## Current alerts
 
-- [Update your Synology drive](https://whatdoiupdate.com/alerts/update-your-synology-drive-cve-2024-10441.html): Update this week: hackers are using this flaw. Affects Home storage drive (Synology, QNAP). Added Nov 18, 2026.
+- [Update your Synology drive](https://whatdoiupdate.com/alerts/update-your-synology-drive-cve-2024-10441.html): Update this week: hackers are using this flaw. Affects Synology drives (DSM and BeeStation). Added Nov 18, 2026.
 - [Update Chrome and restart it](https://whatdoiupdate.com/alerts/update-chrome-and-restart-it-cve-2026-125350.html): Update this week: hackers are using this flaw. Affects Chromebook, Chrome, Microsoft Edge, Brave, Opera or Vivaldi. Added Nov 10, 2026.
 - [Update Outlook](https://whatdoiupdate.com/alerts/update-outlook-cve-2026-124194.html): Update this week: hackers are using this flaw. Affects Microsoft Office (Word, Excel, PowerPoint), Outlook (desktop app). Added Nov 10, 2026.
 - [Make sure your Apple devices are up to date](https://whatdoiupdate.com/alerts/make-sure-your-apple-devices-are-up-to-date-cve-2024-27834.html): Update this week: hackers are using this flaw. Affects iPhone, iPad, Apple Watch, Apple TV, Mac, Safari. Added Nov 4, 2026.
