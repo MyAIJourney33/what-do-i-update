@@ -121,6 +121,21 @@
    ]
   },
   {
+   "id": "greece-taxisnet-2026-12",
+   "date": "2026-12-04",
+   "title": "Greece took its tax portal offline after a cyberattack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you pay taxes in Greece or use its online tax portal: this was a hack of government systems. Officials are still checking how far it reached; the BBC says there's no sign yet that sensitive personal data was exposed. The portal was briefly offline Saturday. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "BBC News, Dec 5, 2026",
+   "links": [
+    "https://www.bbc.co.uk/news/articles/c615ex72kw9ko"
+   ]
+  },
+  {
    "id": "china-ai-agencies-2026-12",
    "date": "2026-12-04",
    "title": "US officials link CIA and FBI hacks to China, NYT says",

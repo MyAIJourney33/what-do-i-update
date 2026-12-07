@@ -29,6 +29,7 @@ Data updated Dec 6, 2026.
 - [Hack hit Edison's used-EV rebate applications](https://whatdoiupdate.com/news/maritz-sce-ev-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Project Gutenberg offline after a break-in defaced pages](https://whatdoiupdate.com/news/gutenberg-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [G.SKILL's website handed out malware-laced downloads](https://whatdoiupdate.com/news/gskill-downloads-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
+- [Greece took its tax portal offline after a cyberattack](https://whatdoiupdate.com/news/greece-taxisnet-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [GL.iNet adds steps for owners after its router hack](https://whatdoiupdate.com/news/glinet-update-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Texas state retirement portal ERS OnLine is down](https://whatdoiupdate.com/news/ers-texas-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [US officials link CIA and FBI hacks to China, NYT says](https://whatdoiupdate.com/news/china-ai-agencies-2026-12.html): Heads up. Not home devices. Dec 4, 2026.
@@ -41,7 +42,6 @@ Data updated Dec 6, 2026.
 - [Some bank sites sent applicants' SSNs to Reddit and X](https://whatdoiupdate.com/news/bank-ssn-trackers-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
 - [Accenture looks into hackers' claim of stolen client files](https://whatdoiupdate.com/news/accenture-inc-claim-2026-12.html): Heads up. Not home devices. Dec 3, 2026.
 - [American Bar Association site down after cyberattack](https://whatdoiupdate.com/news/aba-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
-- [7-Eleven says hackers reached franchise applicant files](https://whatdoiupdate.com/news/seven-eleven-2026-12.html): Heads up. Might affect you. Dec 2, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
