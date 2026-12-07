@@ -17,6 +17,7 @@ Data updated Dec 6, 2026.
 
 ## News
 
+- [Mixpanel says hackers got in through a software flaw](https://whatdoiupdate.com/news/mixpanel-2026-12.html): Heads up. Might affect you. Dec 5, 2026.
 - [Interac says hackers reached some bank reporting tools](https://whatdoiupdate.com/news/interac-2026-12.html): Heads up. Might affect you. Dec 5, 2026.
 - [FBI warns hackers use AI tools to attack organizations](https://whatdoiupdate.com/news/fbi-ai-attacks-2026-12.html): Heads up. Not home devices. Dec 5, 2026.
 - [OpenAI and Anthropic say they found the encryption flaws](https://whatdoiupdate.com/news/ai-labs-crypto-2026-12.html): Heads up. Not home devices. Dec 5, 2026.
@@ -41,7 +42,6 @@ Data updated Dec 6, 2026.
 - [ChristianDatingForFree says hackers copied member data](https://whatdoiupdate.com/news/cdff-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
 - [Some bank sites sent applicants' SSNs to Reddit and X](https://whatdoiupdate.com/news/bank-ssn-trackers-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
 - [Accenture looks into hackers' claim of stolen client files](https://whatdoiupdate.com/news/accenture-inc-claim-2026-12.html): Heads up. Not home devices. Dec 3, 2026.
-- [American Bar Association site down after cyberattack](https://whatdoiupdate.com/news/aba-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 

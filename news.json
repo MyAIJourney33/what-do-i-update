@@ -76,6 +76,21 @@
  },
  "items": [
   {
+   "id": "mixpanel-2026-12",
+   "date": "2026-12-05",
+   "title": "Mixpanel says hackers got in through a software flaw",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If your company uses Mixpanel: this was a hack. Mixpanel says attackers used a flaw in outside software to reach some customers' accounts; it fixed it and signed everyone out. It hasn't said what data was taken. It warns customers to watch for emails asking for passwords or payment.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 5, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+   ]
+  },
+  {
    "id": "interac-2026-12",
    "date": "2026-12-05",
    "title": "Interac says hackers reached some bank reporting tools",
