@@ -8,7 +8,7 @@ Data updated Dec 7, 2026.
 
 ## Current alerts
 
-- [Update your Synology drive](https://whatdoiupdate.com/alerts/update-your-synology-drive-cve-2024-10441.html): Update this week: hackers are using this flaw. Affects Home storage drive (Synology, QNAP). Added Nov 18, 2026.
+- [Update your Synology drive](https://whatdoiupdate.com/alerts/update-your-synology-drive-cve-2024-10441.html): Update this week: hackers are using this flaw. Affects Synology drives (DSM and BeeStation). Added Nov 18, 2026.
 - [Update Chrome and restart it](https://whatdoiupdate.com/alerts/update-chrome-and-restart-it-cve-2026-125350.html): Update this week: hackers are using this flaw. Affects Chromebook, Chrome, Microsoft Edge, Brave, Opera or Vivaldi. Added Nov 10, 2026.
 - [Update Outlook](https://whatdoiupdate.com/alerts/update-outlook-cve-2026-124194.html): Update this week: hackers are using this flaw. Affects Microsoft Office (Word, Excel, PowerPoint), Outlook (desktop app). Added Nov 10, 2026.
 - [Make sure your Apple devices are up to date](https://whatdoiupdate.com/alerts/make-sure-your-apple-devices-are-up-to-date-cve-2024-27834.html): Update this week: hackers are using this flaw. Affects iPhone, iPad, Apple Watch, Apple TV, Mac, Safari. Added Nov 4, 2026.
@@ -17,10 +17,13 @@ Data updated Dec 7, 2026.
 
 ## News
 
+- [Cyberattack stalls Japan's biggest stock listing of 2026](https://whatdoiupdate.com/news/whi-ipo-2026-12.html): Heads up. Not home devices. Dec 7, 2026.
+- [LG battery maker shut its factories after a cyberattack](https://whatdoiupdate.com/news/lg-energy-2026-12.html): Heads up. Not home devices. Dec 7, 2026.
 - [Mixpanel says hackers got in through a software flaw](https://whatdoiupdate.com/news/mixpanel-2026-12.html): Heads up. Might affect you. Dec 5, 2026.
 - [Interac says hackers reached some bank reporting tools](https://whatdoiupdate.com/news/interac-2026-12.html): Heads up. Might affect you. Dec 5, 2026.
 - [FBI warns hackers use AI tools to attack organizations](https://whatdoiupdate.com/news/fbi-ai-attacks-2026-12.html): Heads up. Not home devices. Dec 5, 2026.
 - [OpenAI and Anthropic say they found the encryption flaws](https://whatdoiupdate.com/news/ai-labs-crypto-2026-12.html): Heads up. Not home devices. Dec 5, 2026.
+- [Japan's 109 Cinemas closes for three days after a hack](https://whatdoiupdate.com/news/109-cinemas-2026-12.html): Heads up. Might affect you. Dec 5, 2026.
 - [Woolworths says hackers reached 14M Australian records](https://whatdoiupdate.com/news/woolworths-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Texas environmental agency TCEQ hit by an IT outage](https://whatdoiupdate.com/news/tceq-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Roche looks into hackers' claim of stolen patient data](https://whatdoiupdate.com/news/roche-claim-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
@@ -28,6 +31,7 @@ Data updated Dec 7, 2026.
 - [Attackers target fixed flaws in clinic records app OpenEMR](https://whatdoiupdate.com/news/openemr-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [NRG Energy says hackers took some customer data](https://whatdoiupdate.com/news/nrg-energy-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Hack hit Edison's used-EV rebate applications](https://whatdoiupdate.com/news/maritz-sce-ev-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
+- [Hackers took US jail data and sent bomb threats](https://whatdoiupdate.com/news/inmate-data-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Project Gutenberg offline after a break-in defaced pages](https://whatdoiupdate.com/news/gutenberg-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [G.SKILL's website handed out malware-laced downloads](https://whatdoiupdate.com/news/gskill-downloads-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Greece took its tax portal offline after a cyberattack](https://whatdoiupdate.com/news/greece-taxisnet-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
@@ -38,10 +42,6 @@ Data updated Dec 7, 2026.
 - [Fake Meta Ads Manager iPhone apps stole Facebook logins](https://whatdoiupdate.com/news/meta-ads-fake-apps-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
 - [Globe and Mail says hackers saw subscriber contact info](https://whatdoiupdate.com/news/globe-and-mail-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
 - [FTC warns of fake home warranty letters](https://whatdoiupdate.com/news/ftc-home-warranty-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
-- [DoorDash says hackers used AI tools to get user data](https://whatdoiupdate.com/news/doordash-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
-- [ChristianDatingForFree says hackers copied member data](https://whatdoiupdate.com/news/cdff-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
-- [Some bank sites sent applicants' SSNs to Reddit and X](https://whatdoiupdate.com/news/bank-ssn-trackers-2026-12.html): Heads up. Might affect you. Dec 3, 2026.
-- [Accenture looks into hackers' claim of stolen client files](https://whatdoiupdate.com/news/accenture-inc-claim-2026-12.html): Heads up. Not home devices. Dec 3, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 

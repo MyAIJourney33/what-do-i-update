@@ -2,6 +2,16 @@
  "about": "Public corrections log, shown on how-we-work.html. Newest first. Add an entry whenever an alert, date or answer we showed was wrong.",
  "corrections": [
   {
+   "date": "2026-12-07",
+   "what": "The iPhone and iPad pages listed iPhone XR, XS, XS Max and iPad (7th generation) as no longer getting security updates and said to plan to replace them, and the app showed the same for those models.",
+   "fix": "Apple released a security update for these four models on Nov 9, 2026 (iOS and iPadOS 18.7.12). They now show as still getting updates. Alerts were not affected."
+  },
+  {
+   "date": "2026-12-07",
+   "what": "The Synology flaw alert said it affects \"Home storage drive (Synology, QNAP)\".",
+   "fix": "The flaw is in Synology's own software only. The alert and the storage drive page now say Synology drives (DSM and BeeStation), and that QNAP drives aren't affected."
+  },
+  {
    "date": "2026-11-23",
    "what": "The \"alerts updated\" date and the date on device pages showed the next day in the evening.",
    "fix": "Dates now follow the clock on your phone, and the pages use Eastern time. Alert content was not affected."
