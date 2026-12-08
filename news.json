@@ -453,6 +453,21 @@
    ]
   },
   {
+   "id": "ircc-access-cards-2026-12",
+   "date": "2026-12-04",
+   "title": "Canada's immigration staff ID card system was hacked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you work at Canada's immigration department (IRCC) with an access card: this was a hack. A staff memo says names, ID photos, birth dates and security levels were exposed. IRCC says staff can apply for government-paid identity protection and shouldn't let anyone use their pass.",
+   "if_not": "Nothing for you to do.",
+   "source": "CBC News, Dec 4, 2026",
+   "links": [
+    "https://www.cbc.ca/news/politics/cyber-attack-immigration-refugees-citizenship-canada-9.7449183"
+   ]
+  },
+  {
    "id": "cdff-2026-12",
    "date": "2026-12-03",
    "title": "ChristianDatingForFree says hackers copied member data",

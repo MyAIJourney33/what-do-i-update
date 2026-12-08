@@ -35,13 +35,13 @@ Data updated Dec 7, 2026.
 - [Attackers target fixed flaws in clinic records app OpenEMR](https://whatdoiupdate.com/news/openemr-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [NRG Energy says hackers took some customer data](https://whatdoiupdate.com/news/nrg-energy-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Hack hit Edison's used-EV rebate applications](https://whatdoiupdate.com/news/maritz-sce-ev-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
+- [Canada's immigration staff ID card system was hacked](https://whatdoiupdate.com/news/ircc-access-cards-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Hackers took US jail data and sent bomb threats](https://whatdoiupdate.com/news/inmate-data-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Project Gutenberg offline after a break-in defaced pages](https://whatdoiupdate.com/news/gutenberg-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [G.SKILL's website handed out malware-laced downloads](https://whatdoiupdate.com/news/gskill-downloads-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Greece took its tax portal offline after a cyberattack](https://whatdoiupdate.com/news/greece-taxisnet-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [GL.iNet adds steps for owners after its router hack](https://whatdoiupdate.com/news/glinet-update-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Texas state retirement portal ERS OnLine is down](https://whatdoiupdate.com/news/ers-texas-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
-- [US officials link CIA and FBI hacks to China, NYT says](https://whatdoiupdate.com/news/china-ai-agencies-2026-12.html): Heads up. Not home devices. Dec 4, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
