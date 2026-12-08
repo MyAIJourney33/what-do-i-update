@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -77,6 +77,70 @@
  },
  "items": [
   {
+   "id": "nhn-payco-2026-12",
+   "date": "2026-12-08",
+   "title": "South Korea's PAYCO says hackers exposed 5.7M users",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use NHN PAYCO in South Korea: this was a hack. Names, phone numbers and bank account numbers of about 5.7 million users were exposed, plus some users' ID numbers and ID images. PAYCO says passwords and card details weren't taken, and it's notifying affected users.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters (via WHBL), Dec 8, 2026",
+   "links": [
+    "https://whbl.com/2026/12/07/south-koreas-nhn-payco-says-data-breach-exposed-personal-information-of-about-6-million-users/"
+   ]
+  },
+  {
+   "id": "woolworths-online-2026-12",
+   "date": "2026-12-08",
+   "title": "Woolworths shuts online shopping after more hacking",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you shop with Woolworths, BIG W or Milkrun in Australia or New Zealand: Woolworths says cyber criminals may have reached more of its systems, so it shut online shopping and Everyday Rewards for now. Stores are open. Woolworths warns to watch for unusual messages using its name.",
+   "if_not": "Nothing for you to do.",
+   "source": "Woolworths Group via ASX announcements, Dec 8, 2026; Woolworths Group updates, Dec 8, 2026",
+   "links": [
+    "https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf",
+    "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html"
+   ]
+  },
+  {
+   "id": "nestle-claim-2026-12",
+   "date": "2026-12-07",
+   "title": "Nestlé looks into hackers' claim of stolen staff data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you work at Nestlé: hacker groups claim they took staff records, ID photos and payment logs, and are demanding money. Nestlé says it's investigating with outside experts and hasn't seen any impact on its operations. The claims don't mention shoppers' data.",
+   "if_not": "Nothing for you to do.",
+   "source": "Nestlé statement, Dec 7, 2026; SecurityWeek, Dec 8, 2026",
+   "links": [
+    "https://www.nestle.com/ask-nestle/our-company/answers/cyber-security-incident",
+    "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/"
+   ]
+  },
+  {
+   "id": "hashicorp-ci-2026-12",
+   "date": "2026-12-07",
+   "title": "HashiCorp says hackers hit the systems that build its tools",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use Terraform, Vault or other HashiCorp tools at work: attackers hijacked two of its GitHub bot accounts and may have reached keys used to sign its software. HashiCorp says it found no tampered releases, and advises temporarily avoiding automatic upgrades.",
+   "if_not": "Nothing for you to do.",
+   "source": "HashiCorp security bulletin HCSEC-2026-64, Dec 7, 2026; The Hacker News, Dec 8, 2026; The Register, Dec 7, 2026",
+   "links": [
+    "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+    "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+    "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969"
+   ]
+  },
+  {
    "id": "agco-ptx-2026-12",
    "date": "2026-12-07",
    "title": "Farm gear maker AGCO says a hack delayed PTx orders",
@@ -148,6 +212,21 @@
    "source": "Reuters, Dec 7, 2026",
    "links": [
     "https://www.internazionale.it/ultime-notizie-reuters/2026/12/07/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans"
+   ]
+  },
+  {
+   "id": "principal-2026-12",
+   "date": "2026-12-06",
+   "title": "Principal took systems offline after a security incident",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have a 401(k), pension or insurance with Principal: the company says it found suspicious activity on Dec 2 and took its website, app and call centers offline. It says it hasn't found any impact to customer data or accounts, and is bringing systems back online.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer (Principal statement), Dec 6, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
    ]
   },
   {
@@ -234,10 +313,10 @@
    "verdict": "heads_up",
    "if_affected": "",
    "if_not": "A follow-up to this week's encryption warning, not a hack of your devices. The two AI companies say their researchers found the weaknesses, which have always existed, and that they aren't an immediate threat to the public. Nothing to update.",
-   "source": "The Hacker News, Dec 5, 2026; Anthropic and OpenAI joint statement, Dec 5, 2026",
+   "source": "Anthropic and OpenAI joint statement, Dec 5, 2026; The Hacker News, Dec 5, 2026",
    "links": [
-    "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-    "https://www.anthropic.com/news/joint-statement-cryptography"
+    "https://www.anthropic.com/news/joint-statement-cryptography",
+    "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
    ]
   },
   {
@@ -446,10 +525,10 @@
    "reach": "maybe",
    "if_affected": "If you're a Woolworths or Everyday Rewards member in Australia: this was a hack. Names, birth dates, addresses, emails, phones and rewards card numbers were taken, not bank details or passwords. Woolworths says a sample appeared on the dark web, not yet verified, and warns of scam calls, texts and emails.",
    "if_not": "Nothing for you to do.",
-   "source": "BleepingComputer, Dec 4, 2026; Woolworths Group updates, Dec 4 and Dec 7, 2026",
+   "source": "Woolworths Group updates, Dec 4 and Dec 7, 2026; BleepingComputer, Dec 4, 2026",
    "links": [
-    "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-    "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html"
+    "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
+    "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
    ]
   },
   {
@@ -624,10 +703,10 @@
    "verdict": "heads_up",
    "if_affected": "",
    "if_not": "An attack on Perplexity's servers that failed. Perplexity says an automated AI agent probed its systems for two weeks but reached no internal services, customer data or secrets. Nothing to update.",
-   "source": "BleepingComputer, Dec 2, 2026; Perplexity report, Dec 2, 2026",
+   "source": "Perplexity report, Dec 2, 2026; BleepingComputer, Dec 2, 2026",
    "links": [
-    "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-    "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+    "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+    "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
    ]
   },
   {
@@ -913,10 +992,10 @@
    "reach": "maybe",
    "if_affected": "If you work for the Port of Rotterdam Authority: this was a hack. It says employees' names, job titles, work phone numbers and emails were accessed. It says shipping wasn't affected and it has no sign customer or supplier data was taken.",
    "if_not": "Nothing for you to do.",
-   "source": "BleepingComputer, Dec 3, 2026; Port of Rotterdam Authority statement, Nov 30, 2026",
+   "source": "Port of Rotterdam Authority statement, Nov 30, 2026; BleepingComputer, Dec 3, 2026",
    "links": [
-    "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-    "https://www.portofrotterdam.com/en/news-and-press-releases/port-rotterdam-authority-investigates-cyber-incident"
+    "https://www.portofrotterdam.com/en/news-and-press-releases/port-rotterdam-authority-investigates-cyber-incident",
+    "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
    ]
   },
   {
@@ -978,11 +1057,11 @@
    "reach": "maybe",
    "if_affected": "If you used Canada's export permit system or other federal online services: this was a hack. Canada says about 125,000 export permit documents were affected and it notified the roughly 4,600 people and organizations involved. Some public sites and services may go offline while it patches.",
    "if_not": "Nothing for you to do.",
-   "source": "SecurityWeek, Dec 2, 2026; The Hacker News, Dec 1, 2026; Global Affairs Canada statement, Nov 30, 2026",
+   "source": "Global Affairs Canada statement, Nov 30, 2026; SecurityWeek, Dec 2, 2026; The Hacker News, Dec 1, 2026",
    "links": [
+    "https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html",
     "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
-    "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-    "https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html"
+    "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
    ]
   },
   {
@@ -1041,10 +1120,10 @@
    "verdict": "heads_up",
    "if_affected": "",
    "if_not": "A Japanese power company's business data, not your devices or accounts. JERA says email addresses and business partner data may have leaked, power supply wasn't affected, and it found no card data taken. Nothing to update.",
-   "source": "SecurityWeek, Dec 1, 2026; JERA notice, Nov 30, 2026",
+   "source": "JERA notice, Nov 30, 2026; SecurityWeek, Dec 1, 2026",
    "links": [
-    "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
-    "https://www.jera.co.jp/news/notice/20261130_2616"
+    "https://www.jera.co.jp/news/notice/20261130_2616",
+    "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/"
    ]
   },
   {
@@ -1073,10 +1152,10 @@
    "reach": "maybe",
    "if_affected": "If you have Pacific Blue Cross benefits in B.C.: this was a cyber incident. Its website is down and it hasn't said whether data was taken. It asks members to hold claims and receipts for now, and says it never asks for passwords or banking details.",
    "if_not": "Nothing for you to do.",
-   "source": "BleepingComputer, Nov 30, 2026; Pacific Blue Cross notice, Nov 28, 2026",
+   "source": "Pacific Blue Cross notice, Nov 28, 2026; BleepingComputer, Nov 30, 2026",
    "links": [
-    "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-    "https://www.pac.bluecross.ca/"
+    "https://www.pac.bluecross.ca/",
+    "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/"
    ]
   },
   {
@@ -1168,10 +1247,10 @@
    "reach": "maybe",
    "if_affected": "If you have an easyDNS account: this was a hack. easyDNS says contact details and limited billing data were taken, but no full card numbers. It says easyMail users should change their mailbox password, and it will reset account passwords at next login. Expect phishing.",
    "if_not": "Nothing for you to do.",
-   "source": "BleepingComputer, Nov 30, 2026; easyDNS notice, Nov 27, 2026",
+   "source": "easyDNS notice, Nov 27, 2026; BleepingComputer, Nov 30, 2026",
    "links": [
-    "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-    "https://easydns.com/blog/2026/11/27/easydns-data-breach/"
+    "https://easydns.com/blog/2026/11/27/easydns-data-breach/",
+    "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
    ]
   },
   {
@@ -1199,11 +1278,11 @@
    "reach": "maybe",
    "if_affected": "If you or your child have a College Board account (SAT, AP, CSS Profile): this was a hack. College Board says hackers saw basic account info and reset some passwords, not test scores. New accounts and CSS Profile are paused for now; expect password reset notices.",
    "if_not": "Nothing for you to do.",
-   "source": "BleepingComputer, Nov 28, 2026; PBS NewsHour (AP), Nov 30, 2026; College Board security update, Nov 27, 2026",
+   "source": "College Board security update, Nov 27, 2026; BleepingComputer, Nov 28, 2026; PBS NewsHour (AP), Nov 30, 2026",
    "links": [
+    "https://newsroom.collegeboard.org/securityupdate",
     "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-    "https://www.pbs.org/newshour/education/nonprofit-that-runs-sat-says-some-student-accounts-were-hacked",
-    "https://newsroom.collegeboard.org/securityupdate"
+    "https://www.pbs.org/newshour/education/nonprofit-that-runs-sat-says-some-student-accounts-were-hacked"
    ]
   },
   {
@@ -1291,10 +1370,10 @@
    "reach": "maybe",
    "if_affected": "If you shop at New Balance's Japan online store: this was a hack at a marketing vendor. The company says birth dates, gender and purchases were exposed, not names, cards or passwords. It's emailing those affected and says it never asks for card details or passwords.",
    "if_not": "Nothing for you to do.",
-   "source": "BleepingComputer, Nov 29, 2026; New Balance Japan notice, Nov 26, 2026",
+   "source": "New Balance Japan notice, Nov 26, 2026; BleepingComputer, Nov 29, 2026",
    "links": [
-    "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-    "https://company.newbalance.jp/press/2026/p-74134"
+    "https://company.newbalance.jp/press/2026/p-74134",
+    "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
    ]
   },
   {
@@ -1368,10 +1447,10 @@
    "reach": "maybe",
    "if_affected": "If you use the myColorado app: this was a hack. The state says uploaded documents like passports, vehicle registrations and insurance cards were accessed for roughly 100,000 people, but not payment information. The app is offline, and the state says it will notify those affected directly.",
    "if_not": "Nothing for you to do.",
-   "source": "SecurityWeek, Nov 27, 2026; Colorado Office of Information Technology, Nov 25, 2026",
+   "source": "Colorado Office of Information Technology, Nov 25, 2026; SecurityWeek, Nov 27, 2026",
    "links": [
-    "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
-    "https://oit.colorado.gov/press-releases/office-of-information-technology-oit-provides-status-update-on-mycolorado"
+    "https://oit.colorado.gov/press-releases/office-of-information-technology-oit-provides-status-update-on-mycolorado",
+    "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/"
    ]
   },
   {
