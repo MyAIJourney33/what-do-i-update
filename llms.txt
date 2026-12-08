@@ -18,6 +18,7 @@ Data updated Dec 8, 2026.
 ## News
 
 - [Woolworths shuts online shopping after more hacking](https://whatdoiupdate.com/news/woolworths-online-2026-12.html): Heads up. Might affect you. Dec 8, 2026.
+- [South Korea's PAYCO says hackers exposed 5.7M users](https://whatdoiupdate.com/news/nhn-payco-2026-12.html): Heads up. Might affect you. Dec 8, 2026.
 - [Cyberattack stalls Japan's biggest stock listing of 2026](https://whatdoiupdate.com/news/whi-ipo-2026-12.html): Heads up. Not home devices. Dec 7, 2026.
 - [South Korea's NHN Cloud says hackers got into servers](https://whatdoiupdate.com/news/nhn-cloud-2026-12.html): Heads up. Not home devices. Dec 7, 2026.
 - [Nestlé looks into hackers' claim of stolen staff data](https://whatdoiupdate.com/news/nestle-claim-2026-12.html): Heads up. Might affect you. Dec 7, 2026.
@@ -41,7 +42,6 @@ Data updated Dec 8, 2026.
 - [Hack hit Edison's used-EV rebate applications](https://whatdoiupdate.com/news/maritz-sce-ev-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Canada's immigration staff ID card system was hacked](https://whatdoiupdate.com/news/ircc-access-cards-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Hackers took US jail data and sent bomb threats](https://whatdoiupdate.com/news/inmate-data-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
-- [Project Gutenberg offline after a break-in defaced pages](https://whatdoiupdate.com/news/gutenberg-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
