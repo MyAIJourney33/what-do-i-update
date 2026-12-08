@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -77,6 +77,55 @@
  },
  "items": [
   {
+   "id": "woolworths-online-2026-12",
+   "date": "2026-12-08",
+   "title": "Woolworths shuts online shopping after more hacking",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you shop with Woolworths, BIG W or Milkrun in Australia or New Zealand: Woolworths says cyber criminals may have reached more of its systems, so it shut online shopping and Everyday Rewards for now. Stores are open. Woolworths warns to watch for unusual messages using its name.",
+   "if_not": "Nothing for you to do.",
+   "source": "Woolworths Group via ASX announcements, Dec 8, 2026; Woolworths Group updates, Dec 8, 2026",
+   "links": [
+    "https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf",
+    "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html"
+   ]
+  },
+  {
+   "id": "nestle-claim-2026-12",
+   "date": "2026-12-07",
+   "title": "Nestlé looks into hackers' claim of stolen staff data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you work at Nestlé: hacker groups claim they took staff records, ID photos and payment logs, and are demanding money. Nestlé says it's investigating with outside experts and hasn't seen any impact on its operations. The claims don't mention shoppers' data.",
+   "if_not": "Nothing for you to do.",
+   "source": "SecurityWeek, Dec 8, 2026; Nestlé statement, Dec 7, 2026",
+   "links": [
+    "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+    "https://www.nestle.com/ask-nestle/our-company/answers/cyber-security-incident"
+   ]
+  },
+  {
+   "id": "hashicorp-ci-2026-12",
+   "date": "2026-12-07",
+   "title": "HashiCorp says hackers hit the systems that build its tools",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use Terraform, Vault or other HashiCorp tools at work: attackers hijacked two of its GitHub bot accounts and may have reached keys used to sign its software. HashiCorp says it found no tampered releases, and advises temporarily avoiding automatic upgrades.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Hacker News, Dec 8, 2026; The Register, Dec 7, 2026; HashiCorp security bulletin HCSEC-2026-64, Dec 7, 2026",
+   "links": [
+    "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+    "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969",
+    "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
+   ]
+  },
+  {
    "id": "agco-ptx-2026-12",
    "date": "2026-12-07",
    "title": "Farm gear maker AGCO says a hack delayed PTx orders",
@@ -148,6 +197,21 @@
    "source": "Reuters, Dec 7, 2026",
    "links": [
     "https://www.internazionale.it/ultime-notizie-reuters/2026/12/07/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans"
+   ]
+  },
+  {
+   "id": "principal-2026-12",
+   "date": "2026-12-06",
+   "title": "Principal took systems offline after a security incident",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have a 401(k), pension or insurance with Principal: the company says it found suspicious activity on Dec 2 and took its website, app and call centers offline. It says it hasn't found any impact to customer data or accounts, and is bringing systems back online.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer (Principal statement), Dec 6, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
    ]
   },
   {
