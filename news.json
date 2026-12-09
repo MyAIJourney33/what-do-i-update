@@ -77,6 +77,36 @@
  },
  "items": [
   {
+   "id": "ibc-bank-2026-12",
+   "date": "2026-12-08",
+   "title": "International Bank of Commerce says a hacker took data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank with International Bank of Commerce: this was a hack. The bank says a hacker posing as staff tricked an employee, took names, account numbers, addresses, Social Security and ID numbers, then demanded money. It says no funds were at risk and it will notify affected people.",
+   "if_not": "Nothing for you to do.",
+   "source": "International Bancshares SEC filing (Form 8-K), Dec 8, 2026",
+   "links": [
+    "https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/iboc-20261202x8k.htm"
+   ]
+  },
+  {
+   "id": "australia-post-2026-12",
+   "date": "2026-12-08",
+   "title": "Australia Post says hackers reached customer data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you send or get parcels with Australia Post: this was a hack. It says customer data was limited to names, addresses and emails, with no bank, card or ID details, and it's contacting those affected. It says never share passwords or codes, and check callers through official channels.",
+   "if_not": "Nothing for you to do.",
+   "source": "Australia Post statement, Dec 8, 2026",
+   "links": [
+    "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident"
+   ]
+  },
+  {
    "id": "nhn-payco-2026-12",
    "date": "2026-12-08",
    "title": "South Korea's PAYCO says hackers exposed 5.7M users",
@@ -105,6 +135,36 @@
    "links": [
     "https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf",
     "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html"
+   ]
+  },
+  {
+   "id": "avant-2026-12",
+   "date": "2026-12-07",
+   "title": "Online lender Avant reports data on 11M people exposed",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've had an Avant loan or card: this was a hack. Avant says someone used a vendor's login to reach its data from April 8 to late October; it reported about 11 million people affected. It's emailing free credit monitoring and says to check statements and credit reports.",
+   "if_not": "Nothing for you to do.",
+   "source": "Oregon Department of Justice breach list, Dec 7, 2026; California Attorney General breach list (Avant notice), Dec 7, 2026",
+   "links": [
+    "https://justice.oregon.gov/consumer/databreach/",
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-634041"
+   ]
+  },
+  {
+   "id": "state-dept-shifts-2026-12",
+   "date": "2026-12-07",
+   "title": "Hackers hit a State Department payment tool for embassies",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "A tool US embassies use to pay staff costs like housing, schools and payroll, not your devices or accounts. Reuters, citing NBC News, says it was shut down after a breach; an official says the flaw was patched. Nothing to update.",
+   "source": "Reuters (via WHBL), Dec 7, 2026",
+   "links": [
+    "https://whbl.com/2026/12/07/us-state-department-payment-tool-shifts-shuts-down-after-hack-nbc-news-reports/"
    ]
   },
   {
@@ -237,10 +297,11 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If your workplace runs its own Microsoft Exchange email server: Microsoft says hackers are using a flaw in Outlook on the web and there's no patch yet. It says to keep its emergency mitigation turned on. Microsoft's cloud Exchange Online isn't affected.",
+   "if_affected": "If your workplace runs its own Microsoft Exchange email server: Microsoft says hackers are using a flaw in Outlook on the web and there's no permanent fix yet. It says to keep its emergency mitigation turned on. Microsoft's cloud Exchange Online isn't affected.",
    "if_not": "Nothing for you to do.",
-   "source": "SecurityWeek, Dec 7, 2026",
+   "source": "Microsoft Security Response Center (CVE-2026-145693), Dec 6, 2026; SecurityWeek, Dec 7, 2026",
    "links": [
+    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
     "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
    ]
   },
@@ -1459,11 +1520,12 @@
    "title": "Boston Scientific says hackers took some personal data",
    "affects": [],
    "verdict": "heads_up",
-   "if_affected": "If Boston Scientific sends you a breach letter: hackers tricked staff by phone and downloaded data in May. The company says Social Security numbers and financial details weren't included, and its medical devices and remote monitoring weren't affected. It says to be wary of messages urging quick action.",
+   "if_affected": "If Boston Scientific sends you a breach letter: hackers tricked staff by phone and downloaded data in May; it told Oregon 177,789 people were affected. The company says Social Security numbers and financial details weren't included, and its devices and remote monitoring weren't affected. It says to be wary of urgent messages.",
    "if_not": "Nothing for you to do.",
-   "source": "California Attorney General breach list (Boston Scientific notice), Nov 25, 2026",
+   "source": "California Attorney General breach list (Boston Scientific notice), Nov 25, 2026; Oregon Department of Justice breach list, Dec 7, 2026",
    "links": [
-    "https://oag.ca.gov/ecrime/databreach/reports/sb24-633449"
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-633449",
+    "https://justice.oregon.gov/consumer/databreach/"
    ],
    "reach": "maybe",
    "kind": "hack"

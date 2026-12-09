@@ -19,12 +19,16 @@ Data updated Dec 8, 2026.
 
 - [Woolworths shuts online shopping after more hacking](https://whatdoiupdate.com/news/woolworths-online-2026-12.html): Heads up. Might affect you. Dec 8, 2026.
 - [South Korea's PAYCO says hackers exposed 5.7M users](https://whatdoiupdate.com/news/nhn-payco-2026-12.html): Heads up. Might affect you. Dec 8, 2026.
+- [International Bank of Commerce says a hacker took data](https://whatdoiupdate.com/news/ibc-bank-2026-12.html): Heads up. Might affect you. Dec 8, 2026.
+- [Australia Post says hackers reached customer data](https://whatdoiupdate.com/news/australia-post-2026-12.html): Heads up. Might affect you. Dec 8, 2026.
 - [Cyberattack stalls Japan's biggest stock listing of 2026](https://whatdoiupdate.com/news/whi-ipo-2026-12.html): Heads up. Not home devices. Dec 7, 2026.
+- [Hackers hit a State Department payment tool for embassies](https://whatdoiupdate.com/news/state-dept-shifts-2026-12.html): Heads up. Not home devices. Dec 7, 2026.
 - [South Korea's NHN Cloud says hackers got into servers](https://whatdoiupdate.com/news/nhn-cloud-2026-12.html): Heads up. Not home devices. Dec 7, 2026.
 - [Nestlé looks into hackers' claim of stolen staff data](https://whatdoiupdate.com/news/nestle-claim-2026-12.html): Heads up. Might affect you. Dec 7, 2026.
 - [LG battery maker shut its factories after a cyberattack](https://whatdoiupdate.com/news/lg-energy-2026-12.html): Heads up. Not home devices. Dec 7, 2026.
 - [HashiCorp says hackers hit the systems that build its tools](https://whatdoiupdate.com/news/hashicorp-ci-2026-12.html): Heads up. Might affect you. Dec 7, 2026.
 - [DoorDash's stolen data holds 274 million emails](https://whatdoiupdate.com/news/doordash-hibp-2026-12.html): Heads up. Might affect you. Dec 7, 2026.
+- [Online lender Avant reports data on 11M people exposed](https://whatdoiupdate.com/news/avant-2026-12.html): Heads up. Might affect you. Dec 7, 2026.
 - [Farm gear maker AGCO says a hack delayed PTx orders](https://whatdoiupdate.com/news/agco-ptx-2026-12.html): Heads up. Might affect you. Dec 7, 2026.
 - [Principal took systems offline after a security incident](https://whatdoiupdate.com/news/principal-2026-12.html): Heads up. Might affect you. Dec 6, 2026.
 - [Hackers use an unpatched flaw in Exchange email servers](https://whatdoiupdate.com/news/exchange-owa-2026-12.html): Heads up. Might affect you. Dec 6, 2026.
@@ -38,10 +42,6 @@ Data updated Dec 8, 2026.
 - [Roche looks into hackers' claim of stolen patient data](https://whatdoiupdate.com/news/roche-claim-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Fake Roblox tools on YouTube spread password stealers](https://whatdoiupdate.com/news/roblox-youtube-malware-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 - [Attackers target fixed flaws in clinic records app OpenEMR](https://whatdoiupdate.com/news/openemr-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
-- [NRG Energy says hackers took some customer data](https://whatdoiupdate.com/news/nrg-energy-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
-- [Hack hit Edison's used-EV rebate applications](https://whatdoiupdate.com/news/maritz-sce-ev-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
-- [Canada's immigration staff ID card system was hacked](https://whatdoiupdate.com/news/ircc-access-cards-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
-- [Hackers took US jail data and sent bomb threats](https://whatdoiupdate.com/news/inmate-data-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
