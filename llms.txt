@@ -24,6 +24,7 @@ Data updated Dec 9, 2026.
 - [Australia Post says hackers reached customer data](https://whatdoiupdate.com/news/australia-post-2026-12.html): Heads up. Might affect you. Dec 8, 2026.
 - [Cyberattack stalls Japan's biggest stock listing of 2026](https://whatdoiupdate.com/news/whi-ipo-2026-12.html): Heads up. Not home devices. Dec 7, 2026.
 - [Hackers hit a State Department payment tool for embassies](https://whatdoiupdate.com/news/state-dept-shifts-2026-12.html): Heads up. Not home devices. Dec 7, 2026.
+- [Seibu Prince Club says data on 2.86M members leaked](https://whatdoiupdate.com/news/seibu-prince-club-2026-12.html): Heads up. Might affect you. Dec 7, 2026.
 - [South Korea's NHN Cloud says hackers got into servers](https://whatdoiupdate.com/news/nhn-cloud-2026-12.html): Heads up. Not home devices. Dec 7, 2026.
 - [Nestlé looks into hackers' claim of stolen staff data](https://whatdoiupdate.com/news/nestle-claim-2026-12.html): Heads up. Might affect you. Dec 7, 2026.
 - [Munich Re and ERGO took systems offline after cyberattacks](https://whatdoiupdate.com/news/munich-re-ergo-2026-12.html): Heads up. Might affect you. Dec 7, 2026.
@@ -41,7 +42,6 @@ Data updated Dec 9, 2026.
 - [FBI warns hackers use AI tools to attack organizations](https://whatdoiupdate.com/news/fbi-ai-attacks-2026-12.html): Heads up. Not home devices. Dec 5, 2026.
 - [OpenAI and Anthropic say they found the encryption flaws](https://whatdoiupdate.com/news/ai-labs-crypto-2026-12.html): Heads up. Not home devices. Dec 5, 2026.
 - [Japan's 109 Cinemas closes for three days after a hack](https://whatdoiupdate.com/news/109-cinemas-2026-12.html): Heads up. Might affect you. Dec 5, 2026.
-- [Woolworths says hackers reached 14M Australian records](https://whatdoiupdate.com/news/woolworths-2026-12.html): Heads up. Might affect you. Dec 4, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 

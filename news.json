@@ -321,6 +321,21 @@
    ]
   },
   {
+   "id": "seibu-prince-club-2026-12",
+   "date": "2026-12-07",
+   "title": "Seibu Prince Club says data on 2.86M members leaked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're a SEIBU PRINCE CLUB member (Seibu railways, Prince Hotels): Seibu says a hacker took names, addresses, birth dates and PASMO numbers, but no passwords or card numbers. Seibu says not to open links in unexpected messages; it never asks for passwords or card numbers.",
+   "if_not": "Nothing for you to do.",
+   "source": "Seibu Holdings and Seibu Prince Hotels Worldwide statement, Dec 7, 2026",
+   "links": [
+    "https://d18slle4wlf9ku.cloudfront.net/seibuprince.com-1509694152/cms/pressroom/20261207_en.pdf"
+   ]
+  },
+  {
    "id": "stanchart-2026-12",
    "date": "2026-12-06",
    "title": "Standard Chartered paused online banking over a security scare",
