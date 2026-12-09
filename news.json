@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -77,6 +77,22 @@
  },
  "items": [
   {
+   "id": "windows-dec-2026",
+   "date": "2026-12-08",
+   "title": "Windows December update fixes a sign-in screen flaw",
+   "kind": "fix",
+   "affects": [
+    "windows"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "Not a hack. Microsoft's December update fixes a publicly known flaw that let someone holding your PC use Narrator to get past the sign-in screen. Microsoft says it's not being used in attacks. Install the update when Windows offers it: Settings › Windows Update.",
+   "if_not": "Nothing for you to do.",
+   "source": "SecurityWeek (Microsoft advisory CVE-2026-135312), Dec 8, 2026",
+   "links": [
+    "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
+   ]
+  },
+  {
    "id": "ibc-bank-2026-12",
    "date": "2026-12-08",
    "title": "International Bank of Commerce says a hacker took data",
@@ -138,6 +154,36 @@
    ]
   },
   {
+   "id": "emas-2026-12",
+   "date": "2026-12-07",
+   "title": "English ambulance service EMAS reports a data breach",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've been a patient of East Midlands Ambulance Service in England: it's investigating a data breach after a cyber incident and says it will contact anyone affected. 999 and ambulances are working normally. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "BBC News, Dec 7, 2026",
+   "links": [
+    "https://www.bbc.com/news/articles/c98r748k76e0o"
+   ]
+  },
+  {
+   "id": "munich-re-ergo-2026-12",
+   "date": "2026-12-07",
+   "title": "Munich Re and ERGO took systems offline after cyberattacks",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're insured with ERGO or Munich Re: the group says it detected cyberattacks and took all its internet-facing systems offline worldwide. It's restarting services step by step, and some will stay unavailable for a while. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Munich Re statement, Dec 7, 2026",
+   "links": [
+    "https://www.munichre.com/en/company/media-relations/statements/2026/statement-2026-12-07.html"
+   ]
+  },
+  {
    "id": "avant-2026-12",
    "date": "2026-12-07",
    "title": "Online lender Avant reports data on 11M people exposed",
@@ -191,9 +237,9 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you use Terraform, Vault or other HashiCorp tools at work: attackers hijacked two of its GitHub bot accounts and may have reached keys used to sign its software. HashiCorp says it found no tampered releases, and advises temporarily avoiding automatic upgrades.",
+   "if_affected": "If you use Terraform, Vault or other HashiCorp tools at work: attackers hijacked two of its GitHub bot accounts. HashiCorp's Dec 8 update says its signing key wasn't compromised and it found no tampered releases. It still advises temporarily avoiding automatic upgrades.",
    "if_not": "Nothing for you to do.",
-   "source": "HashiCorp security bulletin HCSEC-2026-64, Dec 7, 2026; The Hacker News, Dec 8, 2026; The Register, Dec 7, 2026",
+   "source": "HashiCorp security bulletin HCSEC-2026-64, Dec 7 and 8, 2026; The Hacker News, Dec 8, 2026; The Register, Dec 7, 2026",
    "links": [
     "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
     "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
@@ -275,6 +321,21 @@
    ]
   },
   {
+   "id": "stanchart-2026-12",
+   "date": "2026-12-06",
+   "title": "Standard Chartered paused online banking over a security scare",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank with Standard Chartered: it says it saw unusual but limited activity, so it suspended internet and mobile banking in a number of countries as a precaution. It is restoring services step by step. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Standard Chartered statement, Dec 7, 2026",
+   "links": [
+    "https://www.sc.com/en/press-release/retail-online-mobile-banking-service-update/"
+   ]
+  },
+  {
    "id": "principal-2026-12",
    "date": "2026-12-06",
    "title": "Principal took systems offline after a security incident",
@@ -297,12 +358,13 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If your workplace runs its own Microsoft Exchange email server: Microsoft says hackers are using a flaw in Outlook on the web and there's no permanent fix yet. It says to keep its emergency mitigation turned on. Microsoft's cloud Exchange Online isn't affected.",
+   "if_affected": "If your workplace runs its own Microsoft Exchange email server: Microsoft says hackers are using a flaw in Outlook on the web, and its December 8 updates don't fix it yet. Keep Microsoft's emergency mitigation turned on. Microsoft's cloud Exchange Online isn't affected.",
    "if_not": "Nothing for you to do.",
-   "source": "Microsoft Security Response Center (CVE-2026-145693), Dec 6, 2026; SecurityWeek, Dec 7, 2026",
+   "source": "Microsoft Security Response Center (CVE-2026-145693), Dec 6, 2026; SecurityWeek, Dec 7 and 8, 2026",
    "links": [
     "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693",
-    "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
+    "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+    "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
    ]
   },
   {
