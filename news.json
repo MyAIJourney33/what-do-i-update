@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -73,9 +73,104 @@
     "https://support.apple.com/en-us/149228",
     "https://support.apple.com/en-us/149229"
    ]
+  },
+  "CVE-2026-23871": {
+   "title": "Update WhatsApp on Android",
+   "why": "WhatsApp fixed a flaw it says may have been abused with spam messages: a crafted ad-reply message could reveal your phone's IP address to the sender. It affects WhatsApp and WhatsApp Business for Android. Update from the Play Store.",
+   "source": "WhatsApp security advisory, November 2026",
+   "fixed": "WhatsApp and WhatsApp Business for Android 2.26.17.4 or newer",
+   "links": [
+    "https://www.whatsapp.com/security/advisories/2026/"
+   ]
+  },
+  "CVE-2026-142748": {
+   "title": "Install Windows' December update",
+   "why": "Microsoft fixed a .NET flaw hackers are already using against computers that run its IIS web server, mostly business servers. Installing the December update fixes it: Settings › Windows Update.",
+   "source": "Microsoft Security Response Center (CVE-2026-142748), Dec 8, 2026; SecurityWeek, Dec 9, 2026",
+   "fixed": "Windows security updates of December 8, 2026 or newer",
+   "links": [
+    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+    "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
+   ]
   }
  },
  "items": [
+  {
+   "id": "bunnings-2026-12",
+   "date": "2026-12-10",
+   "title": "Bunnings says hackers took customer contact details",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have a Bunnings or PowerPass account in Australia or New Zealand: this was a hack. Bunnings says names, emails and phone numbers of about 70,000 customers and suppliers were taken, but no passwords or card details. It says to watch for suspicious emails, texts or calls.",
+   "if_not": "Nothing for you to do.",
+   "source": "Bunnings statement, Dec 10, 2026",
+   "links": [
+    "https://www.bunnings.com.au/media-centre/media-releases/2026/notice-regarding-bunnings-data-breach"
+   ]
+  },
+  {
+   "id": "fbi-shinyhunters-2026-12",
+   "date": "2026-12-10",
+   "title": "Lawmaker says FBI hack exposed 100,000+ people's data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you work for the federal government or the FBI: this was a hack. A US lawmaker told Reuters that hackers who broke into the FBI this year took data on over 100,000 people, including security clearance files on White House staff, judges and congressional aides. The FBI didn't comment.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters, Dec 10, 2026",
+   "links": [
+    "https://whbl.com/2026/12/10/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-staff-lawmaker-says/"
+   ]
+  },
+  {
+   "id": "chatgpt-outage-2026-12",
+   "date": "2026-12-10",
+   "title": "ChatGPT's website and Codex hit errors Thursday",
+   "kind": "outage",
+   "affects": [
+    "ai-apps"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "If ChatGPT wouldn't load your chats this morning: OpenAI reported elevated errors on ChatGPT's website and Codex from 5:03 am ET, said it found the cause and was rolling out a fix. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 10, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/"
+   ]
+  },
+  {
+   "id": "unemployment-sites-2026-12",
+   "date": "2026-12-09",
+   "title": "Unemployment benefit sites down in several states",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you claim unemployment in Texas, Maryland, New Jersey, Wisconsin, Kansas, Pennsylvania, South Carolina or South Dakota: Reuters says those states' benefit sites were down Wednesday. Maryland says it took its system offline after a cybersecurity incident to protect user data.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters, Dec 9, 2026",
+   "links": [
+    "https://whbl.com/2026/12/09/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack/"
+   ]
+  },
+  {
+   "id": "megaport-2026-12",
+   "date": "2026-12-09",
+   "title": "Cloud firm Megaport says hackers reached some servers",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If your workplace uses Megaport's Latitude.sh servers: this was a hack. Megaport says a back-office database with limited customer information appears to have been accessed, and it paused some virtual machines. It says its network wasn't affected.",
+   "if_not": "Nothing for you to do.",
+   "source": "Megaport via ASX announcements, Dec 9, 2026",
+   "links": [
+    "https://announcements.asx.com.au/asxpdf/20261209/pdf/077n3ls9tdxg8n.pdf"
+   ]
+  },
   {
    "id": "nemesiis-2026-12",
    "date": "2026-12-09",
