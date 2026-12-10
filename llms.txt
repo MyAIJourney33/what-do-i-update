@@ -20,7 +20,7 @@ Data updated Dec 10, 2026.
 ## News
 
 - [Lawmaker says FBI hack exposed 100,000+ people's data](https://whatdoiupdate.com/news/fbi-shinyhunters-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
-- [ChatGPT on the web and Codex had errors for hours](https://whatdoiupdate.com/news/chatgpt-outage-2026-12.html): Heads up. Affects: AI chat apps (ChatGPT, Gemini, Claude, Grok). Dec 10, 2026.
+- [ChatGPT's website and Codex hit errors Thursday](https://whatdoiupdate.com/news/chatgpt-outage-2026-12.html): Heads up. Affects: AI chat apps (ChatGPT, Gemini, Claude, Grok). Dec 10, 2026.
 - [Bunnings says hackers took customer contact details](https://whatdoiupdate.com/news/bunnings-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 - [Unemployment benefit sites down in several states](https://whatdoiupdate.com/news/unemployment-sites-2026-12.html): Heads up. Might affect you. Dec 9, 2026.
 - [Hackers break into Windows web servers through a new flaw](https://whatdoiupdate.com/news/nemesiis-2026-12.html): Heads up. Might affect you. Dec 9, 2026.
