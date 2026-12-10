@@ -92,6 +92,11 @@ Data updated Dec 10, 2026.
 ## Common questions
 
 - [Do I need to update my PDF reader right now?](https://whatdoiupdate.com/questions/pdf-reader.html)
+- [Does my phone need an update right now?](https://whatdoiupdate.com/questions/phone.html)
+- [Does my web browser need an update right now?](https://whatdoiupdate.com/questions/browser.html)
+- [Does my computer need an update right now?](https://whatdoiupdate.com/questions/computer.html)
+- [Does my tablet need an update right now?](https://whatdoiupdate.com/questions/tablet.html)
+- [Does my Wi-Fi router need an update right now?](https://whatdoiupdate.com/questions/router.html)
 
 ## More
 
