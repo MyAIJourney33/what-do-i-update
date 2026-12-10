@@ -77,6 +77,68 @@
  },
  "items": [
   {
+   "id": "nemesiis-2026-12",
+   "date": "2026-12-09",
+   "title": "Hackers break into Windows web servers through a new flaw",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If your workplace runs websites on Microsoft's IIS web server: this is a hack. Attackers are using a flaw Microsoft fixed on December 8. The UK's cyber agency says to install Microsoft's fix, restart the server and check for intruders.",
+   "if_not": "Nothing for you to do.",
+   "source": "Microsoft Security Response Center (CVE-2026-142748), Dec 8, 2026; The Register, Dec 9, 2026",
+   "links": [
+    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+    "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704"
+   ]
+  },
+  {
+   "id": "hargreaves-lansdown-2026-12",
+   "date": "2026-12-09",
+   "title": "Hargreaves Lansdown says hackers stole client data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you invest with Hargreaves Lansdown: this was a hack. It told clients names, birth dates, National Insurance numbers, contact details and holdings balances were taken, but says money and investments are safe. It warns to question messages claiming to be from HL.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Register (Hargreaves Lansdown client email), Dec 9, 2026",
+   "links": [
+    "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649"
+   ]
+  },
+  {
+   "id": "fortra-cobalt-2026-12",
+   "date": "2026-12-08",
+   "title": "Fortra cancels Cobalt Strike licenses after a cyberattack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "A tool security teams use to test company networks, not your devices or accounts. Fortra says it has found no sign customer data or its software downloads were affected. Nothing to update.",
+   "source": "The Register, Dec 8, 2026",
+   "links": [
+    "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353"
+   ]
+  },
+  {
+   "id": "chrome-159-2026-12",
+   "date": "2026-12-08",
+   "title": "Chrome 159 fixes critical flaws; restart to finish",
+   "kind": "fix",
+   "affects": [
+    "chrome"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "Not a hack. Google fixed six critical Chrome flaws and hasn't said anyone is using them. Google's fix is Chrome 159.0.8154.58 or newer on computers and Android. Chrome updates itself; check Settings › About Chrome and restart if it asks.",
+   "if_not": "Nothing for you to do.",
+   "source": "Chrome Releases blog, Dec 8, 2026",
+   "links": [
+    "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+    "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01806572868.html"
+   ]
+  },
+  {
    "id": "windows-dec-2026",
    "date": "2026-12-08",
    "title": "Windows December update fixes a sign-in screen flaw",
@@ -151,6 +213,56 @@
    "links": [
     "https://announcements.asx.com.au/asxpdf/20261208/pdf/077ly3k78h6261.pdf",
     "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html"
+   ]
+  },
+  {
+   "id": "android-dec-2026",
+   "date": "2026-12-07",
+   "title": "Android's December update fixes a no-tap flaw",
+   "kind": "fix",
+   "affects": [
+    "android",
+    "samsung-galaxy",
+    "pixel"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "Not a hack. Google fixed a critical flaw that needs no tap from you, and its bulletin doesn't say anyone is using it. Install the update when your phone offers it and check the security patch level says December 5, 2026 or later.",
+   "if_not": "Nothing for you to do.",
+   "source": "Android Security Bulletin, December 2026 (published Dec 7, 2026)",
+   "links": [
+    "https://source.android.com/docs/security/bulletin/2026/2026-12-01"
+   ]
+  },
+  {
+   "id": "teamviewer-2026-12",
+   "date": "2026-12-07",
+   "title": "TeamViewer fixes a critical flaw; update the app",
+   "kind": "fix",
+   "affects": [
+    "remote-access"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "Not a hack. TeamViewer fixed a critical flaw that could let an attacker run code on your device over a network, and says nobody is using it. TeamViewer urges updating right away: version 15.84.7 or newer on computers. This is about TeamViewer only.",
+   "if_not": "Nothing for you to do.",
+   "source": "TeamViewer security bulletin TV-2026-1017, Dec 7, 2026; BleepingComputer, Dec 7, 2026",
+   "links": [
+    "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+    "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+   ]
+  },
+  {
+   "id": "hoag-2026-12",
+   "date": "2026-12-07",
+   "title": "Hoag Hospital says hackers may have reached patient data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've been a patient of Hoag Hospital in California: this was a hack. Hoag says files with personal or health information may have been accessed in October, and it's mailing letters offering free credit monitoring through IDX. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "California Attorney General breach list (Hoag Memorial Hospital Presbyterian notice), Dec 7, 2026",
+   "links": [
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-634017"
    ]
   },
   {
@@ -232,14 +344,14 @@
   {
    "id": "hashicorp-ci-2026-12",
    "date": "2026-12-07",
-   "title": "HashiCorp says hackers hit the systems that build its tools",
+   "title": "HashiCorp suspends its Terraform cloud after hackers got in",
    "kind": "hack",
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you use Terraform, Vault or other HashiCorp tools at work: attackers hijacked two of its GitHub bot accounts. HashiCorp's Dec 8 update says its signing key wasn't compromised and it found no tampered releases. It still advises temporarily avoiding automatic upgrades.",
+   "if_affected": "If you use Terraform, Vault or other HashiCorp tools at work: hackers hijacked two of its GitHub bot accounts, and on Dec 9 HashiCorp found unauthorized access in HCP Terraform and suspended that service. It found no tampered releases and still advises avoiding automatic upgrades for now.",
    "if_not": "Nothing for you to do.",
-   "source": "HashiCorp security bulletin HCSEC-2026-64, Dec 7 and 8, 2026; The Hacker News, Dec 8, 2026; The Register, Dec 7, 2026",
+   "source": "HashiCorp security bulletin HCSEC-2026-64, Dec 7, 8 and 9, 2026; The Hacker News, Dec 8, 2026; The Register, Dec 7, 2026",
    "links": [
     "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
     "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
@@ -455,6 +567,38 @@
    "links": [
     "https://www.anthropic.com/news/joint-statement-cryptography",
     "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+   ]
+  },
+  {
+   "id": "intersolve-2026-12",
+   "date": "2026-12-04",
+   "title": "Dutch gift cards stopped working after a cyber incident",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have a Dutch gift card or a Hague Ooievaarspas: Intersolve, which processes many such cards, took its platform offline after a cyber incident, so affected cards can't be used for now. The Hague says it's not yet clear whether personal data was taken.",
+   "if_not": "Nothing for you to do.",
+   "source": "Municipality of The Hague statement, Dec 4, 2026; Cybernews",
+   "links": [
+    "https://www.denhaag.nl/nl/nieuws/ooievaarspas-en-cadeaukaarten-tijdelijk-beperkt-bruikbaar/",
+    "https://cybernews.com/news/intersolve-hack-dutch-gift-card-outage/"
+   ]
+  },
+  {
+   "id": "monash-ivf-2026-12",
+   "date": "2026-12-04",
+   "title": "Monash IVF says hackers copied some patients' data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've been a Monash IVF patient: this was a hack. It says health and treatment details, and for some people Medicare and bank details, were copied. Treatment continues as normal. It says be wary of unexpected emails, calls or texts claiming to be from Monash IVF.",
+   "if_not": "Nothing for you to do.",
+   "source": "Monash IVF via ASX announcements, Dec 4, 2026; BleepingComputer, Dec 6, 2026",
+   "links": [
+    "https://announcements.asx.com.au/asxpdf/20261204/pdf/077g9l9j6v30cd.pdf",
+    "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
    ]
   },
   {
