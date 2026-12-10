@@ -67,7 +67,7 @@ Data updated Dec 10, 2026.
 - [Mac](https://whatdoiupdate.com/devices/mac.html): update this week
 - [Microsoft Edge](https://whatdoiupdate.com/devices/edge.html): update this week
 - [Microsoft Office (Word, Excel, PowerPoint)](https://whatdoiupdate.com/devices/office.html): update this week
-- [Microsoft Surface](https://whatdoiupdate.com/devices/surface.html): update this week
+- [Microsoft Surface](https://whatdoiupdate.com/devices/surface.html): update now
 - [Motorola phone](https://whatdoiupdate.com/devices/motorola.html): update this week
 - [Netgear router](https://whatdoiupdate.com/devices/router-netgear.html): no urgent update
 - [Notepad++](https://whatdoiupdate.com/devices/notepad-plus.html): no urgent update
@@ -80,9 +80,9 @@ Data updated Dec 10, 2026.
 - [TRENDnet router or camera](https://whatdoiupdate.com/devices/router-trendnet.html): no urgent update
 - [Tenda router](https://whatdoiupdate.com/devices/router-tenda.html): no urgent update
 - [Ubiquiti (UniFi / AmpliFi)](https://whatdoiupdate.com/devices/router-ubiquiti.html): no urgent update
-- [WhatsApp](https://whatdoiupdate.com/devices/whatsapp.html): no urgent update
+- [WhatsApp](https://whatdoiupdate.com/devices/whatsapp.html): update now
 - [WinRAR](https://whatdoiupdate.com/devices/winrar.html): no urgent update
-- [Windows PC](https://whatdoiupdate.com/devices/windows.html): update this week
+- [Windows PC](https://whatdoiupdate.com/devices/windows.html): update now
 - [Zyxel router or modem](https://whatdoiupdate.com/devices/router-zyxel.html): no urgent update
 - [iPad](https://whatdoiupdate.com/devices/ipad.html): update this week
 - [iPhone](https://whatdoiupdate.com/devices/iphone.html): update this week
