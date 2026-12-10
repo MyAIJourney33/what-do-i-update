@@ -19,10 +19,14 @@ Data updated Dec 10, 2026.
 
 ## News
 
+- [Hackers hit unemployment sites in at least 17 states](https://whatdoiupdate.com/news/unemployment-sites-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
+- [Nestlé confirms hackers took staff and some customer data](https://whatdoiupdate.com/news/nestle-claim-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
+- [Researcher finds visa sites exposed travelers' passports](https://whatdoiupdate.com/news/immigration-portals-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 - [Lawmaker says FBI hack exposed 100,000+ people's data](https://whatdoiupdate.com/news/fbi-shinyhunters-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 - [ChatGPT's website and Codex hit errors Thursday](https://whatdoiupdate.com/news/chatgpt-outage-2026-12.html): Heads up. Affects: AI chat apps (ChatGPT, Gemini, Claude, Grok). Dec 10, 2026.
+- [Changi Airport says hackers stole 1.7M passport records](https://whatdoiupdate.com/news/changi-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 - [Bunnings says hackers took customer contact details](https://whatdoiupdate.com/news/bunnings-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
-- [Unemployment benefit sites down in several states](https://whatdoiupdate.com/news/unemployment-sites-2026-12.html): Heads up. Might affect you. Dec 9, 2026.
+- [Windows 11 December update breaks Bluetooth calls](https://whatdoiupdate.com/news/windows-bluetooth-2026-12.html): Heads up. Affects: Windows PC. Dec 9, 2026.
 - [Hackers break into Windows web servers through a new flaw](https://whatdoiupdate.com/news/nemesiis-2026-12.html): Heads up. Might affect you. Dec 9, 2026.
 - [Cloud firm Megaport says hackers reached some servers](https://whatdoiupdate.com/news/megaport-2026-12.html): Heads up. Might affect you. Dec 9, 2026.
 - [Hargreaves Lansdown says hackers stole client data](https://whatdoiupdate.com/news/hargreaves-lansdown-2026-12.html): Heads up. Might affect you. Dec 9, 2026.
@@ -38,12 +42,8 @@ Data updated Dec 10, 2026.
 - [Hackers hit a State Department payment tool for embassies](https://whatdoiupdate.com/news/state-dept-shifts-2026-12.html): Heads up. Not home devices. Dec 7, 2026.
 - [Seibu Prince Club says data on 2.86M members leaked](https://whatdoiupdate.com/news/seibu-prince-club-2026-12.html): Heads up. Might affect you. Dec 7, 2026.
 - [South Korea's NHN Cloud says hackers got into servers](https://whatdoiupdate.com/news/nhn-cloud-2026-12.html): Heads up. Not home devices. Dec 7, 2026.
-- [Nestlé looks into hackers' claim of stolen staff data](https://whatdoiupdate.com/news/nestle-claim-2026-12.html): Heads up. Might affect you. Dec 7, 2026.
 - [Munich Re and ERGO took systems offline after cyberattacks](https://whatdoiupdate.com/news/munich-re-ergo-2026-12.html): Heads up. Might affect you. Dec 7, 2026.
 - [LG battery maker shut its factories after a cyberattack](https://whatdoiupdate.com/news/lg-energy-2026-12.html): Heads up. Not home devices. Dec 7, 2026.
-- [Hoag Hospital says hackers may have reached patient data](https://whatdoiupdate.com/news/hoag-2026-12.html): Heads up. Might affect you. Dec 7, 2026.
-- [HashiCorp suspends its Terraform cloud after hackers got in](https://whatdoiupdate.com/news/hashicorp-ci-2026-12.html): Heads up. Might affect you. Dec 7, 2026.
-- [English ambulance service EMAS reports a data breach](https://whatdoiupdate.com/news/emas-2026-12.html): Heads up. Might affect you. Dec 7, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
