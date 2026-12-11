@@ -20,8 +20,14 @@ Data updated Dec 11, 2026.
 
 ## News
 
+- [Ryanair says a payment firm hack hit 500,000 passengers](https://whatdoiupdate.com/news/ryanair-apexx-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
+- [RadNet says hacks may have exposed patient data](https://whatdoiupdate.com/news/radnet-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
+- [Principal's 401(k) site and app are still offline](https://whatdoiupdate.com/news/principal-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
+- [FL Studio fixes a flaw in booby-trapped project files](https://whatdoiupdate.com/news/fl-studio-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
+- [Deloitte says hackers reached US staff payroll data](https://whatdoiupdate.com/news/deloitte-payroll-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
 - [David Jones says hackers reached customer details](https://whatdoiupdate.com/news/david-jones-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
 - [Hackers reportedly got into US Cyber Command networks](https://whatdoiupdate.com/news/cybercom-2026-12.html): Heads up. Not home devices. Dec 11, 2026.
+- [Abbott says Exact Sciences patient data was hacked](https://whatdoiupdate.com/news/abbott-exact-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
 - [Hackers hit unemployment sites in at least 17 states](https://whatdoiupdate.com/news/unemployment-sites-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 - [Nestlé confirms hackers took staff and some customer data](https://whatdoiupdate.com/news/nestle-claim-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 - [Ohio's LCNB National Bank reports a staff computer hack](https://whatdoiupdate.com/news/lcnb-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
@@ -34,17 +40,11 @@ Data updated Dec 11, 2026.
 - [ChatGPT's website and Codex hit errors Thursday](https://whatdoiupdate.com/news/chatgpt-outage-2026-12.html): Heads up. Affects: AI chat apps (ChatGPT, Gemini, Claude, Grok). Dec 10, 2026.
 - [Changi Airport says hackers stole 1.7M passport records](https://whatdoiupdate.com/news/changi-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 - [Bunnings says hackers took customer contact details](https://whatdoiupdate.com/news/bunnings-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
+- [Allstate's website went down again](https://whatdoiupdate.com/news/allstate-outage-2026-11.html): Heads up. Might affect you. Dec 10, 2026.
 - [Windows 11 December update breaks Bluetooth calls](https://whatdoiupdate.com/news/windows-bluetooth-2026-12.html): Heads up. Affects: Windows PC. Dec 9, 2026.
 - [Outlook.com couldn't send some emails Wednesday](https://whatdoiupdate.com/news/outlook-com-send-2026-12.html): Heads up (unconfirmed). Affects: Outlook.com / Microsoft 365 account, Outlook (desktop app). Dec 9, 2026.
 - [Hackers break into Windows web servers through a new flaw](https://whatdoiupdate.com/news/nemesiis-2026-12.html): Heads up. Might affect you. Dec 9, 2026.
 - [Cloud firm Megaport says hackers reached some servers](https://whatdoiupdate.com/news/megaport-2026-12.html): Heads up. Might affect you. Dec 9, 2026.
-- [Hargreaves Lansdown says hackers stole client data](https://whatdoiupdate.com/news/hargreaves-lansdown-2026-12.html): Heads up. Might affect you. Dec 9, 2026.
-- [Woolworths shuts online shopping after more hacking](https://whatdoiupdate.com/news/woolworths-online-2026-12.html): Heads up. Might affect you. Dec 8, 2026.
-- [Windows December update fixes a sign-in screen flaw](https://whatdoiupdate.com/news/windows-dec-2026.html): Heads up. Affects: Windows PC. Dec 8, 2026.
-- [South Korea's PAYCO says hackers exposed 5.7M users](https://whatdoiupdate.com/news/nhn-payco-2026-12.html): Heads up. Might affect you. Dec 8, 2026.
-- [International Bank of Commerce says a hacker took data](https://whatdoiupdate.com/news/ibc-bank-2026-12.html): Heads up. Might affect you. Dec 8, 2026.
-- [Fortra cancels Cobalt Strike licenses after a cyberattack](https://whatdoiupdate.com/news/fortra-cobalt-2026-12.html): Heads up. Not home devices. Dec 8, 2026.
-- [Chrome 159 fixes critical flaws; restart to finish](https://whatdoiupdate.com/news/chrome-159-2026-12.html): Heads up. Affects: Chrome. Dec 8, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
