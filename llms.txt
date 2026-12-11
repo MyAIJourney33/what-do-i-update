@@ -8,6 +8,7 @@ Data updated Dec 11, 2026.
 
 ## Current alerts
 
+- [Install Windows' emergency update and restart](https://whatdoiupdate.com/alerts/install-windows-emergency-update-and-restart-cve-2026-105519.html): Do now: hackers are using this flaw. Affects Windows PC. Added Dec 10, 2026.
 - [Update WhatsApp on Android](https://whatdoiupdate.com/alerts/update-whatsapp-on-android-cve-2026-23871.html): Do now: hackers are using this flaw. Affects WhatsApp. Added Dec 9, 2026.
 - [Install Windows' December update](https://whatdoiupdate.com/alerts/install-windows-december-update-cve-2026-142748.html): Do now: hackers are using this flaw. Affects Windows PC. Added Dec 9, 2026.
 - [Update your Synology drive](https://whatdoiupdate.com/alerts/update-your-synology-drive-cve-2024-10441.html): Update this week: hackers are using this flaw. Affects Synology drives (DSM and BeeStation). Added Nov 18, 2026.
@@ -19,10 +20,17 @@ Data updated Dec 11, 2026.
 
 ## News
 
+- [David Jones says hackers reached customer details](https://whatdoiupdate.com/news/david-jones-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
+- [Hackers reportedly got into US Cyber Command networks](https://whatdoiupdate.com/news/cybercom-2026-12.html): Heads up. Not home devices. Dec 11, 2026.
 - [Hackers hit unemployment sites in at least 17 states](https://whatdoiupdate.com/news/unemployment-sites-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 - [Nestlé confirms hackers took staff and some customer data](https://whatdoiupdate.com/news/nestle-claim-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
+- [Ohio's LCNB National Bank reports a staff computer hack](https://whatdoiupdate.com/news/lcnb-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 - [Researcher finds visa sites exposed travelers' passports](https://whatdoiupdate.com/news/immigration-portals-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
+- [Microsoft rushes a fix for another IIS flaw hackers use](https://whatdoiupdate.com/news/iis-oob-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
+- [GitHub says May hack copied 4,300 of its own code stores](https://whatdoiupdate.com/news/github-may-update-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
+- [FTC warns of fake seasonal job ads](https://whatdoiupdate.com/news/ftc-job-scams-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 - [Lawmaker says FBI hack exposed 100,000+ people's data](https://whatdoiupdate.com/news/fbi-shinyhunters-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
+- [Czech government shuts ID and police sites after attack](https://whatdoiupdate.com/news/czech-interior-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 - [ChatGPT's website and Codex hit errors Thursday](https://whatdoiupdate.com/news/chatgpt-outage-2026-12.html): Heads up. Affects: AI chat apps (ChatGPT, Gemini, Claude, Grok). Dec 10, 2026.
 - [Changi Airport says hackers stole 1.7M passport records](https://whatdoiupdate.com/news/changi-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 - [Bunnings says hackers took customer contact details](https://whatdoiupdate.com/news/bunnings-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
@@ -37,13 +45,6 @@ Data updated Dec 11, 2026.
 - [International Bank of Commerce says a hacker took data](https://whatdoiupdate.com/news/ibc-bank-2026-12.html): Heads up. Might affect you. Dec 8, 2026.
 - [Fortra cancels Cobalt Strike licenses after a cyberattack](https://whatdoiupdate.com/news/fortra-cobalt-2026-12.html): Heads up. Not home devices. Dec 8, 2026.
 - [Chrome 159 fixes critical flaws; restart to finish](https://whatdoiupdate.com/news/chrome-159-2026-12.html): Heads up. Affects: Chrome. Dec 8, 2026.
-- [Australia Post says hackers reached customer data](https://whatdoiupdate.com/news/australia-post-2026-12.html): Heads up. Might affect you. Dec 8, 2026.
-- [Cyberattack stalls Japan's biggest stock listing of 2026](https://whatdoiupdate.com/news/whi-ipo-2026-12.html): Heads up. Not home devices. Dec 7, 2026.
-- [TeamViewer fixes a critical flaw; update the app](https://whatdoiupdate.com/news/teamviewer-2026-12.html): Heads up. Affects: Remote access app (TeamViewer, AnyDesk, ScreenConnect). Dec 7, 2026.
-- [Hackers hit a State Department payment tool for embassies](https://whatdoiupdate.com/news/state-dept-shifts-2026-12.html): Heads up. Not home devices. Dec 7, 2026.
-- [Seibu Prince Club says data on 2.86M members leaked](https://whatdoiupdate.com/news/seibu-prince-club-2026-12.html): Heads up. Might affect you. Dec 7, 2026.
-- [South Korea's NHN Cloud says hackers got into servers](https://whatdoiupdate.com/news/nhn-cloud-2026-12.html): Heads up. Not home devices. Dec 7, 2026.
-- [Munich Re and ERGO took systems offline after cyberattacks](https://whatdoiupdate.com/news/munich-re-ergo-2026-12.html): Heads up. Might affect you. Dec 7, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 

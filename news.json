@@ -92,9 +92,121 @@
     "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
     "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
    ]
+  },
+  "CVE-2026-105519": {
+   "title": "Install Windows' emergency update and restart",
+   "why": "Microsoft says hackers are already using a flaw in IIS, its web server software for running websites. It released an emergency fix on Dec 10 and says to install the latest Windows and .NET Framework updates and restart.",
+   "source": "SecurityWeek (quoting Microsoft), Dec 11, 2026; CISA, added Dec 10, 2026",
+   "links": [
+    "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/"
+   ]
   }
  },
  "items": [
+  {
+   "id": "david-jones-2026-12",
+   "date": "2026-12-11",
+   "title": "David Jones says hackers reached customer details",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you shop at Australia's David Jones: this was a hack. The store says names, emails, addresses, phone numbers, birth dates and past purchases were accessed, but not card details. It's making customers reset their account passwords and has paused in-store use of emailed reward vouchers.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters, Dec 11, 2026",
+   "links": [
+    "https://whbl.com/2026/12/11/australias-david-jones-reports-cyber-incident-affecting-customer-information/"
+   ]
+  },
+  {
+   "id": "iis-oob-2026-12",
+   "date": "2026-12-10",
+   "title": "Microsoft rushes a fix for another IIS flaw hackers use",
+   "kind": "fix",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If your workplace runs websites on Microsoft's IIS web server: hackers are using a new flaw. Microsoft released an emergency fix on Dec 10 and says to install the latest Windows and .NET Framework updates, restart, confirm they installed and check for signs of intrusion.",
+   "if_not": "Nothing for you to do.",
+   "source": "SecurityWeek (quoting Microsoft), Dec 11, 2026",
+   "links": [
+    "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/"
+   ]
+  },
+  {
+   "id": "ftc-job-scams-2026-12",
+   "date": "2026-12-10",
+   "title": "FTC warns of fake seasonal job ads",
+   "kind": "scam",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're looking for seasonal work: not a hack, a job scam. The FTC says fake ads pose as companies you know, then ask for your driver's license, Social Security or bank number. It says to check the web address and contact the employer at a number you know.",
+   "if_not": "Nothing for you to do.",
+   "source": "Federal Trade Commission, Dec 10, 2026",
+   "links": [
+    "https://consumer.ftc.gov/consumer-alerts/2026/12/looking-seasonal-work-steer-clear-job-scams"
+   ]
+  },
+  {
+   "id": "czech-interior-2026-12",
+   "date": "2026-12-10",
+   "title": "Czech government shuts ID and police sites after attack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you live in the Czech Republic: this was a cyberattack. The Interior Ministry took its systems offline as a precaution, stopping ID card, passport and driving licence services and the police and fire websites. The minister says emergency services work and he believes citizens' data wasn't stolen.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters, Dec 10, 2026",
+   "links": [
+    "https://whbl.com/2026/12/10/czech-interior-ministry-faces-cyberattack-takes-websites-offline/"
+   ]
+  },
+  {
+   "id": "github-may-update-2026-12",
+   "date": "2026-12-10",
+   "title": "GitHub says May hack copied 4,300 of its own code stores",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have a GitHub account: this was a hack of GitHub's own code, not yours. GitHub says no data in customer accounts or projects was touched and most people need do nothing. It has contacted the business customers whose contact details were in the copied files.",
+   "if_not": "Nothing for you to do.",
+   "source": "GitHub blog, Dec 10, 2026",
+   "links": [
+    "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+   ]
+  },
+  {
+   "id": "lcnb-2026-12",
+   "date": "2026-12-10",
+   "title": "Ohio's LCNB National Bank reports a staff computer hack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank with LCNB National Bank: this was a hack. LCNB told regulators someone tricked their way onto an employee's computer around December 3 and reached some non-public files. It says it will notify affected customers.",
+   "if_not": "Nothing for you to do.",
+   "source": "LCNB Corp. SEC filing (8-K), Dec 10, 2026",
+   "links": [
+    "https://www.sec.gov/Archives/edgar/data/1074902/000143774926039360/lcnb20261209_8k.htm"
+   ]
+  },
+  {
+   "id": "cybercom-2026-12",
+   "date": "2026-12-11",
+   "title": "Hackers reportedly got into US Cyber Command networks",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "Military networks, not your devices or accounts. Nothing to update. BleepingComputer reports, citing NBC News sources, that two internal networks were reached; the Defense Department says it remains fully operational.",
+   "source": "BleepingComputer, Dec 11, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
+   ]
+  },
   {
    "id": "changi-2026-12",
    "date": "2026-12-10",
