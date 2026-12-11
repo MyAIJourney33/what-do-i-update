@@ -4,11 +4,10 @@
 
 Alerts come from CISA's Known Exploited Vulnerabilities catalog (flaws used in real attacks), refreshed hourly. News items lead with the maker's or a government's own notice; items not yet confirmed by the company or an agency are labeled Unconfirmed. We never send download links.
 
-Data updated Dec 10, 2026.
+Data updated Dec 11, 2026.
 
 ## Current alerts
 
-- [Install Microsoft's emergency fix if you run IIS](https://whatdoiupdate.com/alerts/install-microsoft-s-emergency-fix-if-you-run-iis-cve-2026-105519.html): Do now: hackers are using this flaw. Affects Windows PC. Added Dec 10, 2026.
 - [Update WhatsApp on Android](https://whatdoiupdate.com/alerts/update-whatsapp-on-android-cve-2026-23871.html): Do now: hackers are using this flaw. Affects WhatsApp. Added Dec 9, 2026.
 - [Install Windows' December update](https://whatdoiupdate.com/alerts/install-windows-december-update-cve-2026-142748.html): Do now: hackers are using this flaw. Affects Windows PC. Added Dec 9, 2026.
 - [Update your Synology drive](https://whatdoiupdate.com/alerts/update-your-synology-drive-cve-2024-10441.html): Update this week: hackers are using this flaw. Affects Synology drives (DSM and BeeStation). Added Nov 18, 2026.
@@ -28,6 +27,7 @@ Data updated Dec 10, 2026.
 - [Changi Airport says hackers stole 1.7M passport records](https://whatdoiupdate.com/news/changi-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 - [Bunnings says hackers took customer contact details](https://whatdoiupdate.com/news/bunnings-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 - [Windows 11 December update breaks Bluetooth calls](https://whatdoiupdate.com/news/windows-bluetooth-2026-12.html): Heads up. Affects: Windows PC. Dec 9, 2026.
+- [Outlook.com couldn't send some emails Wednesday](https://whatdoiupdate.com/news/outlook-com-send-2026-12.html): Heads up (unconfirmed). Affects: Outlook.com / Microsoft 365 account, Outlook (desktop app). Dec 9, 2026.
 - [Hackers break into Windows web servers through a new flaw](https://whatdoiupdate.com/news/nemesiis-2026-12.html): Heads up. Might affect you. Dec 9, 2026.
 - [Cloud firm Megaport says hackers reached some servers](https://whatdoiupdate.com/news/megaport-2026-12.html): Heads up. Might affect you. Dec 9, 2026.
 - [Hargreaves Lansdown says hackers stole client data](https://whatdoiupdate.com/news/hargreaves-lansdown-2026-12.html): Heads up. Might affect you. Dec 9, 2026.
@@ -44,7 +44,6 @@ Data updated Dec 10, 2026.
 - [Seibu Prince Club says data on 2.86M members leaked](https://whatdoiupdate.com/news/seibu-prince-club-2026-12.html): Heads up. Might affect you. Dec 7, 2026.
 - [South Korea's NHN Cloud says hackers got into servers](https://whatdoiupdate.com/news/nhn-cloud-2026-12.html): Heads up. Not home devices. Dec 7, 2026.
 - [Munich Re and ERGO took systems offline after cyberattacks](https://whatdoiupdate.com/news/munich-re-ergo-2026-12.html): Heads up. Might affect you. Dec 7, 2026.
-- [LG battery maker shut its factories after a cyberattack](https://whatdoiupdate.com/news/lg-energy-2026-12.html): Heads up. Not home devices. Dec 7, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 

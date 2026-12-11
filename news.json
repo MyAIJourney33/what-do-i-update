@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -91,14 +91,6 @@
    "links": [
     "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
     "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
-   ]
-  },
-  "CVE-2026-105519": {
-   "title": "Install Microsoft's emergency fix if you run IIS",
-   "why": "Hackers are using a flaw in IIS, the web server built into Windows that mostly runs on business servers. CISA says it lets an attacker run code over the network on sites using certain ASP.NET sign-in settings. Microsoft released an emergency fix, and CISA says to apply it following Microsoft's instructions.",
-   "source": "CISA Known Exploited Vulnerabilities catalog, Dec 10, 2026",
-   "links": [
-    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
    ]
   }
  },
@@ -274,6 +266,25 @@
    "source": "The Register (Hargreaves Lansdown client email), Dec 9, 2026",
    "links": [
     "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649"
+   ]
+  },
+  {
+   "id": "outlook-com-send-2026-12",
+   "date": "2026-12-09",
+   "title": "Outlook.com couldn't send some emails Wednesday",
+   "kind": "outage",
+   "affects": [
+    "microsoft-account",
+    "outlook"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "An outage, not a hack. Tech sites report Microsoft said some Outlook.com users couldn't send email on Wednesday and got a bounce-back message instead. Microsoft's status page showed Outlook working again that evening. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Android Authority, Dec 9, 2026; Mashable via Yahoo, Dec 9, 2026",
+   "reported_by": "tech news sites",
+   "links": [
+    "https://www.androidauthority.com/microsoft-outlook-outage-dec-2026-3744739/",
+    "https://tech.yahoo.com/computing/articles/outlook-down-microsoft-reports-outlook-170059518.html"
    ]
   },
   {
