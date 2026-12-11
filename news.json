@@ -92,6 +92,14 @@
     "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
     "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
    ]
+  },
+  "CVE-2026-105519": {
+   "title": "Install Windows' emergency update and restart",
+   "why": "Microsoft says hackers are already using a flaw in IIS, its web server software for running websites. It released an emergency fix on Dec 10 and says to install the latest Windows and .NET Framework updates and restart.",
+   "source": "SecurityWeek (quoting Microsoft), Dec 11, 2026; CISA, added Dec 10, 2026",
+   "links": [
+    "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/"
+   ]
   }
  },
  "items": [
@@ -108,6 +116,36 @@
    "source": "Reuters, Dec 11, 2026",
    "links": [
     "https://whbl.com/2026/12/11/australias-david-jones-reports-cyber-incident-affecting-customer-information/"
+   ]
+  },
+  {
+   "id": "iis-oob-2026-12",
+   "date": "2026-12-10",
+   "title": "Microsoft rushes a fix for another IIS flaw hackers use",
+   "kind": "fix",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If your workplace runs websites on Microsoft's IIS web server: hackers are using a new flaw. Microsoft released an emergency fix on Dec 10 and says to install the latest Windows and .NET Framework updates, restart, confirm they installed and check for signs of intrusion.",
+   "if_not": "Nothing for you to do.",
+   "source": "SecurityWeek (quoting Microsoft), Dec 11, 2026",
+   "links": [
+    "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/"
+   ]
+  },
+  {
+   "id": "ftc-job-scams-2026-12",
+   "date": "2026-12-10",
+   "title": "FTC warns of fake seasonal job ads",
+   "kind": "scam",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're looking for seasonal work: not a hack, a job scam. The FTC says fake ads pose as companies you know, then ask for your driver's license, Social Security or bank number. It says to check the web address and contact the employer at a number you know.",
+   "if_not": "Nothing for you to do.",
+   "source": "Federal Trade Commission, Dec 10, 2026",
+   "links": [
+    "https://consumer.ftc.gov/consumer-alerts/2026/12/looking-seasonal-work-steer-clear-job-scams"
    ]
   },
   {
