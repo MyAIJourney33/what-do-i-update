@@ -8,6 +8,7 @@ Data updated Dec 10, 2026.
 
 ## Current alerts
 
+- [Install Microsoft's emergency fix if you run IIS](https://whatdoiupdate.com/alerts/install-microsoft-s-emergency-fix-if-you-run-iis-cve-2026-105519.html): Do now: hackers are using this flaw. Affects Windows PC. Added Dec 10, 2026.
 - [Update WhatsApp on Android](https://whatdoiupdate.com/alerts/update-whatsapp-on-android-cve-2026-23871.html): Do now: hackers are using this flaw. Affects WhatsApp. Added Dec 9, 2026.
 - [Install Windows' December update](https://whatdoiupdate.com/alerts/install-windows-december-update-cve-2026-142748.html): Do now: hackers are using this flaw. Affects Windows PC. Added Dec 9, 2026.
 - [Update your Synology drive](https://whatdoiupdate.com/alerts/update-your-synology-drive-cve-2024-10441.html): Update this week: hackers are using this flaw. Affects Synology drives (DSM and BeeStation). Added Nov 18, 2026.

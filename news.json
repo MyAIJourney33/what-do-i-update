@@ -92,6 +92,14 @@
     "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
     "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
    ]
+  },
+  "CVE-2026-105519": {
+   "title": "Install Microsoft's emergency fix if you run IIS",
+   "why": "Hackers are using a flaw in IIS, the web server built into Windows that mostly runs on business servers. CISA says it lets an attacker run code over the network on sites using certain ASP.NET sign-in settings. Microsoft released an emergency fix, and CISA says to apply it following Microsoft's instructions.",
+   "source": "CISA Known Exploited Vulnerabilities catalog, Dec 10, 2026",
+   "links": [
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+   ]
   }
  },
  "items": [
