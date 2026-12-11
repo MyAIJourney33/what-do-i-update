@@ -5,6 +5,11 @@
    "name": "iPhone",
    "category": "Phone",
    "how_to_update": "Settings › General › Software Update",
+   "check_version": "Settings › General › Software Update shows the iOS version you have at the top, and whether an update is waiting.",
+   "auto_update": "Settings › General › Software Update › Automatic Updates, then turn on Automatically Install. Your iPhone installs updates overnight while it's charging and on Wi-Fi.",
+   "help_links": [
+    "https://support.apple.com/en-us/118575"
+   ],
    "aliases": [
     "apple phone",
     "ios"
@@ -182,6 +187,11 @@
    "category": "Phone",
    "how_to_update": "Settings › System › Software update (also: Settings › Security › Google Play system update)",
    "caveat": "Chipset flaws (Qualcomm, Arm Mali, MediaTek) only affect phones with that chip. Say 'may affect you' unless the user's model is known.",
+   "check_version": "Settings › About phone › Android version shows your Android version and the date of your last Android security update.",
+   "auto_update": "Updates usually arrive as a notification: tap it to install. If you missed it, open Settings › System › Software updates. Menu names vary by brand, and how long a phone gets updates depends on its maker and carrier.",
+   "help_links": [
+    "https://support.google.com/android/answer/7680439"
+   ],
    "aliases": [
     "android phone",
     "oneplus",
@@ -279,6 +289,13 @@
    "name": "Windows PC",
    "category": "Computer",
    "how_to_update": "Start › Settings › Windows Update › Check for updates, then restart",
+   "check_version": "Right-click Start › Settings › System › About, then look under Windows specifications.",
+   "auto_update": "Security updates arrive through Start › Settings › Windows Update on their regular schedule. Turn on Get the latest updates as soon as they're available to get other fixes early too, and restart when Windows asks so updates finish installing.",
+   "help_links": [
+    "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/install-windows-updates",
+    "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/get-windows-updates-as-soon-as-they-re-available-for-your-device",
+    "https://support.microsoft.com/en-us/windows/which-version-of-windows-operating-system-am-i-running-628bec99-476a-2c13-5296-9dd081cdd808"
+   ],
    "aliases": [
     "pc",
     "laptop",
@@ -314,6 +331,13 @@
    "name": "Mac",
    "category": "Computer",
    "how_to_update": "Apple menu › System Settings › General › Software Update",
+   "check_version": "Apple menu › About This Mac shows the name and version of macOS you have.",
+   "auto_update": "Apple menu › System Settings › General › Software Update, click the info button next to Automatic Updates, then turn on Install macOS updates and Install Security Responses and system files.",
+   "help_links": [
+    "https://support.apple.com/en-us/108382",
+    "https://support.apple.com/guide/mac-help/software-update-settings-on-mac-mchla7037245/mac",
+    "https://support.apple.com/en-us/109033"
+   ],
    "aliases": [
     "macbook",
     "imac",
@@ -343,6 +367,15 @@
    "name": "Chrome",
    "category": "Browser",
    "how_to_update": "Computer: ⋮ › Help › About Google Chrome › Relaunch. Phone: app store › Chrome › Update",
+   "check_version": "On a computer: ⋮ › Help › About Google Chrome. Your version is under the Google Chrome heading, and Chrome checks for an update while that page is open.",
+   "auto_update": "On a computer, Chrome downloads updates by itself, but they only take effect after you close and reopen it. If the About page shows Relaunch, click it.",
+   "phone_app": "On a phone, Chrome updates like any other app, through the App Store or Google Play.",
+   "store_updates": true,
+   "help_links": [
+    "https://support.google.com/chrome/answer/95414",
+    "https://support.apple.com/en-us/102629",
+    "https://support.google.com/googleplay/answer/113412"
+   ],
    "aliases": [
     "google chrome"
    ]
@@ -403,6 +436,13 @@
    "name": "WhatsApp",
    "category": "App",
    "how_to_update": "App Store or Google Play › WhatsApp › Update",
+   "auto_update": "WhatsApp updates through your phone's app store. The simplest fix is to let your phone update apps by itself (steps below).",
+   "phone_app": "To update it right now: on iPhone, App Store › your picture › App Updates › Update next to WhatsApp. On Android, Play Store › your profile picture › Manage apps & device › See details › Update next to WhatsApp.",
+   "store_updates": true,
+   "help_links": [
+    "https://support.apple.com/en-us/102629",
+    "https://support.google.com/googleplay/answer/113412"
+   ],
    "aliases": [
     "whats app"
    ]
@@ -411,13 +451,26 @@
    "id": "adobe-reader",
    "name": "Adobe Acrobat / Reader",
    "category": "App",
-   "how_to_update": "Open Acrobat › Help › Check for Updates"
+   "how_to_update": "Open Acrobat › Help › Check for Updates",
+   "auto_update": "Acrobat Reader downloaded from Adobe updates itself in the background. On a work computer, your IT team may hold updates back, so ask them if you're unsure.",
+   "phone_app": "On a phone, the Acrobat Reader app updates through the App Store or Google Play, automatically unless you turned that off. To see its version, tap your profile icon › About Adobe Acrobat.",
+   "store_updates": true,
+   "help_links": [
+    "https://helpx.adobe.com/reader/desktop/faq.html",
+    "https://helpx.adobe.com/acrobat/mobile/get-started/update-app.html"
+   ]
   },
   {
    "id": "winrar",
    "name": "WinRAR",
    "category": "App",
-   "how_to_update": "WinRAR does not update itself: install the newest version from the maker's official site (type the address yourself)"
+   "how_to_update": "WinRAR does not update itself: install the newest version from the maker's official site (type the address yourself)",
+   "check_version": "Open WinRAR › Help › About WinRAR.",
+   "auto_update": "No. WinRAR never updates itself, so an old copy can sit on a PC for years. To update, install the newest version over the old one: you don't need to uninstall first.",
+   "auto_title": "Does WinRAR update itself?",
+   "help_links": [
+    "https://www.win-rar.com/faq0.html"
+   ]
   },
   {
    "id": "7zip",
