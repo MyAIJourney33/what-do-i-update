@@ -21,6 +21,7 @@ Data updated Dec 12, 2026.
 ## News
 
 - [Wizz Air says hackers reached customer account emails](https://whatdoiupdate.com/news/wizz-air-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
+- [Windows Hello sign-in fails on some work PCs after update](https://whatdoiupdate.com/news/windows-hello-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
 - [Fake Chrome add-on hijacks bank transfers in Italy, Germany](https://whatdoiupdate.com/news/walletlink-chrome-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
 - [Spyware hit a Thai opposition leader's iPhone](https://whatdoiupdate.com/news/thai-iphone-spyware-2026-12.html): Heads up. Not home devices. Dec 11, 2026.
 - [Ryanair and Jet2 say a payment firm hack hit 575,000](https://whatdoiupdate.com/news/ryanair-apexx-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
@@ -35,6 +36,7 @@ Data updated Dec 12, 2026.
 - [Hackers reportedly got into US Cyber Command networks](https://whatdoiupdate.com/news/cybercom-2026-12.html): Heads up. Not home devices. Dec 11, 2026.
 - [Abbott says Exact Sciences patient data was hacked](https://whatdoiupdate.com/news/abbott-exact-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
 - [Hackers hit unemployment sites in at least 17 states](https://whatdoiupdate.com/news/unemployment-sites-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
+- [Tesco Whoosh delivery partner reports a data breach](https://whatdoiupdate.com/news/tesco-whoosh-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 - [Nestlé confirms hackers took staff and some customer data](https://whatdoiupdate.com/news/nestle-claim-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 - [Ohio's LCNB National Bank reports a staff computer hack](https://whatdoiupdate.com/news/lcnb-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 - [Ontario's LCBO shuts online ordering after a security issue](https://whatdoiupdate.com/news/lcbo-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
@@ -43,8 +45,6 @@ Data updated Dec 12, 2026.
 - [FTC warns of fake seasonal job ads](https://whatdoiupdate.com/news/ftc-job-scams-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 - [Lawmaker says FBI hack exposed 100,000+ people's data](https://whatdoiupdate.com/news/fbi-shinyhunters-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 - [Czech government shuts ID and police sites after attack](https://whatdoiupdate.com/news/czech-interior-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
-- [ChatGPT's website and Codex hit errors Thursday](https://whatdoiupdate.com/news/chatgpt-outage-2026-12.html): Heads up. Affects: AI chat apps (ChatGPT, Gemini, Claude, Grok). Dec 10, 2026.
-- [Changi Airport says hackers stole 1.7M passport records](https://whatdoiupdate.com/news/changi-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
