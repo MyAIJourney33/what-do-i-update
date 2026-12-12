@@ -104,6 +104,66 @@
  },
  "items": [
   {
+   "id": "wizz-air-2026-12",
+   "date": "2026-12-11",
+   "title": "Wizz Air says hackers reached customer account emails",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have a Wizz Air account: this was a hack. Wizz Air says someone got the email addresses linked to some wizzair.com accounts. It asks affected customers to change their account password and watch for unexpected emails, calls or texts claiming to be from Wizz Air.",
+   "if_not": "Nothing for you to do.",
+   "source": "BBC News, Dec 11, 2026",
+   "links": [
+    "https://www.bbc.com/news/articles/cwgkl47djn35o"
+   ]
+  },
+  {
+   "id": "premier-inn-2026-12",
+   "date": "2026-12-11",
+   "title": "Premier Inn says someone reached guests' booking details",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've booked a Premier Inn: Premier Inn says it's investigating unauthorised access to customers' booking information. It says no payment details were accessed and it isn't linked to the APEXX payment hack that hit Ryanair and Jet2.",
+   "if_not": "Nothing for you to do.",
+   "source": "BBC News, Dec 11, 2026",
+   "links": [
+    "https://www.bbc.com/news/articles/cwgkl47djn35o"
+   ]
+  },
+  {
+   "id": "windows-hello-2026-12",
+   "date": "2026-12-11",
+   "title": "Windows Hello sign-in fails on some work PCs after update",
+   "kind": "fix",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If your work manages your Windows 11 PC: not a hack. Microsoft says the December update stops face, fingerprint or PIN sign-in on some PCs where IT turned on a stricter sign-in security setting. Microsoft says it's working on a workaround until a fix is ready.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 11, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/"
+   ]
+  },
+  {
+   "id": "tesco-whoosh-2026-12",
+   "date": "2026-12-10",
+   "title": "Tesco Whoosh delivery partner reports a data breach",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've used Tesco's Whoosh delivery: this was a data breach at a delivery partner, not at Tesco. Customers were told it touched personal information but not payment details or passwords.",
+   "if_not": "Nothing for you to do.",
+   "source": "BBC News, Dec 11, 2026",
+   "links": [
+    "https://www.bbc.com/news/articles/cwgkl47djn35o"
+   ]
+  },
+  {
    "id": "walletlink-chrome-2026-12",
    "date": "2026-12-11",
    "title": "Fake Chrome add-on hijacks bank transfers in Italy, Germany",
@@ -142,9 +202,10 @@
    "reach": "maybe",
    "if_affected": "If you use Gumtree in the UK: this was a hack. Gumtree says names, emails, scrambled passwords and some phone numbers were copied, not payment or bank details. It says to change your password in the Gumtree app or site, and anywhere you reused it.",
    "if_not": "Nothing for you to do.",
-   "source": "Gumtree Help Centre, Dec 11, 2026",
+   "source": "Gumtree Help Centre, Dec 11, 2026; BBC News, Dec 11, 2026",
    "links": [
-    "https://www.gumtree.com/info/safety/p/trust-safety/protecting-users/incident/gumtree-security-incident-december-2026/"
+    "https://www.gumtree.com/info/safety/p/trust-safety/protecting-users/incident/gumtree-security-incident-december-2026/",
+    "https://www.bbc.com/news/articles/cwgkl47djn35o"
    ]
   },
   {
@@ -210,16 +271,17 @@
   {
    "id": "ryanair-apexx-2026-12",
    "date": "2026-12-11",
-   "title": "Ryanair says a payment firm hack hit 500,000 passengers",
+   "title": "Ryanair and Jet2 say a payment firm hack hit 575,000",
    "kind": "hack",
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you've booked with Ryanair: this was a hack at its payment firm APEXX. Ryanair says names, contact details and booking references of about 500,000 passengers were taken, not payment details. It warns of unexpected booking messages and never asks for your full card number or security code.",
+   "if_affected": "If you've booked with Ryanair or Jet2: this was a hack at their payment firm APEXX. Ryanair says names, contact details and booking references of 500,000 passengers were taken, not card details. Jet2 says 75,000 customers were hit and it contacted the 23 whose card details were taken. Ryanair warns of unexpected booking messages.",
    "if_not": "Nothing for you to do.",
-   "source": "BleepingComputer (Ryanair notice), Dec 11, 2026",
+   "source": "BleepingComputer (Ryanair notice), Dec 11, 2026; BBC News (Jet2 statement), Dec 11, 2026",
    "links": [
-    "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+    "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+    "https://www.bbc.com/news/articles/cwgkl47djn35o"
    ]
   },
   {
