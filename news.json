@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -103,6 +103,35 @@
   }
  },
  "items": [
+  {
+   "id": "walletlink-chrome-2026-12",
+   "date": "2026-12-11",
+   "title": "Fake Chrome add-on hijacks bank transfers in Italy, Germany",
+   "kind": "scam",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank online in Italy or Germany on Windows: this is a scam. Fake invoice emails install a Chrome add-on that quietly changes who your transfer goes to. Researchers say check the payee before approving; if found, wipe the PC and reset bank passwords from a clean device.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Hacker News, Dec 11, 2026",
+   "links": [
+    "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
+   ]
+  },
+  {
+   "id": "thai-iphone-spyware-2026-12",
+   "date": "2026-12-11",
+   "title": "Spyware hit a Thai opposition leader's iPhone",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "Spyware aimed at one politician, not regular people. Researchers say changes Apple made since February block the ways it got in. Nothing new to update; keeping your iPhone up to date still helps.",
+   "source": "The Hacker News (Citizen Lab report), Dec 11, 2026",
+   "links": [
+    "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
+   ]
+  },
   {
    "id": "gumtree-2026-12",
    "date": "2026-12-11",
@@ -212,12 +241,12 @@
   {
    "id": "logitech-harmony-2026-12",
    "date": "2026-12-09",
-   "title": "Logitech Harmony remotes lost their online service",
+   "title": "Logitech Harmony's online service is back",
    "kind": "outage",
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you use a Logitech Harmony remote or hub: this is an outage. Logitech took Harmony's online service down for maintenance Dec 9, so setup, the app and Alexa or Google Assistant control don't work. On Dec 11 it said service should return within 8 hours.",
+   "if_affected": "If you use a Logitech Harmony remote or hub: this was an outage, not a hack. Logitech took Harmony's online service down Dec 9, stopping setup, the app and voice control. Its status page says all service was restored late Dec 11. Nothing to update.",
    "if_not": "Nothing for you to do.",
    "source": "Logitech status page, Dec 9 and Dec 11, 2026; BleepingComputer (Logitech statement), Dec 11, 2026",
    "links": [
@@ -826,9 +855,9 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you use Terraform, Vault or other HashiCorp tools at work: hackers hijacked two of its GitHub bot accounts, and on Dec 9 HashiCorp found unauthorized access in HCP Terraform and suspended that service. It found no tampered releases and still advises avoiding automatic upgrades for now.",
+   "if_affected": "If you use Terraform, Vault or other HashiCorp tools at work: this was a hack, and HashiCorp suspended HCP Terraform on Dec 9. On Dec 11 it said a small group of customers was affected and told directly; the service is still off. It still advises avoiding automatic upgrades.",
    "if_not": "Nothing for you to do.",
-   "source": "HashiCorp security bulletin HCSEC-2026-64, Dec 7, 8 and 9, 2026; The Hacker News, Dec 8, 2026; The Register, Dec 7, 2026",
+   "source": "HashiCorp security bulletin HCSEC-2026-64, Dec 7, 8, 9 and 11, 2026; The Hacker News, Dec 8, 2026; The Register, Dec 7, 2026",
    "links": [
     "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
     "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
