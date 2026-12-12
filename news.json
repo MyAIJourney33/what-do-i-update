@@ -104,6 +104,206 @@
  },
  "items": [
   {
+   "id": "gumtree-2026-12",
+   "date": "2026-12-11",
+   "title": "Gumtree says hackers copied names, emails and passwords",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use Gumtree in the UK: this was a hack. Gumtree says names, emails, scrambled passwords and some phone numbers were copied, not payment or bank details. It says to change your password in the Gumtree app or site, and anywhere you reused it.",
+   "if_not": "Nothing for you to do.",
+   "source": "Gumtree Help Centre, Dec 11, 2026",
+   "links": [
+    "https://www.gumtree.com/info/safety/p/trust-safety/protecting-users/incident/gumtree-security-incident-december-2026/"
+   ]
+  },
+  {
+   "id": "lcbo-2026-12",
+   "date": "2026-12-10",
+   "title": "Ontario's LCBO shuts online ordering after a security issue",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you order from Ontario's LCBO online: it took its retail and wholesale online ordering offline while it investigates a security-related incident. It says its stores and vintagesshoponline.com aren't affected. It hasn't said what, if anything, was taken.",
+   "if_not": "Nothing for you to do.",
+   "source": "LCBO update, Dec 10, 2026",
+   "links": [
+    "https://www.doingbusinesswithlcbo.com/content/dbwl/en/basepage/home/updates/update-on-unavailability-of-lcbo-websites.html"
+   ]
+  },
+  {
+   "id": "lawfulrat-mac-2026-12",
+   "date": "2026-12-08",
+   "title": "Fake TradingView app for Mac steals passwords and crypto",
+   "kind": "scam",
+   "affects": [
+    "mac"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "Not a flaw to update: this is fake software. Researchers found Mac malware dressed as a TradingView installer that steals browser logins, passwords and crypto wallets once you approve it. BleepingComputer says to avoid downloads from dubious sites and heed macOS warnings.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer (Jamf Threat Labs research), Dec 8, 2026",
+   "links": [
+    "https://bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display"
+   ]
+  },
+  {
+   "id": "ionos-2026-12",
+   "date": "2026-12-03",
+   "title": "Web host IONOS says hackers got into its systems",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have a website, email or server with IONOS: this was a hack. IONOS says attackers reached access and setup data in parts of its platform. It reset passwords as a precaution and says to watch for its emails and for phishing.",
+   "if_not": "Nothing for you to do.",
+   "source": "IONOS newsroom, Dec 3, 2026",
+   "links": [
+    "https://www.ionos.de/newsroom/news/angriff-durch-cyberkriminelle-bei-ionos-schutzmassnahmen-fuer-kunden-eingeleitet/"
+   ]
+  },
+  {
+   "id": "unhcr-2026-12",
+   "date": "2026-12-04",
+   "title": "UN refugee agency says hackers reached health records",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "A UN health system for refugees in 11 African and Asian countries, not your devices or accounts. UNHCR says about 660,000 people may be affected. Nothing to update.",
+   "source": "UNHCR statement, Dec 4, 2026",
+   "links": [
+    "https://www.unhcr.org/node/31908"
+   ]
+  },
+  {
+   "id": "ryanair-apexx-2026-12",
+   "date": "2026-12-11",
+   "title": "Ryanair says a payment firm hack hit 500,000 passengers",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've booked with Ryanair: this was a hack at its payment firm APEXX. Ryanair says names, contact details and booking references of about 500,000 passengers were taken, not payment details. It warns of unexpected booking messages and never asks for your full card number or security code.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer (Ryanair notice), Dec 11, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+   ]
+  },
+  {
+   "id": "principal-2026-12",
+   "date": "2026-12-11",
+   "title": "Principal's 401(k) site and app are still offline",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have a 401(k), pension or insurance with Principal: it found suspicious activity Dec 2 and took its website, app and call centers offline. It says savings remain invested, but it can't yet process retirement transactions and has no restore date. It never asks unexpectedly for passwords or codes.",
+   "if_not": "Nothing for you to do.",
+   "source": "Principal service update, Dec 11, 2026; BleepingComputer (Principal statement), Dec 6, 2026",
+   "links": [
+    "https://www.principal.com/service-update",
+    "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
+   ]
+  },
+  {
+   "id": "logitech-harmony-2026-12",
+   "date": "2026-12-09",
+   "title": "Logitech Harmony remotes lost their online service",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use a Logitech Harmony remote or hub: this is an outage. Logitech took Harmony's online service down for maintenance Dec 9, so setup, the app and Alexa or Google Assistant control don't work. On Dec 11 it said service should return within 8 hours.",
+   "if_not": "Nothing for you to do.",
+   "source": "Logitech status page, Dec 9 and Dec 11, 2026; BleepingComputer (Logitech statement), Dec 11, 2026",
+   "links": [
+    "https://status.logitech.com/",
+    "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/"
+   ]
+  },
+  {
+   "id": "radnet-2026-12",
+   "date": "2026-12-11",
+   "title": "RadNet says hacks may have exposed patient data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're a RadNet patient: this was a hack. RadNet told investors two incidents since October may have exposed patient data. A December incident in its DeepHealth cloud disrupted some RadNet centers, and it's still checking what that one involved. It hasn't said how many people were affected.",
+   "if_not": "Nothing for you to do.",
+   "source": "RadNet SEC filing (8-K), Dec 11, 2026",
+   "links": [
+    "https://www.sec.gov/Archives/edgar/data/790526/000168316826009451/radnet_8k.htm"
+   ]
+  },
+  {
+   "id": "deloitte-payroll-2026-12",
+   "date": "2026-12-11",
+   "title": "Deloitte says hackers reached US staff payroll data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If Deloitte sends you a breach letter: this was a hack of its US staff payroll records on Sept 21. Its letter says names, Social Security numbers, birth dates, bank details, corporate card numbers and pay may have been involved. It's offering 24 months of free Experian identity monitoring.",
+   "if_not": "Nothing for you to do.",
+   "source": "California Attorney General breach list (Deloitte notice), Dec 11, 2026",
+   "links": [
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-634281"
+   ]
+  },
+  {
+   "id": "abbott-exact-2026-12",
+   "date": "2026-12-11",
+   "title": "Abbott says Exact Sciences patient data was hacked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If Abbott's cancer testing business (formerly Exact Sciences) sends you a letter: this was a hack that began around June 19. The letter says names and Social Security numbers, and possibly birth dates, financial, insurance and diagnosis details, were involved. It's offering 24 months of free Kroll identity monitoring.",
+   "if_not": "Nothing for you to do.",
+   "source": "California Attorney General breach list (Abbott Cancer Diagnostics notice), Dec 11, 2026",
+   "links": [
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-634188"
+   ]
+  },
+  {
+   "id": "fl-studio-2026-12",
+   "date": "2026-12-11",
+   "title": "FL Studio fixes a flaw in booby-trapped project files",
+   "kind": "fix",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you make music with FL Studio: this is a fix, not a hack. Image-Line says opening a booby-trapped project file could run code on your computer in versions up to 2026.1. It says to update to FL Studio 2026.2 or later and only open projects from trusted sources.",
+   "if_not": "Nothing for you to do.",
+   "source": "Image-Line security alerts, December 2026; BleepingComputer, Dec 11, 2026",
+   "links": [
+    "https://support.image-line.com/action/knowledgebase?ans=1020",
+    "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/"
+   ]
+  },
+  {
+   "id": "allstate-outage-2026-11",
+   "date": "2026-12-10",
+   "title": "Allstate's website went down again",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "If you have Allstate insurance: this is an outage. TechCrunch says Allstate's website went down again Dec 10, with a 'site update in progress' note telling customers to call. Allstate told agents it's updating its systems. Earlier it said you won't lose coverage or pay late fees.",
+   "if_not": "Nothing for you to do.",
+   "source": "TechCrunch, Dec 10, 2026; TechCrunch, Nov 30, 2026; TechCrunch, Nov 25, 2026",
+   "links": [
+    "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+    "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+    "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/"
+   ],
+   "reach": "maybe",
+   "kind": "outage"
+  },
+  {
    "id": "david-jones-2026-12",
    "date": "2026-12-11",
    "title": "David Jones says hackers reached customer details",
@@ -224,17 +424,18 @@
   },
   {
    "id": "immigration-portals-2026-12",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "title": "Researcher finds visa sites exposed travelers' passports",
    "kind": "hack",
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you applied for a visa to Nigeria, Ethiopia, Fiji, Ghana, Sri Lanka or Zambia: a security researcher found flaws in those governments' immigration sites that exposed passports and visa applications. He says all the flaws are now fixed, but found hackers had already broken into one system.",
+   "if_affected": "If you applied for a visa to Nigeria, Ethiopia, Fiji, Ghana, Sri Lanka or Zambia: a researcher found flaws in those governments' immigration sites that exposed passports and visa applications. He says they're fixed. AP reports Nigeria's immigration service confirmed a 2025 cyberattack on its border system.",
    "if_not": "Nothing for you to do.",
-   "source": "TechCrunch, Dec 10, 2026",
+   "source": "TechCrunch, Dec 10, 2026; Associated Press via ABC News, Dec 11, 2026",
    "links": [
-    "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/"
+    "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+    "https://abcnews.com/International/wireStory/nigerian-authorities-confirm-large-scale-data-breach-world-138840373"
    ]
   },
   {
@@ -736,21 +937,6 @@
    "source": "Standard Chartered statement, Dec 7, 2026",
    "links": [
     "https://www.sc.com/en/press-release/retail-online-mobile-banking-service-update/"
-   ]
-  },
-  {
-   "id": "principal-2026-12",
-   "date": "2026-12-06",
-   "title": "Principal took systems offline after a security incident",
-   "kind": "hack",
-   "affects": [],
-   "verdict": "heads_up",
-   "reach": "maybe",
-   "if_affected": "If you have a 401(k), pension or insurance with Principal: the company says it found suspicious activity on Dec 2 and took its website, app and call centers offline. It says it hasn't found any impact to customer data or accounts, and is bringing systems back online.",
-   "if_not": "Nothing for you to do.",
-   "source": "BleepingComputer (Principal statement), Dec 6, 2026",
-   "links": [
-    "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
    ]
   },
   {
@@ -2074,22 +2260,6 @@
     "https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/"
    ],
    "kind": "hack"
-  },
-  {
-   "id": "allstate-outage-2026-11",
-   "date": "2026-11-25",
-   "title": "Allstate's website and app were down for a week",
-   "affects": [],
-   "verdict": "heads_up",
-   "if_affected": "If you have Allstate insurance: its website and app went down Nov 23. TechCrunch says customer logins worked again on Nov 30, but Allstate still hasn't said why. It says you won't lose coverage or pay late fees, and local offices can help by phone.",
-   "if_not": "Nothing for you to do.",
-   "source": "TechCrunch, Nov 30, 2026; TechCrunch, Nov 25, 2026",
-   "links": [
-    "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
-    "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/"
-   ],
-   "reach": "maybe",
-   "kind": "outage"
   },
   {
    "id": "fincen-2026-11",
