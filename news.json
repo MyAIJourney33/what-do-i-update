@@ -104,6 +104,81 @@
  },
  "items": [
   {
+   "id": "gumtree-2026-12",
+   "date": "2026-12-11",
+   "title": "Gumtree says hackers copied names, emails and passwords",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use Gumtree in the UK: this was a hack. Gumtree says names, emails, scrambled passwords and some phone numbers were copied, not payment or bank details. It says to change your password in the Gumtree app or site, and anywhere you reused it.",
+   "if_not": "Nothing for you to do.",
+   "source": "Gumtree Help Centre, Dec 11, 2026",
+   "links": [
+    "https://www.gumtree.com/info/safety/p/trust-safety/protecting-users/incident/gumtree-security-incident-december-2026/"
+   ]
+  },
+  {
+   "id": "lcbo-2026-12",
+   "date": "2026-12-10",
+   "title": "Ontario's LCBO shuts online ordering after a security issue",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you order from Ontario's LCBO online: it took its retail and wholesale online ordering offline while it investigates a security-related incident. It says its stores and vintagesshoponline.com aren't affected. It hasn't said what, if anything, was taken.",
+   "if_not": "Nothing for you to do.",
+   "source": "LCBO update, Dec 10, 2026",
+   "links": [
+    "https://www.doingbusinesswithlcbo.com/content/dbwl/en/basepage/home/updates/update-on-unavailability-of-lcbo-websites.html"
+   ]
+  },
+  {
+   "id": "lawfulrat-mac-2026-12",
+   "date": "2026-12-08",
+   "title": "Fake TradingView app for Mac steals passwords and crypto",
+   "kind": "scam",
+   "affects": [
+    "mac"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "Not a flaw to update: this is fake software. Researchers found Mac malware dressed as a TradingView installer that steals browser logins, passwords and crypto wallets once you approve it. BleepingComputer says to avoid downloads from dubious sites and heed macOS warnings.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer (Jamf Threat Labs research), Dec 8, 2026",
+   "links": [
+    "https://bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display"
+   ]
+  },
+  {
+   "id": "ionos-2026-12",
+   "date": "2026-12-03",
+   "title": "Web host IONOS says hackers got into its systems",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have a website, email or server with IONOS: this was a hack. IONOS says attackers reached access and setup data in parts of its platform. It reset passwords as a precaution and says to watch for its emails and for phishing.",
+   "if_not": "Nothing for you to do.",
+   "source": "IONOS newsroom, Dec 3, 2026",
+   "links": [
+    "https://www.ionos.de/newsroom/news/angriff-durch-cyberkriminelle-bei-ionos-schutzmassnahmen-fuer-kunden-eingeleitet/"
+   ]
+  },
+  {
+   "id": "unhcr-2026-12",
+   "date": "2026-12-04",
+   "title": "UN refugee agency says hackers reached health records",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "A UN health system for refugees in 11 African and Asian countries, not your devices or accounts. UNHCR says about 660,000 people may be affected. Nothing to update.",
+   "source": "UNHCR statement, Dec 4, 2026",
+   "links": [
+    "https://www.unhcr.org/node/31908"
+   ]
+  },
+  {
    "id": "ryanair-apexx-2026-12",
    "date": "2026-12-11",
    "title": "Ryanair says a payment firm hack hit 500,000 passengers",
@@ -158,7 +233,7 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you're a RadNet patient: this was a hack. RadNet told investors three incidents since October may have exposed patient data, and a December incident in its DeepHealth cloud disrupted some RadNet centers. It's still investigating what was involved and hasn't said how many people were affected.",
+   "if_affected": "If you're a RadNet patient: this was a hack. RadNet told investors two incidents since October may have exposed patient data. A December incident in its DeepHealth cloud disrupted some RadNet centers, and it's still checking what that one involved. It hasn't said how many people were affected.",
    "if_not": "Nothing for you to do.",
    "source": "RadNet SEC filing (8-K), Dec 11, 2026",
    "links": [
@@ -349,17 +424,18 @@
   },
   {
    "id": "immigration-portals-2026-12",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "title": "Researcher finds visa sites exposed travelers' passports",
    "kind": "hack",
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you applied for a visa to Nigeria, Ethiopia, Fiji, Ghana, Sri Lanka or Zambia: a security researcher found flaws in those governments' immigration sites that exposed passports and visa applications. He says all the flaws are now fixed, but found hackers had already broken into one system.",
+   "if_affected": "If you applied for a visa to Nigeria, Ethiopia, Fiji, Ghana, Sri Lanka or Zambia: a researcher found flaws in those governments' immigration sites that exposed passports and visa applications. He says they're fixed. AP reports Nigeria's immigration service confirmed a 2025 cyberattack on its border system.",
    "if_not": "Nothing for you to do.",
-   "source": "TechCrunch, Dec 10, 2026",
+   "source": "TechCrunch, Dec 10, 2026; Associated Press via ABC News, Dec 11, 2026",
    "links": [
-    "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/"
+    "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+    "https://abcnews.com/International/wireStory/nigerian-authorities-confirm-large-scale-data-breach-world-138840373"
    ]
   },
   {
