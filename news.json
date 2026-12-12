@@ -134,36 +134,6 @@
    ]
   },
   {
-   "id": "windows-hello-2026-12",
-   "date": "2026-12-11",
-   "title": "Windows Hello sign-in fails on some work PCs after update",
-   "kind": "fix",
-   "affects": [],
-   "verdict": "heads_up",
-   "reach": "maybe",
-   "if_affected": "If your work manages your Windows 11 PC: not a hack. Microsoft says the December update stops face, fingerprint or PIN sign-in on some PCs where IT turned on a stricter sign-in security setting. Microsoft says it's working on a workaround until a fix is ready.",
-   "if_not": "Nothing for you to do.",
-   "source": "BleepingComputer, Dec 11, 2026",
-   "links": [
-    "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/"
-   ]
-  },
-  {
-   "id": "tesco-whoosh-2026-12",
-   "date": "2026-12-10",
-   "title": "Tesco Whoosh delivery partner reports a data breach",
-   "kind": "hack",
-   "affects": [],
-   "verdict": "heads_up",
-   "reach": "maybe",
-   "if_affected": "If you've used Tesco's Whoosh delivery: this was a data breach at a delivery partner, not at Tesco. Customers were told it touched personal information but not payment details or passwords.",
-   "if_not": "Nothing for you to do.",
-   "source": "BBC News, Dec 11, 2026",
-   "links": [
-    "https://www.bbc.com/news/articles/cwgkl47djn35o"
-   ]
-  },
-  {
    "id": "walletlink-chrome-2026-12",
    "date": "2026-12-11",
    "title": "Fake Chrome add-on hijacks bank transfers in Italy, Germany",
@@ -202,10 +172,9 @@
    "reach": "maybe",
    "if_affected": "If you use Gumtree in the UK: this was a hack. Gumtree says names, emails, scrambled passwords and some phone numbers were copied, not payment or bank details. It says to change your password in the Gumtree app or site, and anywhere you reused it.",
    "if_not": "Nothing for you to do.",
-   "source": "Gumtree Help Centre, Dec 11, 2026; BBC News, Dec 11, 2026",
+   "source": "Gumtree Help Centre, Dec 11, 2026",
    "links": [
-    "https://www.gumtree.com/info/safety/p/trust-safety/protecting-users/incident/gumtree-security-incident-december-2026/",
-    "https://www.bbc.com/news/articles/cwgkl47djn35o"
+    "https://www.gumtree.com/info/safety/p/trust-safety/protecting-users/incident/gumtree-security-incident-december-2026/"
    ]
   },
   {
