@@ -20,14 +20,17 @@ Data updated Dec 12, 2026.
 
 ## News
 
+- [EVE Online maker says hackers got players' real names](https://whatdoiupdate.com/news/eve-online-2026-12.html): Heads up. Might affect you. Dec 12, 2026.
 - [Wizz Air says hackers reached customer account emails](https://whatdoiupdate.com/news/wizz-air-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
 - [Windows Hello sign-in fails on some work PCs after update](https://whatdoiupdate.com/news/windows-hello-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
+- [Some PCs can't install Windows' December update](https://whatdoiupdate.com/news/windows-dec-install-error-2026-12.html): Heads up. Affects: Windows PC. Dec 11, 2026.
 - [Fake Chrome add-on hijacks bank transfers in Italy, Germany](https://whatdoiupdate.com/news/walletlink-chrome-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
 - [Spyware hit a Thai opposition leader's iPhone](https://whatdoiupdate.com/news/thai-iphone-spyware-2026-12.html): Heads up. Not home devices. Dec 11, 2026.
 - [Ryanair and Jet2 say a payment firm hack hit 575,000](https://whatdoiupdate.com/news/ryanair-apexx-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
 - [RadNet says hacks may have exposed patient data](https://whatdoiupdate.com/news/radnet-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
 - [Principal's 401(k) site and app are still offline](https://whatdoiupdate.com/news/principal-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
 - [Premier Inn says someone reached guests' booking details](https://whatdoiupdate.com/news/premier-inn-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
+- [Ledger urges some Bitcoin owners to update and move funds](https://whatdoiupdate.com/news/ledger-taproot-2026-12.html): Heads up. Affects: Ledger or Trezor hardware wallet. Dec 11, 2026.
 - [Researcher finds visa sites exposed travelers' passports](https://whatdoiupdate.com/news/immigration-portals-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
 - [Gumtree says hackers copied names, emails and passwords](https://whatdoiupdate.com/news/gumtree-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
 - [FL Studio fixes a flaw in booby-trapped project files](https://whatdoiupdate.com/news/fl-studio-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
@@ -42,9 +45,6 @@ Data updated Dec 12, 2026.
 - [Ontario's LCBO shuts online ordering after a security issue](https://whatdoiupdate.com/news/lcbo-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 - [Microsoft rushes a fix for another IIS flaw hackers use](https://whatdoiupdate.com/news/iis-oob-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 - [GitHub says May hack copied 4,300 of its own code stores](https://whatdoiupdate.com/news/github-may-update-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
-- [FTC warns of fake seasonal job ads](https://whatdoiupdate.com/news/ftc-job-scams-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
-- [Lawmaker says FBI hack exposed 100,000+ people's data](https://whatdoiupdate.com/news/fbi-shinyhunters-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
-- [Czech government shuts ID and police sites after attack](https://whatdoiupdate.com/news/czech-interior-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
