@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -103,6 +103,36 @@
   }
  },
  "items": [
+  {
+   "id": "hotschedules-outage-2026-12",
+   "date": "2026-12-12",
+   "title": "HotSchedules shift app has been down since Saturday",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you check or swap restaurant shifts in HotSchedules: it's an outage, and Fourth, which runs it, hasn't said what caused it. The app and website have been down since early Saturday. Fourth says it's working to restore service. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Fourth status page, Dec 12, 2026",
+   "links": [
+    "https://status.fourth.com/"
+   ]
+  },
+  {
+   "id": "commbank-outage-2026-12",
+   "date": "2026-12-12",
+   "title": "CommBank's app and NetBank went down Saturday",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank with Australia's Commonwealth Bank: an outage, not a hack. CommBank says the app and NetBank were down for some customers and it's fixed. If the app won't let you in, CommBank says to set up your device again by following the app's prompts.",
+   "if_not": "Nothing for you to do.",
+   "source": "CommBank service updates, Dec 13, 2026",
+   "links": [
+    "https://www.commbank.com.au/support/service-updates.html"
+   ]
+  },
   {
    "id": "eve-online-2026-12",
    "date": "2026-12-12",
