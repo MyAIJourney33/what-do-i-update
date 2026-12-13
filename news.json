@@ -129,8 +129,10 @@
    "verdict": "heads_up",
    "if_affected": "Not a hack of Ledger, but a flaw. If you sent Bitcoin from a Taproot (bc1p) account with Ledger's Bitcoin app before 2.6.0, Ledger says to update that app to 2.6.0 in Ledger Wallet, then move those funds to a new account. Ledger says it never asks for your 24 words.",
    "if_not": "Nothing for you to do.",
-   "source": "The Hacker News, Dec 12, 2026 (citing Ledger's Dec 11 security update)",
+   "source": "Ledger security update, Dec 11, 2026; The Hacker News, Dec 12, 2026",
    "links": [
+    "https://support.ledger.com/article/Ledger-security-update-Bitcoin-Taproot",
+    "https://x.com/Ledger/status/2131432810787283039",
     "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
    ]
   },
