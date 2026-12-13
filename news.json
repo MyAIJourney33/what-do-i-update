@@ -104,6 +104,37 @@
  },
  "items": [
   {
+   "id": "azure-storage-2026-12",
+   "date": "2026-12-13",
+   "title": "Microsoft Azure storage outage hits many regions",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you run apps, sites or databases on Microsoft Azure at work: an outage, not a hack. Microsoft says a storage bug knocked some services offline in many regions since Sunday afternoon. It's rolling out a fix and expects recovery to take at least three hours. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Azure status page, Dec 13, 2026; The Register, Dec 13, 2026",
+   "links": [
+    "https://azure.status.microsoft/en-us/status",
+    "https://theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
+   ]
+  },
+  {
+   "id": "trinity-dublin-2026-12",
+   "date": "2026-12-12",
+   "title": "Trinity College Dublin hit by a cyber incident",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you study or work at Trinity College Dublin: Trinity calls it an outside cybersecurity incident. It took some systems offline and says there's no evidence any data was taken. Exams go ahead, some on paper. Trinity says to check its exam timetables for your room and seat.",
+   "if_not": "Nothing for you to do.",
+   "source": "Trinity College Dublin update, Dec 13, 2026",
+   "links": [
+    "https://www.tcd.ie/news_events/articles/2026/update-service/"
+   ]
+  },
+  {
    "id": "hotschedules-outage-2026-12",
    "date": "2026-12-12",
    "title": "HotSchedules shift app has been down since Saturday",
