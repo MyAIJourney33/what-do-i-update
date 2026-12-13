@@ -104,6 +104,85 @@
  },
  "items": [
   {
+   "id": "eve-online-2026-12",
+   "date": "2026-12-12",
+   "title": "EVE Online maker says hackers got players' real names",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you play EVE Online: this was a hack. Its maker, Fenris Creations (formerly CCP Games), says someone got emails, usernames, character names, real names and birth dates, but not passwords or payment details. BleepingComputer suggests turning on two-step sign-in and watching for scam emails that use your character name.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 12, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
+   ]
+  },
+  {
+   "id": "ledger-taproot-2026-12",
+   "date": "2026-12-11",
+   "title": "Ledger urges some Bitcoin owners to update and move funds",
+   "kind": "fix",
+   "affects": [
+    "hardware-wallet"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "Not a hack of Ledger, but a flaw. If you sent Bitcoin from a Taproot (bc1p) account with Ledger's Bitcoin app before 2.6.0, Ledger says to update that app to 2.6.0 in Ledger Wallet, then move those funds to a new account. Ledger says it never asks for your 24 words.",
+   "if_not": "Nothing for you to do.",
+   "source": "Ledger security update, Dec 11, 2026; The Hacker News, Dec 12, 2026",
+   "links": [
+    "https://support.ledger.com/article/Ledger-security-update-Bitcoin-Taproot",
+    "https://x.com/Ledger/status/2131432810787283039",
+    "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+   ]
+  },
+  {
+   "id": "windows-dec-install-error-2026-12",
+   "date": "2026-12-11",
+   "title": "Some PCs can't install Windows' December update",
+   "kind": "fix",
+   "affects": [
+    "windows"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "Not a hack. Microsoft says some Windows 11 PCs that installed the October preview update keep failing to install the December update, with error 0x800f081f, sometimes at 99%. Microsoft says it's investigating and hasn't posted a workaround yet.",
+   "if_not": "Nothing for you to do.",
+   "source": "Microsoft Windows release health, Dec 11, 2026",
+   "links": [
+    "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2"
+   ]
+  },
+  {
+   "id": "windows-hello-2026-12",
+   "date": "2026-12-11",
+   "title": "Windows Hello sign-in fails on some work PCs after update",
+   "kind": "fix",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If your work manages your Windows 11 PC: not a hack. Microsoft says the December update stops face, fingerprint or PIN sign-in on some PCs where IT turned on a stricter sign-in security setting. Microsoft says it's working on a workaround until a fix is ready.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 11, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/"
+   ]
+  },
+  {
+   "id": "tesco-whoosh-2026-12",
+   "date": "2026-12-10",
+   "title": "Tesco Whoosh delivery partner reports a data breach",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've used Tesco's Whoosh delivery: this was a data breach at a delivery partner, not at Tesco. Customers were told it touched personal information but not payment details or passwords.",
+   "if_not": "Nothing for you to do.",
+   "source": "BBC News, Dec 11, 2026",
+   "links": [
+    "https://www.bbc.com/news/articles/cwgkl47djn35o"
+   ]
+  },
+  {
    "id": "wizz-air-2026-12",
    "date": "2026-12-11",
    "title": "Wizz Air says hackers reached customer account emails",
@@ -581,15 +660,15 @@
   {
    "id": "windows-bluetooth-2026-12",
    "date": "2026-12-09",
-   "title": "Windows 11 December update breaks Bluetooth calls",
+   "title": "Microsoft fixes Bluetooth calls broken by December update",
    "kind": "fix",
    "affects": [
     "windows"
    ],
    "verdict": "heads_up",
-   "if_affected": "Not a hack. Microsoft says the December Windows 11 update can stop you making or taking calls through a Bluetooth headset or Phone Link. Messages and notifications still work. Microsoft says a Phone Link update and a later Windows fix will bring calls back.",
+   "if_affected": "Not a hack. Microsoft says the December Windows 11 update could stop calls through a Bluetooth headset or Phone Link. Microsoft says its Dec 11 Windows update (KB5143899) fixes this and recommends installing the latest update from Settings › Windows Update.",
    "if_not": "Nothing for you to do.",
-   "source": "Microsoft Windows release health, Dec 9, 2026; BleepingComputer, Dec 10, 2026",
+   "source": "Microsoft Windows release health, Dec 9 and 11, 2026; BleepingComputer, Dec 10, 2026",
    "links": [
     "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/"
