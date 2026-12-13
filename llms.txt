@@ -28,7 +28,9 @@ Data updated Dec 13, 2026.
 - [Some PCs can't install Windows' December update](https://whatdoiupdate.com/news/windows-dec-install-error-2026-12.html): Heads up. Affects: Windows PC. Dec 11, 2026.
 - [Fake Chrome add-on hijacks bank transfers in Italy, Germany](https://whatdoiupdate.com/news/walletlink-chrome-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
 - [Spyware hit a Thai opposition leader's iPhone](https://whatdoiupdate.com/news/thai-iphone-spyware-2026-12.html): Heads up. Not home devices. Dec 11, 2026.
+- [Samsung looks into a leak of internal work files](https://whatdoiupdate.com/news/samsung-files-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 11, 2026.
 - [Ryanair and Jet2 say a payment firm hack hit 575,000](https://whatdoiupdate.com/news/ryanair-apexx-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
+- [New Zealand's central bank took its website offline](https://whatdoiupdate.com/news/rbnz-website-2026-12.html): Heads up (unconfirmed). Not home devices. Dec 11, 2026.
 - [RadNet says hacks may have exposed patient data](https://whatdoiupdate.com/news/radnet-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
 - [Principal's 401(k) site and app are still offline](https://whatdoiupdate.com/news/principal-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
 - [Premier Inn says someone reached guests' booking details](https://whatdoiupdate.com/news/premier-inn-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
@@ -43,8 +45,6 @@ Data updated Dec 13, 2026.
 - [Hackers hit unemployment sites in at least 17 states](https://whatdoiupdate.com/news/unemployment-sites-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 - [Tesco Whoosh delivery partner reports a data breach](https://whatdoiupdate.com/news/tesco-whoosh-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 - [Nestlé confirms hackers took staff and some customer data](https://whatdoiupdate.com/news/nestle-claim-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
-- [Ohio's LCNB National Bank reports a staff computer hack](https://whatdoiupdate.com/news/lcnb-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
-- [Ontario's LCBO shuts online ordering after a security issue](https://whatdoiupdate.com/news/lcbo-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
