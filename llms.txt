@@ -20,8 +20,12 @@ Data updated Dec 14, 2026.
 
 ## News
 
-- [Microsoft Azure storage outage hits many regions](https://whatdoiupdate.com/news/azure-storage-2026-12.html): Heads up. Might affect you. Dec 13, 2026.
-- [UK nuclear fusion agency hit by a cyber incident](https://whatdoiupdate.com/news/ukaea-2026-12.html): Heads up (unconfirmed). Not home devices. Dec 12, 2026.
+- [UK says Russian spies hacked an energy target in June](https://whatdoiupdate.com/news/uk-fsb-energy-2026-12.html): Heads up. Not home devices. Dec 14, 2026.
+- [Etherscan says hackers exploited some of its servers](https://whatdoiupdate.com/news/etherscan-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
+- [Atlas Copco disconnects apps after a cyber incident](https://whatdoiupdate.com/news/atlas-copco-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
+- [AJ Bell says an outsider reached some customer details](https://whatdoiupdate.com/news/aj-bell-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
+- [Microsoft Azure storage outage hit many regions](https://whatdoiupdate.com/news/azure-storage-2026-12.html): Heads up. Might affect you. Dec 13, 2026.
+- [UK nuclear fusion agency hit by a cyber incident](https://whatdoiupdate.com/news/ukaea-2026-12.html): Heads up. Not home devices. Dec 12, 2026.
 - [Trinity College Dublin hit by a cyber incident](https://whatdoiupdate.com/news/trinity-dublin-2026-12.html): Heads up. Might affect you. Dec 12, 2026.
 - [HotSchedules shift app has been down since Saturday](https://whatdoiupdate.com/news/hotschedules-outage-2026-12.html): Heads up. Might affect you. Dec 12, 2026.
 - [EVE Online maker says hackers got players' real names](https://whatdoiupdate.com/news/eve-online-2026-12.html): Heads up. Might affect you. Dec 12, 2026.
@@ -41,10 +45,6 @@ Data updated Dec 14, 2026.
 - [Researcher finds visa sites exposed travelers' passports](https://whatdoiupdate.com/news/immigration-portals-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
 - [Gumtree says hackers copied names, emails and passwords](https://whatdoiupdate.com/news/gumtree-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
 - [FL Studio fixes a flaw in booby-trapped project files](https://whatdoiupdate.com/news/fl-studio-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
-- [Deloitte says hackers reached US staff payroll data](https://whatdoiupdate.com/news/deloitte-payroll-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
-- [David Jones says hackers reached customer details](https://whatdoiupdate.com/news/david-jones-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
-- [Hackers reportedly got into US Cyber Command networks](https://whatdoiupdate.com/news/cybercom-2026-12.html): Heads up. Not home devices. Dec 11, 2026.
-- [Abbott says Exact Sciences patient data was hacked](https://whatdoiupdate.com/news/abbott-exact-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
