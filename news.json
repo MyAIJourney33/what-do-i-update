@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -104,18 +104,77 @@
  },
  "items": [
   {
+   "id": "etherscan-2026-12",
+   "date": "2026-12-14",
+   "title": "Etherscan says hackers exploited some of its servers",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use Etherscan to look up crypto wallets or transactions: this was a hack. Etherscan says attackers exploited some of its servers through newly disclosed Microsoft web server flaws. It's still investigating what they reached. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Etherscan status page, Dec 14, 2026",
+   "links": [
+    "https://status.etherscan.io/"
+   ]
+  },
+  {
+   "id": "atlas-copco-2026-12",
+   "date": "2026-12-14",
+   "title": "Atlas Copco disconnects apps after a cyber incident",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you work at Atlas Copco or use its online services: the company says it detected an ongoing cyber incident and is temporarily disconnecting its internet-facing apps while it restores them. It hasn't said whether any data was taken. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Atlas Copco Group press release, Dec 14, 2026",
+   "links": [
+    "https://www.atlascopcogroup.com/en/media/press-releases/2026/20261214-cyber"
+   ]
+  },
+  {
+   "id": "aj-bell-2026-12",
+   "date": "2026-12-14",
+   "title": "AJ Bell says an outsider reached some customer details",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you invest with AJ Bell: this was a security breach. AJ Bell says an unauthorized party reached information on a small number of customers, and that customer assets and investments remain secure. It's contacting those affected. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters, Dec 14, 2026",
+   "links": [
+    "https://whbl.com/2026/12/14/uks-aj-bell-hit-by-customer-data-breach/"
+   ]
+  },
+  {
+   "id": "uk-fsb-energy-2026-12",
+   "date": "2026-12-14",
+   "title": "UK says Russian spies hacked an energy target in June",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "A target in Britain's energy sector, not your devices. The UK government says the impact was limited and energy supply was never at risk. Nothing to update.",
+   "source": "GOV.UK (Prime Minister's Office), Dec 14, 2026",
+   "links": [
+    "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain"
+   ]
+  },
+  {
    "id": "azure-storage-2026-12",
    "date": "2026-12-13",
-   "title": "Microsoft Azure storage outage hits many regions",
+   "title": "Microsoft Azure storage outage hit many regions",
    "kind": "outage",
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you run apps, sites or databases on Microsoft Azure at work: an outage, not a hack. Microsoft says a storage bug knocked some services offline in many regions since Sunday afternoon. It's rolling out a fix and expects recovery to take at least three hours. Nothing to update.",
+   "if_affected": "If you run apps, sites or databases on Microsoft Azure at work: an outage, not a hack. Microsoft says a storage software fault knocked services offline in many regions from Sunday afternoon until about 11:30 pm ET, and it found no evidence of a cyberattack. Nothing to update.",
    "if_not": "Nothing for you to do.",
-   "source": "Azure status page, Dec 13, 2026; The Register, Dec 13, 2026",
+   "source": "Azure status history, Dec 14, 2026; The Register, Dec 13, 2026",
    "links": [
-    "https://azure.status.microsoft/en-us/status",
+    "https://azure.status.microsoft/en-us/status/history/",
     "https://theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
    ]
   },
@@ -142,10 +201,10 @@
    "affects": [],
    "verdict": "heads_up",
    "if_affected": "",
-   "if_not": "A UK government fusion research agency, not your devices. It says it shut some Microsoft services as a precaution and the incident is contained. Nothing to update.",
-   "source": "Al Jazeera (with AFP), Dec 12, 2026",
-   "reported_by": "an international news site",
+   "if_not": "A UK government fusion research agency, not your devices. It says the incident is contained, it shut some Microsoft services as a precaution and its sites remain safe. Nothing to update.",
+   "source": "UK Atomic Energy Authority update, Dec 12, 2026; Al Jazeera (with AFP), Dec 12, 2026",
    "links": [
+    "https://www.ukaea.org/news/incident-update-12/",
     "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident"
    ]
   },
