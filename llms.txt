@@ -20,13 +20,19 @@ Data updated Dec 14, 2026.
 
 ## News
 
+- [Hackers got into dozens of US government web servers](https://whatdoiupdate.com/news/us-gov-servers-2026-12.html): Heads up. Not home devices. Dec 14, 2026.
 - [UK says Russian spies hacked an energy target in June](https://whatdoiupdate.com/news/uk-fsb-energy-2026-12.html): Heads up. Not home devices. Dec 14, 2026.
+- [Origin Energy's 1Bill app taken offline after a hack](https://whatdoiupdate.com/news/origin-1bill-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
+- [Hospital billing firm MedCom says patient files were taken](https://whatdoiupdate.com/news/medcom-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Etherscan says hackers exploited some of its servers](https://whatdoiupdate.com/news/etherscan-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Atlas Copco disconnects apps after a cyber incident](https://whatdoiupdate.com/news/atlas-copco-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
+- [Athene says hackers likely reached many people's data](https://whatdoiupdate.com/news/athene-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [AJ Bell says an outsider reached some customer details](https://whatdoiupdate.com/news/aj-bell-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Microsoft Azure storage outage hit many regions](https://whatdoiupdate.com/news/azure-storage-2026-12.html): Heads up. Might affect you. Dec 13, 2026.
 - [UK nuclear fusion agency hit by a cyber incident](https://whatdoiupdate.com/news/ukaea-2026-12.html): Heads up. Not home devices. Dec 12, 2026.
 - [Trinity College Dublin hit by a cyber incident](https://whatdoiupdate.com/news/trinity-dublin-2026-12.html): Heads up. Might affect you. Dec 12, 2026.
+- [Social Security cut links to state unemployment systems](https://whatdoiupdate.com/news/ssa-state-links-2026-12.html): Heads up. Might affect you. Dec 12, 2026.
+- [LOT Polish Airlines says hackers reached some of its data](https://whatdoiupdate.com/news/lot-claims-2026-12.html): Heads up. Might affect you. Dec 12, 2026.
 - [HotSchedules shift app has been down since Saturday](https://whatdoiupdate.com/news/hotschedules-outage-2026-12.html): Heads up. Might affect you. Dec 12, 2026.
 - [EVE Online maker says hackers got players' real names](https://whatdoiupdate.com/news/eve-online-2026-12.html): Heads up. Might affect you. Dec 12, 2026.
 - [CommBank's app and NetBank went down Saturday](https://whatdoiupdate.com/news/commbank-outage-2026-12.html): Heads up. Might affect you. Dec 12, 2026.
@@ -39,12 +45,6 @@ Data updated Dec 14, 2026.
 - [Ryanair and Jet2 say a payment firm hack hit 575,000](https://whatdoiupdate.com/news/ryanair-apexx-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
 - [New Zealand's central bank took its website offline](https://whatdoiupdate.com/news/rbnz-website-2026-12.html): Heads up (unconfirmed). Not home devices. Dec 11, 2026.
 - [RadNet says hacks may have exposed patient data](https://whatdoiupdate.com/news/radnet-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
-- [Principal's 401(k) site and app are still offline](https://whatdoiupdate.com/news/principal-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
-- [Premier Inn says someone reached guests' booking details](https://whatdoiupdate.com/news/premier-inn-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
-- [Ledger urges some Bitcoin owners to update and move funds](https://whatdoiupdate.com/news/ledger-taproot-2026-12.html): Heads up. Affects: Ledger or Trezor hardware wallet. Dec 11, 2026.
-- [Researcher finds visa sites exposed travelers' passports](https://whatdoiupdate.com/news/immigration-portals-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
-- [Gumtree says hackers copied names, emails and passwords](https://whatdoiupdate.com/news/gumtree-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
-- [FL Studio fixes a flaw in booby-trapped project files](https://whatdoiupdate.com/news/fl-studio-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
