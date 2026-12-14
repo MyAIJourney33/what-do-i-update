@@ -21,6 +21,7 @@ Data updated Dec 13, 2026.
 ## News
 
 - [Microsoft Azure storage outage hits many regions](https://whatdoiupdate.com/news/azure-storage-2026-12.html): Heads up. Might affect you. Dec 13, 2026.
+- [UK nuclear fusion agency hit by a cyber incident](https://whatdoiupdate.com/news/ukaea-2026-12.html): Heads up (unconfirmed). Not home devices. Dec 12, 2026.
 - [Trinity College Dublin hit by a cyber incident](https://whatdoiupdate.com/news/trinity-dublin-2026-12.html): Heads up. Might affect you. Dec 12, 2026.
 - [HotSchedules shift app has been down since Saturday](https://whatdoiupdate.com/news/hotschedules-outage-2026-12.html): Heads up. Might affect you. Dec 12, 2026.
 - [EVE Online maker says hackers got players' real names](https://whatdoiupdate.com/news/eve-online-2026-12.html): Heads up. Might affect you. Dec 12, 2026.
@@ -44,7 +45,6 @@ Data updated Dec 13, 2026.
 - [David Jones says hackers reached customer details](https://whatdoiupdate.com/news/david-jones-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
 - [Hackers reportedly got into US Cyber Command networks](https://whatdoiupdate.com/news/cybercom-2026-12.html): Heads up. Not home devices. Dec 11, 2026.
 - [Abbott says Exact Sciences patient data was hacked](https://whatdoiupdate.com/news/abbott-exact-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
-- [Hackers hit unemployment sites in at least 17 states](https://whatdoiupdate.com/news/unemployment-sites-2026-12.html): Heads up. Might affect you. Dec 10, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 

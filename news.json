@@ -135,6 +135,21 @@
    ]
   },
   {
+   "id": "ukaea-2026-12",
+   "date": "2026-12-12",
+   "title": "UK nuclear fusion agency hit by a cyber incident",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "A UK government fusion research agency, not your devices. It says it shut some Microsoft services as a precaution and the incident is contained. Nothing to update.",
+   "source": "Al Jazeera (with AFP), Dec 12, 2026",
+   "reported_by": "an international news site",
+   "links": [
+    "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident"
+   ]
+  },
+  {
    "id": "hotschedules-outage-2026-12",
    "date": "2026-12-12",
    "title": "HotSchedules shift app has been down since Saturday",
