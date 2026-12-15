@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -103,6 +103,89 @@
   }
  },
  "items": [
+  {
+   "id": "bn-yotpo-2026-12",
+   "date": "2026-12-14",
+   "title": "Barnes & Noble says a reviews vendor was hacked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you shop at Barnes & Noble or Paper Source online: this was a hack at Yotpo, its reviews vendor. Barnes & Noble says names, contact and order details were taken, not payment data. It says it never asks for passwords or payment details by email or text.",
+   "if_not": "Nothing for you to do.",
+   "source": "Barnes & Noble statement via BleepingComputer, Dec 15, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
+   ]
+  },
+  {
+   "id": "mailbird-2026-12",
+   "date": "2026-12-14",
+   "title": "Mailbird's Windows installer was rigged with malware",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use the Mailbird email app on Windows: this was a hack. Mailbird says some copies of version 4.38.2 hid malware that could let attackers in. It says to update to 4.39.1, run a full antivirus scan, and change passwords from a trusted device.",
+   "if_not": "Nothing for you to do.",
+   "source": "Mailbird statement via BleepingComputer, Dec 14, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
+   ]
+  },
+  {
+   "id": "woolworths-stores-2026-12",
+   "date": "2026-12-15",
+   "title": "Woolworths online shopping is still off after the hack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you shop with Woolworths in Australia or New Zealand: this follows the hack. Woolworths says stores are open but shelf levels vary, and its websites and apps are still offline. It warns to watch for scam messages using its name.",
+   "if_not": "Nothing for you to do.",
+   "source": "Woolworths Group updates, Dec 15, 2026; BleepingComputer, Dec 15, 2026",
+   "links": [
+    "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
+    "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
+   ]
+  },
+  {
+   "id": "ftc-wfh-scams-2026-12",
+   "date": "2026-12-14",
+   "title": "FTC warns of work-from-home job scams",
+   "kind": "scam",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're looking for work-from-home jobs: not a hack, a job scam. The FTC says to ignore unexpected job texts or chat messages, search the company with words like scam or review, and never count on money from a check that looks cleared.",
+   "if_not": "Nothing for you to do.",
+   "source": "Federal Trade Commission, Dec 14, 2026",
+   "links": [
+    "https://consumer.ftc.gov/consumer-alerts/2026/12/avoiding-work-home-scams-holiday-season"
+   ]
+  },
+  {
+   "id": "apple-dec-2026",
+   "date": "2026-12-14",
+   "title": "Apple's December updates fix many security flaws",
+   "kind": "fix",
+   "affects": [
+    "iphone",
+    "ipad",
+    "mac",
+    "apple-watch",
+    "apple-tv",
+    "safari"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "Not a hack. Apple released iOS 27.3, iPadOS 27.3, iOS 26.7.4 for older iPhones, and new macOS, watchOS, tvOS and Safari versions, fixing over 100 flaws. Apple doesn't say any were used in attacks.",
+   "if_not": "Nothing for you to do.",
+   "source": "Apple security releases, Dec 14, 2026",
+   "links": [
+    "https://support.apple.com/en-us/150141",
+    "https://support.apple.com/en-us/150142"
+   ]
+  },
   {
    "id": "meta-outage-2026-12",
    "date": "2026-12-13",
