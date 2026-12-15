@@ -104,6 +104,52 @@
  },
  "items": [
   {
+   "id": "metlife-2026-12",
+   "date": "2026-12-15",
+   "title": "MetLife says hackers reached its group benefits sites",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have MetLife benefits through work or a group plan: this was a hack. MetLife says some data in its US group benefits websites was exposed on Nov 18. It says it knows of no misuse, benefits weren't interrupted, and it will notify those affected. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "MetLife SEC filing (8-K), Dec 15, 2026; TechCrunch, Dec 15, 2026",
+   "links": [
+    "https://www.sec.gov/Archives/edgar/data/0001099219/000109921926000069/met-20261118.htm",
+    "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"
+   ]
+  },
+  {
+   "id": "trend-micro-partners-2026-12",
+   "date": "2026-12-15",
+   "title": "Trend Micro says hackers took partner login details",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use Trend Micro's partner website through work: this was a hack. Hackers took names, company names, emails, usernames and passwords from one server. Trend Micro says it reset those passwords. It says to change that password anywhere else you used it and watch for fake Trend Micro emails.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 15, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+   ]
+  },
+  {
+   "id": "australia-post-sale-2026-12",
+   "date": "2026-12-14",
+   "title": "Australia Post says stolen data is being sold online",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you send or get parcels with Australia Post: data stolen in its hack is now being offered for sale online. It says customer data was names, addresses and emails, with no bank or card details. It says watch for scams, and you can call its enquiry line to check if you're affected.",
+   "if_not": "Nothing for you to do.",
+   "source": "Australia Post statement, Dec 14, 2026",
+   "links": [
+    "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident"
+   ]
+  },
+  {
    "id": "bn-yotpo-2026-12",
    "date": "2026-12-14",
    "title": "Barnes & Noble says a reviews vendor was hacked",
