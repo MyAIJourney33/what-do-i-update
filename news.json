@@ -113,8 +113,9 @@
    "reach": "maybe",
    "if_affected": "If you shop at Barnes & Noble or Paper Source online: this was a hack at Yotpo, its reviews vendor. Barnes & Noble says names, contact and order details were taken, not payment data. It says it never asks for passwords or payment details by email or text.",
    "if_not": "Nothing for you to do.",
-   "source": "Barnes & Noble statement via BleepingComputer, Dec 15, 2026",
+   "source": "Yotpo security notice, Dec 14, 2026; Barnes & Noble statement via BleepingComputer, Dec 15, 2026",
    "links": [
+    "https://www.yotpo.com/blog/notice-of-security-incident.md",
     "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
    ]
   },
@@ -128,8 +129,9 @@
    "reach": "maybe",
    "if_affected": "If you use the Mailbird email app on Windows: this was a hack. Mailbird says some copies of version 4.38.2 hid malware that could let attackers in. It says to update to 4.39.1, run a full antivirus scan, and change passwords from a trusted device.",
    "if_not": "Nothing for you to do.",
-   "source": "Mailbird statement via BleepingComputer, Dec 14, 2026",
+   "source": "Mailbird security notice, Dec 14, 2026; BleepingComputer, Dec 14, 2026",
    "links": [
+    "https://nextsupport.getmailbird.com/hc/en-us/articles/45749954894359-Security-notice-Mailbird-Next-for-Windows-4-38-2",
     "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
    ]
   },
