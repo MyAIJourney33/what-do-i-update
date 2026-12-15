@@ -104,6 +104,99 @@
  },
  "items": [
   {
+   "id": "athene-2026-12",
+   "date": "2026-12-14",
+   "title": "Athene says hackers likely reached many people's data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have an Athene annuity or policy: this was a hack. Athene says an intruder likely reached personal information on a substantial number of people. It says policyholder payments continue, it has found no loss of customer funds, and it will notify those affected.",
+   "if_not": "Nothing for you to do.",
+   "source": "Athene Holding SEC filing (8-K), Dec 14, 2026",
+   "links": [
+    "https://www.sec.gov/Archives/edgar/data/1527469/000152746926000095/ahl-20261214.htm"
+   ]
+  },
+  {
+   "id": "origin-1bill-2026-12",
+   "date": "2026-12-14",
+   "title": "Origin Energy's 1Bill app taken offline after a hack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've used 1Bill, Origin Energy's bill and utility connection service in Australia: this was a hack. Origin says someone reached 1Bill's customer systems and it's still checking what data was involved. It tells 1Bill customers to watch for unusual emails, texts and calls.",
+   "if_not": "Nothing for you to do.",
+   "source": "Origin Energy via ASX announcements, Dec 14, 2026",
+   "links": [
+    "https://announcements.asx.com.au/asxpdf/20261214/pdf/077szg01ttlq1v.pdf"
+   ]
+  },
+  {
+   "id": "medcom-2026-12",
+   "date": "2026-12-14",
+   "title": "Hospital billing firm MedCom says patient files were taken",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you got a letter from MedCom Solutions: this was a hack at a data center it used. SecurityWeek says files on 503,779 patients, with names, Social Security numbers and health details, were taken in September 2025. Phoebe Putney (Georgia) and Spencer Hospital (Iowa) confirmed their patients were hit.",
+   "if_not": "Nothing for you to do.",
+   "source": "MedCom Solutions notice, Nov 13, 2026; SecurityWeek, Dec 14, 2026",
+   "links": [
+    "https://www.medcomsolutions.com/notice-of-data-privacy-event",
+    "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/"
+   ]
+  },
+  {
+   "id": "us-gov-servers-2026-12",
+   "date": "2026-12-14",
+   "title": "Hackers got into dozens of US government web servers",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "Government web servers, not your devices. Researchers say attackers used the NemesIIS flaw to get into 81 servers at federal, state and local offices. TechCrunch says the Patent Office confirmed a very limited breach. Nothing to update.",
+   "source": "SecurityWeek, Dec 14, 2026; TechCrunch, Dec 14, 2026",
+   "links": [
+    "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+    "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+   ]
+  },
+  {
+   "id": "ssa-state-links-2026-12",
+   "date": "2026-12-12",
+   "title": "Social Security cut links to state unemployment systems",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're filing for unemployment: this is a precaution after hacks on states. Social Security says it temporarily cut its links to state unemployment systems. The AP says new claims may take longer to check, and sites in Kansas, Maryland, Missouri and Texas were still down Saturday.",
+   "if_not": "Nothing for you to do.",
+   "source": "PBS NewsHour (Associated Press), Dec 12, 2026; SecurityWeek (Associated Press), Dec 14, 2026",
+   "links": [
+    "https://www.pbs.org/newshour/nation/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks",
+    "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/"
+   ]
+  },
+  {
+   "id": "lot-claims-2026-12",
+   "date": "2026-12-12",
+   "title": "LOT Polish Airlines says hackers reached some of its data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've flown LOT or filed a complaint with it: this was a hack. LOT's parent company says attackers used logins stolen from the outside firm running its complaints systems to reach part of LOT's data before access was cut off. It hasn't said whose data.",
+   "if_not": "Nothing for you to do.",
+   "source": "SecurityWeek, Dec 14, 2026; Reuters via The Star, Dec 12, 2026",
+   "links": [
+    "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+    "https://www.thestar.com.my/tech/tech-news/2026/12/12/lot-polish-airlines-external-service-provider-hit-by-cyberattack-pgl-says"
+   ]
+  },
+  {
    "id": "etherscan-2026-12",
    "date": "2026-12-14",
    "title": "Etherscan says hackers exploited some of its servers",
