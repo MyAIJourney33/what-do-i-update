@@ -21,6 +21,8 @@ Data updated Dec 15, 2026.
 ## News
 
 - [Woolworths online shopping is still off after the hack](https://whatdoiupdate.com/news/woolworths-stores-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
+- [Trend Micro says hackers took partner login details](https://whatdoiupdate.com/news/trend-micro-partners-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
+- [MetLife says hackers reached its group benefits sites](https://whatdoiupdate.com/news/metlife-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
 - [Hackers got into dozens of US government web servers](https://whatdoiupdate.com/news/us-gov-servers-2026-12.html): Heads up. Not home devices. Dec 14, 2026.
 - [UK says Russian spies hacked an energy target in June](https://whatdoiupdate.com/news/uk-fsb-energy-2026-12.html): Heads up. Not home devices. Dec 14, 2026.
 - [Origin Energy's 1Bill app taken offline after a hack](https://whatdoiupdate.com/news/origin-1bill-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
@@ -29,6 +31,7 @@ Data updated Dec 15, 2026.
 - [FTC warns of work-from-home job scams](https://whatdoiupdate.com/news/ftc-wfh-scams-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Etherscan says hackers exploited some of its servers](https://whatdoiupdate.com/news/etherscan-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Barnes & Noble says a reviews vendor was hacked](https://whatdoiupdate.com/news/bn-yotpo-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
+- [Australia Post says stolen data is being sold online](https://whatdoiupdate.com/news/australia-post-sale-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Atlas Copco disconnects apps after a cyber incident](https://whatdoiupdate.com/news/atlas-copco-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Athene says hackers likely reached many people's data](https://whatdoiupdate.com/news/athene-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Apple's December updates fix many security flaws](https://whatdoiupdate.com/news/apple-dec-2026.html): Heads up. Affects: iPhone, iPad, Mac, Apple Watch, Apple TV, Safari. Dec 14, 2026.
@@ -42,9 +45,6 @@ Data updated Dec 15, 2026.
 - [HotSchedules shift app has been down since Saturday](https://whatdoiupdate.com/news/hotschedules-outage-2026-12.html): Heads up. Might affect you. Dec 12, 2026.
 - [EVE Online maker says hackers got players' real names](https://whatdoiupdate.com/news/eve-online-2026-12.html): Heads up. Might affect you. Dec 12, 2026.
 - [CommBank's app and NetBank went down Saturday](https://whatdoiupdate.com/news/commbank-outage-2026-12.html): Heads up. Might affect you. Dec 12, 2026.
-- [Wizz Air says hackers reached customer account emails](https://whatdoiupdate.com/news/wizz-air-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
-- [Windows Hello sign-in fails on some work PCs after update](https://whatdoiupdate.com/news/windows-hello-2026-12.html): Heads up. Might affect you. Dec 11, 2026.
-- [Some PCs can't install Windows' December update](https://whatdoiupdate.com/news/windows-dec-install-error-2026-12.html): Heads up. Affects: Windows PC. Dec 11, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
