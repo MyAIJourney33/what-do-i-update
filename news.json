@@ -129,8 +129,9 @@
    "reach": "maybe",
    "if_affected": "If you use Trend Micro's partner website through work: this was a hack. Hackers took names, company names, emails, usernames and passwords from one server. Trend Micro says it reset those passwords. It says to change that password anywhere else you used it and watch for fake Trend Micro emails.",
    "if_not": "Nothing for you to do.",
-   "source": "BleepingComputer, Dec 15, 2026",
+   "source": "Trend Micro notice, Dec 15, 2026; BleepingComputer, Dec 15, 2026",
    "links": [
+    "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html",
     "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
    ]
   },
