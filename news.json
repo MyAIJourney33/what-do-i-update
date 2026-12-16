@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -103,6 +103,98 @@
   }
  },
  "items": [
+  {
+   "id": "mutual-of-omaha-2026-12",
+   "date": "2026-12-14",
+   "title": "Mutual of Omaha says a hacker got into a server",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have Mutual of Omaha insurance: a hack. Mutual of Omaha says someone got into an internal server on Oct 30 and reached names and addresses, among other details. It's offering free Experian credit monitoring in its letters and recommends placing a fraud alert on your credit file.",
+   "if_not": "Nothing for you to do.",
+   "source": "California Attorney General breach list (Mutual of Omaha notice), Dec 14, 2026",
+   "links": [
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-634355"
+   ]
+  },
+  {
+   "id": "omega-store-2026-12",
+   "date": "2026-12-14",
+   "title": "Omega's online watch store was hacked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you ordered from Omega's online store from 2017 to 2021: a hack. Swatch Group says outsiders used a flaw Nov 27 to 29 and reached names, emails, phone numbers and order amounts, but no cards or passwords. It warns of scam emails and says change any password you reused from MyOmega.",
+   "if_not": "Nothing for you to do.",
+   "source": "California Attorney General breach list (Swatch Group notice), Dec 15, 2026",
+   "links": [
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-634380"
+   ]
+  },
+  {
+   "id": "travelodge-2026-12",
+   "date": "2026-12-14",
+   "title": "Travelodge says its booking system was breached",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've booked a Travelodge in the UK: a hack. Travelodge says someone reached names, phone numbers, addresses, emails and stay details, but no payment cards. It says it will never ask you to verify a booking by email, phone or WhatsApp.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Register, Dec 14, 2026",
+   "links": [
+    "https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320"
+   ]
+  },
+  {
+   "id": "m365-europe-2026-12",
+   "date": "2026-12-14",
+   "title": "Teams and OneDrive went down for many in Europe",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use Teams, SharePoint or OneDrive at work in Europe: an outage, not a hack. Microsoft said a network routing problem in West Europe hit several Microsoft 365 services Monday, and it rerouted traffic as services recovered. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "TechCrunch, Dec 14, 2026",
+   "links": [
+    "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
+   ]
+  },
+  {
+   "id": "ios-sandbox-0day-2026-12",
+   "date": "2026-12-15",
+   "title": "Researcher publishes an iPhone flaw Apple hasn't fixed",
+   "kind": "fix",
+   "affects": [
+    "iphone"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "Not an attack. A researcher published details of an iPhone flaw, still unfixed in iOS 27.3, that could let a bad app read and change other apps' files. No attacks have been reported and Apple hasn't commented. Nothing to update yet.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Register, Dec 15, 2026",
+   "links": [
+    "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850"
+   ]
+  },
+  {
+   "id": "icloud-relay-leak-2026-12",
+   "date": "2026-12-15",
+   "title": "iOS 27.3 can leak your address past Private Relay",
+   "kind": "fix",
+   "affects": [
+    "iphone"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "Not a hack. Researchers say iOS 27.3 brought back a bug that can show websites your real internet address even with iCloud Private Relay on. Apple hasn't fixed it yet. The researchers say Lockdown Mode blocks the leak.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Hacker News, Dec 15, 2026",
+   "links": [
+    "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html"
+   ]
+  },
   {
    "id": "sainsburys-fto-2026-12",
    "date": "2026-12-15",

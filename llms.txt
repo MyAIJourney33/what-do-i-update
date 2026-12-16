@@ -24,11 +24,17 @@ Data updated Dec 16, 2026.
 - [Trend Micro says hackers took partner login details](https://whatdoiupdate.com/news/trend-micro-partners-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
 - [Sainsbury's says its party food ordering site was hacked](https://whatdoiupdate.com/news/sainsburys-fto-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
 - [MetLife says hackers reached its group benefits sites](https://whatdoiupdate.com/news/metlife-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
+- [Researcher publishes an iPhone flaw Apple hasn't fixed](https://whatdoiupdate.com/news/ios-sandbox-0day-2026-12.html): Heads up. Affects: iPhone. Dec 15, 2026.
+- [iOS 27.3 can leak your address past Private Relay](https://whatdoiupdate.com/news/icloud-relay-leak-2026-12.html): Heads up. Affects: iPhone. Dec 15, 2026.
 - [Hackers got into dozens of US government web servers](https://whatdoiupdate.com/news/us-gov-servers-2026-12.html): Heads up. Not home devices. Dec 14, 2026.
 - [UK says Russian spies hacked an energy target in June](https://whatdoiupdate.com/news/uk-fsb-energy-2026-12.html): Heads up. Not home devices. Dec 14, 2026.
+- [Travelodge says its booking system was breached](https://whatdoiupdate.com/news/travelodge-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Origin Energy's 1Bill app taken offline after a hack](https://whatdoiupdate.com/news/origin-1bill-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
+- [Omega's online watch store was hacked](https://whatdoiupdate.com/news/omega-store-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
+- [Mutual of Omaha says a hacker got into a server](https://whatdoiupdate.com/news/mutual-of-omaha-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Hospital billing firm MedCom says patient files were taken](https://whatdoiupdate.com/news/medcom-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Mailbird's Windows installer was rigged with malware](https://whatdoiupdate.com/news/mailbird-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
+- [Teams and OneDrive went down for many in Europe](https://whatdoiupdate.com/news/m365-europe-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [FTC warns of work-from-home job scams](https://whatdoiupdate.com/news/ftc-wfh-scams-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Etherscan says hackers exploited some of its servers](https://whatdoiupdate.com/news/etherscan-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Barnes & Noble says a reviews vendor was hacked](https://whatdoiupdate.com/news/bn-yotpo-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
@@ -39,12 +45,6 @@ Data updated Dec 16, 2026.
 - [AJ Bell says an outsider reached some customer details](https://whatdoiupdate.com/news/aj-bell-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Facebook and Instagram went down Sunday night](https://whatdoiupdate.com/news/meta-outage-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 13, 2026.
 - [Microsoft Azure storage outage hit many regions](https://whatdoiupdate.com/news/azure-storage-2026-12.html): Heads up. Might affect you. Dec 13, 2026.
-- [UK nuclear fusion agency hit by a cyber incident](https://whatdoiupdate.com/news/ukaea-2026-12.html): Heads up. Not home devices. Dec 12, 2026.
-- [Trinity College Dublin hit by a cyber incident](https://whatdoiupdate.com/news/trinity-dublin-2026-12.html): Heads up. Might affect you. Dec 12, 2026.
-- [Social Security cut links to state unemployment systems](https://whatdoiupdate.com/news/ssa-state-links-2026-12.html): Heads up. Might affect you. Dec 12, 2026.
-- [LOT Polish Airlines says hackers reached some of its data](https://whatdoiupdate.com/news/lot-claims-2026-12.html): Heads up. Might affect you. Dec 12, 2026.
-- [HotSchedules shift app has been down since Saturday](https://whatdoiupdate.com/news/hotschedules-outage-2026-12.html): Heads up. Might affect you. Dec 12, 2026.
-- [EVE Online maker says hackers got players' real names](https://whatdoiupdate.com/news/eve-online-2026-12.html): Heads up. Might affect you. Dec 12, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
