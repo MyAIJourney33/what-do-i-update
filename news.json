@@ -100,9 +100,64 @@
    "links": [
     "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/"
    ]
+  },
+  "CVE-2022-32793": {
+   "title": "Make sure your Apple devices are up to date",
+   "why": "An older Apple flaw is now being used by hackers. A booby-trapped app could read protected memory. If your iPhone, iPad, Mac, Apple Watch or Apple TV is on a recent version, you're already protected.",
+   "source": "CISA, added Dec 16, 2026; Apple security notes, Jul 20, 2022",
+   "fixed": "iOS and iPadOS 15.6, macOS Monterey 12.5, watchOS 8.7 and tvOS 15.6, or anything newer",
+   "links": [
+    "https://support.apple.com/en-us/HT213346",
+    "https://support.apple.com/en-us/HT213345"
+   ]
+  },
+  "CVE-2022-26771": {
+   "title": "Make sure your Apple devices are up to date",
+   "why": "An older Apple flaw is now being used by hackers. A booby-trapped app could take full control of the device. If your iPhone, iPad, Apple Watch or Apple TV is on a recent version, you're already protected.",
+   "source": "CISA, added Dec 16, 2026; Apple security notes, May 16, 2022",
+   "fixed": "iOS and iPadOS 15.5, watchOS 8.6 and tvOS 15.5, or anything newer",
+   "links": [
+    "https://support.apple.com/en-us/HT213258"
+   ]
+  },
+  "CVE-2024-3157": {
+   "title": "Make sure Chrome is up to date",
+   "why": "An older Chrome flaw is now being used by hackers, as part of an attack that first needs another flaw. Google fixed it in April 2024, so if Chrome is up to date you're already protected. Restart Chrome if it asks.",
+   "source": "CISA, added Dec 16, 2026; Chrome Releases blog, Apr 10, 2024",
+   "fixed": "Chrome 123.0.6312.122 or newer",
+   "for": {
+    "edge": {
+     "title": "Make sure Edge is up to date",
+     "why": "An older flaw in the code Edge shares with Chrome is now being used by hackers. Google fixed it in April 2024; an up-to-date Edge has the fix. Edge updates itself, but only finishes after a restart."
+    },
+    "chromebook": {
+     "title": "Make sure your Chromebook is up to date",
+     "why": "An older flaw in Chrome's code is now being used by hackers. Google fixed it in April 2024; an up-to-date Chromebook has the fix. Restart it if it asks."
+    }
+   },
+   "links": [
+    "https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html"
+   ]
   }
  },
  "items": [
+  {
+   "id": "chrome-159-dec15-2026-12",
+   "date": "2026-12-15",
+   "title": "Chrome update fixes 22 more critical flaws",
+   "kind": "fix",
+   "affects": [
+    "chrome"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "Not a hack. Google fixed 236 Chrome security flaws, 22 of them critical, and hasn't said anyone is using them. Google's fix is Chrome 159.0.8154.107 or newer on computers and Android. Chrome updates itself; check Settings › About Chrome and restart if it asks.",
+   "if_not": "Nothing for you to do.",
+   "source": "Chrome Releases blog, Dec 15, 2026",
+   "links": [
+    "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+    "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01932218289.html"
+   ]
+  },
   {
    "id": "mutual-of-omaha-2026-12",
    "date": "2026-12-14",
@@ -879,15 +934,15 @@
   },
   {
    "id": "principal-2026-12",
-   "date": "2026-12-11",
-   "title": "Principal's 401(k) site and app are still offline",
+   "date": "2026-12-15",
+   "title": "Principal says its 401(k) systems are back online",
    "kind": "hack",
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you have a 401(k), pension or insurance with Principal: it found suspicious activity Dec 2 and took its website, app and call centers offline. It says savings remain invested, but it can't yet process retirement transactions and has no restore date. It never asks unexpectedly for passwords or codes.",
+   "if_affected": "If you have a 401(k), pension or insurance with Principal: it took systems offline after a hack found Dec 2. Principal says they're back as of Dec 15, and retirement customers can log in, see balances and make transactions. It's still investigating and says it will contact you if your data was affected.",
    "if_not": "Nothing for you to do.",
-   "source": "Principal service update, Dec 11, 2026; BleepingComputer (Principal statement), Dec 6, 2026",
+   "source": "Principal service update, Dec 15, 2026; BleepingComputer (Principal statement), Dec 6, 2026",
    "links": [
     "https://www.principal.com/service-update",
     "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
