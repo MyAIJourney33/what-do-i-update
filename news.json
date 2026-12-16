@@ -104,6 +104,21 @@
  },
  "items": [
   {
+   "id": "sainsburys-fto-2026-12",
+   "date": "2026-12-15",
+   "title": "Sainsbury's says its party food ordering site was hacked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you pre-ordered party food from Sainsbury's Food to Order: this was a hack. Sainsbury's says an outsider may have accessed names, emails, home addresses and phone numbers, but not passwords, Nectar details or card numbers. It emailed those affected and says orders go ahead as normal.",
+   "if_not": "Nothing for you to do.",
+   "source": "ITV News, Dec 15, 2026",
+   "links": [
+    "https://www.itv.com/news/2026-12-15/sainsburys-reveals-food-to-order-customer-data-may-have-been-accessed-in-hack"
+   ]
+  },
+  {
    "id": "metlife-2026-12",
    "date": "2026-12-15",
    "title": "MetLife says hackers reached its group benefits sites",
