@@ -1145,20 +1145,20 @@
   },
   {
    "id": "allstate-outage-2026-11",
-   "date": "2026-12-10",
-   "title": "Allstate's website went down again",
+   "date": "2026-12-15",
+   "title": "Allstate says its outage came from AI-driven cyberattacks",
    "affects": [],
    "verdict": "heads_up",
-   "if_affected": "If you have Allstate insurance: this is an outage. TechCrunch says Allstate's website went down again Dec 10, with a 'site update in progress' note telling customers to call. Allstate told agents it's updating its systems. Earlier it said you won't lose coverage or pay late fees.",
+   "if_affected": "If you have Allstate insurance: in a Dec 15 SEC filing, Allstate says the outages since Nov 18 came from what it now believes were AI-driven cyberattacks, and it took apps offline to contain them. It says customers hit by the outages won't lose coverage or pay late fees, and it will cover other losses. The filing doesn't say any data was taken.",
    "if_not": "Nothing for you to do.",
-   "source": "TechCrunch, Dec 10, 2026; TechCrunch, Nov 30, 2026; TechCrunch, Nov 25, 2026",
+   "source": "Allstate SEC filing (8-K), Dec 15, 2026; TechCrunch, Dec 10, 2026; TechCrunch, Nov 30, 2026",
    "links": [
+    "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
     "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
-    "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
-    "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/"
+    "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/"
    ],
    "reach": "maybe",
-   "kind": "outage"
+   "kind": "hack"
   },
   {
    "id": "david-jones-2026-12",

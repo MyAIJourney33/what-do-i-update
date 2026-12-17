@@ -38,6 +38,7 @@ Data updated Dec 17, 2026.
 - [iOS 27.3 can leak your address past Private Relay](https://whatdoiupdate.com/news/icloud-relay-leak-2026-12.html): Heads up. Affects: iPhone. Dec 15, 2026.
 - [Empower says hackers reached some customer data](https://whatdoiupdate.com/news/empower-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
 - [Chrome update fixes 22 more critical flaws](https://whatdoiupdate.com/news/chrome-159-dec15-2026-12.html): Heads up. Affects: Chrome. Dec 15, 2026.
+- [Allstate says its outage came from AI-driven cyberattacks](https://whatdoiupdate.com/news/allstate-outage-2026-11.html): Heads up. Might affect you. Dec 15, 2026.
 - [Hackers got into dozens of US government web servers](https://whatdoiupdate.com/news/us-gov-servers-2026-12.html): Heads up. Not home devices. Dec 14, 2026.
 - [UK says Russian spies hacked an energy target in June](https://whatdoiupdate.com/news/uk-fsb-energy-2026-12.html): Heads up. Not home devices. Dec 14, 2026.
 - [Travelodge says its booking system was breached](https://whatdoiupdate.com/news/travelodge-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
@@ -48,7 +49,6 @@ Data updated Dec 17, 2026.
 - [Hospital billing firm MedCom says patient files were taken](https://whatdoiupdate.com/news/medcom-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Mailbird's Windows installer was rigged with malware](https://whatdoiupdate.com/news/mailbird-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Teams and OneDrive went down for many in Europe](https://whatdoiupdate.com/news/m365-europe-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
-- [FTC warns of work-from-home job scams](https://whatdoiupdate.com/news/ftc-wfh-scams-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
