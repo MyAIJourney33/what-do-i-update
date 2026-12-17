@@ -151,6 +151,68 @@
  },
  "items": [
   {
+   "id": "booking-id-vendor-2026-12",
+   "date": "2026-12-17",
+   "title": "Booking.com says an ID check vendor was hacked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you verified your ID on Booking.com: a hack at an outside ID check company it uses. Booking.com says ID details, the photos you sent and check results may have been seen; its own systems weren't hit. It warns of scam messages asking for your details or a bank transfer.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 17, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+   ]
+  },
+  {
+   "id": "keenadu-bsi-2026-12",
+   "date": "2026-12-16",
+   "title": "Germany warns owners of tablets with built-in malware",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If a warning from Germany's BSI popped up on your Android tablet: it has malware that came preinstalled, mostly on cheap tablets from little-known brands. The BSI says stop using the device until it's cleaned, and that only a clean firmware update removes the malware.",
+   "if_not": "Nothing for you to do.",
+   "source": "BSI (Germany's cyber security agency), Dec 16, 2026; The Hacker News, Dec 16, 2026",
+   "links": [
+    "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/260316_BSI_informiert_Betroffene_Keenadu.html",
+    "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
+   ]
+  },
+  {
+   "id": "redis-dev-2026-12",
+   "date": "2026-12-17",
+   "title": "Redis says hackers took some Redis Cloud backups",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use Redis or Redis Cloud at work: a hack. Redis says attackers got into its development systems and took backups of 26 Redis Cloud customer databases. Redis says to switch to its new package signing key before your next install or update.",
+   "if_not": "Nothing for you to do.",
+   "source": "SecurityWeek, Dec 17, 2026",
+   "links": [
+    "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
+   ]
+  },
+  {
+   "id": "windows-no-tpm-freeze-2026-12",
+   "date": "2026-12-14",
+   "title": "Windows PCs without TPM 2.0 may freeze after update",
+   "kind": "fix",
+   "affects": [
+    "windows"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "Not a hack. Microsoft says Windows 11 PCs without TPM 2.0, a security chip setting, can freeze, start slowly or run the processor hard after November's updates. Microsoft says the fix is to turn TPM 2.0 on; IT admins can use a rollback setting meanwhile.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 15, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/"
+   ]
+  },
+  {
    "id": "resy-outage-2026-12",
    "date": "2026-12-16",
    "title": "Resy went down after what it calls suspicious activity",
@@ -863,9 +925,9 @@
     "windows"
    ],
    "verdict": "heads_up",
-   "if_affected": "Not a hack. Microsoft says some Windows 11 PCs that installed the October preview update keep failing to install the December update, with error 0x800f081f, sometimes at 99%. Microsoft says it's investigating and hasn't posted a workaround yet.",
+   "if_affected": "Not a hack. Microsoft says some Windows 11 PCs keep failing to install the December update, with error 0x800f081f, sometimes at 99%. Microsoft says these PCs now repair themselves through Windows Update; if not, go to Settings › System › Recovery and choose Reinstall now.",
    "if_not": "Nothing for you to do.",
-   "source": "Microsoft Windows release health, Dec 11, 2026",
+   "source": "Microsoft Windows release health, Dec 16, 2026",
    "links": [
     "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2"
    ]
