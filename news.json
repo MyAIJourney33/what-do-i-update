@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -138,9 +138,96 @@
    "links": [
     "https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html"
    ]
+  },
+  "CVE-2026-145705": {
+   "title": "Install Windows' December update",
+   "why": "CISA says hackers are now using a flaw in a Windows part that handles web traffic, mostly on computers running Microsoft's IIS web server, usually business servers. It can leak memory to an attacker. The Hacker News says Microsoft's December 8 updates fix it: Settings › Windows Update.",
+   "source": "CISA, added Dec 16, 2026; The Hacker News, Dec 9, 2026",
+   "links": [
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
+   ]
   }
  },
  "items": [
+  {
+   "id": "resy-outage-2026-12",
+   "date": "2026-12-16",
+   "title": "Resy went down after what it calls suspicious activity",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you book restaurants with Resy: its app and site were down Wednesday. Resy said it detected suspicious activity on its systems early Dec 16 and took steps to protect customers. The Boston Globe says it's not yet clear whether any customer data was affected. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Resy status page, Dec 16, 2026; The Boston Globe, Dec 16, 2026",
+   "links": [
+    "https://status.resy.com/002e36b0-217d-4271-9657-e3da61713399",
+    "https://www.bostonglobe.com/2026/12/16/business/resy-outage-service-interruption/"
+   ]
+  },
+  {
+   "id": "origin-portal-2026-12",
+   "date": "2026-12-16",
+   "title": "Origin Energy says someone got into a customer system",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're an Origin Energy customer in Australia: a hack. Reuters reports Origin found the break-in during its own security testing, and that names, addresses and phone numbers were seen. Origin says it has secured the system. Be wary of calls or texts that claim to be from Origin.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters via Insurance Journal, Dec 16, 2026",
+   "reported_by": "Reuters, via an insurance news site",
+   "links": [
+    "https://www.insurancejournal.com/news/international/2026/12/16/896067.htm"
+   ]
+  },
+  {
+   "id": "cdiscount-2026-12",
+   "date": "2026-12-16",
+   "title": "Cdiscount says some shoppers' details were captured",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you shop on Cdiscount in France: Cdiscount says details a small share of customers typed on its site may have been captured by an outsider. Ouest-France reports names, birth dates, addresses and passwords may have been taken; Cdiscount says bank details weren't. It has already reset passwords. If you used your Cdiscount password anywhere else, change it there.",
+   "if_not": "Nothing for you to do.",
+   "source": "Ouest-France, Dec 16, 2026",
+   "reported_by": "French news",
+   "links": [
+    "https://www.ouest-france.fr/societe/cyberattaque/le-site-de-commerce-en-ligne-cdiscount-victime-dune-cyberattaque-les-donnees-bancaires-des-clients-nont-pas-ete-compromises-aa7ea89e-f943-11f1-bc35-f5b0b2963f67"
+   ]
+  },
+  {
+   "id": "the-range-wilko-homebase-2026-12",
+   "date": "2026-12-15",
+   "title": "The Range, Wilko and Homebase say hackers saw shopper data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've ordered online from The Range, Wilko or Homebase in the UK: this was a hack. Names, contact details and addresses were seen; The Range also lost partial card numbers, not full cards. The Range tells its account holders to change their password and to expect scam messages.",
+   "if_not": "Nothing for you to do.",
+   "source": "ITV News, Dec 15, 2026; The Range security update",
+   "links": [
+    "https://www.itv.com/news/2026-12-15/the-range-wilko-and-homebase-customer-data-accessed-in-cyberattack",
+    "https://www.therange.co.uk/important-security-update-faqs/"
+   ]
+  },
+  {
+   "id": "doj-legacy-system-2026-12",
+   "date": "2026-12-16",
+   "title": "Justice Department says an old hacked system is offline",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "A government staff system, not your devices. The Justice Department says a system it was retiring was hit and is now offline. SecurityWeek says reports tie it to the NemesIIS server flaw. Nothing to update.",
+   "source": "SecurityWeek, Dec 17, 2026",
+   "links": [
+    "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
+   ]
+  },
   {
    "id": "empower-2026-12",
    "date": "2026-12-15",
@@ -1058,20 +1145,20 @@
   },
   {
    "id": "allstate-outage-2026-11",
-   "date": "2026-12-10",
-   "title": "Allstate's website went down again",
+   "date": "2026-12-15",
+   "title": "Allstate says its outage came from AI-driven cyberattacks",
    "affects": [],
    "verdict": "heads_up",
-   "if_affected": "If you have Allstate insurance: this is an outage. TechCrunch says Allstate's website went down again Dec 10, with a 'site update in progress' note telling customers to call. Allstate told agents it's updating its systems. Earlier it said you won't lose coverage or pay late fees.",
+   "if_affected": "If you have Allstate insurance: in a Dec 15 SEC filing, Allstate says the outages since Nov 18 came from what it now believes were AI-driven cyberattacks, and it took apps offline to contain them. It says customers hit by the outages won't lose coverage or pay late fees, and it will cover other losses. The filing doesn't say any data was taken.",
    "if_not": "Nothing for you to do.",
-   "source": "TechCrunch, Dec 10, 2026; TechCrunch, Nov 30, 2026; TechCrunch, Nov 25, 2026",
+   "source": "Allstate SEC filing (8-K), Dec 15, 2026; TechCrunch, Dec 10, 2026; TechCrunch, Nov 30, 2026",
    "links": [
+    "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm",
     "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
-    "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
-    "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/"
+    "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/"
    ],
    "reach": "maybe",
-   "kind": "outage"
+   "kind": "hack"
   },
   {
    "id": "david-jones-2026-12",
