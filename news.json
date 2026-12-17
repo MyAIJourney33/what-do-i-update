@@ -151,6 +151,54 @@
  },
  "items": [
   {
+   "id": "resy-outage-2026-12",
+   "date": "2026-12-16",
+   "title": "Resy went down after what it calls suspicious activity",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you book restaurants with Resy: its app and site were down Wednesday. Resy said it detected suspicious activity on its systems early Dec 16 and took steps to protect customers. The Boston Globe says it's not yet clear whether any customer data was affected. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Resy status page, Dec 16, 2026; The Boston Globe, Dec 16, 2026",
+   "links": [
+    "https://status.resy.com/002e36b0-217d-4271-9657-e3da61713399",
+    "https://www.bostonglobe.com/2026/12/16/business/resy-outage-service-interruption/"
+   ]
+  },
+  {
+   "id": "origin-portal-2026-12",
+   "date": "2026-12-16",
+   "title": "Origin Energy says someone got into a customer system",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're an Origin Energy customer in Australia: a hack. Reuters reports Origin found the break-in during its own security testing, and that names, addresses and phone numbers were seen. Origin says it has secured the system. Be wary of calls or texts that claim to be from Origin.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters via Insurance Journal, Dec 16, 2026",
+   "reported_by": "Reuters, via an insurance news site",
+   "links": [
+    "https://www.insurancejournal.com/news/international/2026/12/16/896067.htm"
+   ]
+  },
+  {
+   "id": "cdiscount-2026-12",
+   "date": "2026-12-16",
+   "title": "Cdiscount says some shoppers' details were captured",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you shop on Cdiscount in France: Cdiscount says details a small share of customers typed on its site may have been captured by an outsider. Ouest-France reports names, birth dates, addresses and passwords may have been taken; Cdiscount says bank details weren't. It has already reset passwords. If you used your Cdiscount password anywhere else, change it there.",
+   "if_not": "Nothing for you to do.",
+   "source": "Ouest-France, Dec 16, 2026",
+   "reported_by": "French news",
+   "links": [
+    "https://www.ouest-france.fr/societe/cyberattaque/le-site-de-commerce-en-ligne-cdiscount-victime-dune-cyberattaque-les-donnees-bancaires-des-clients-nont-pas-ete-compromises-aa7ea89e-f943-11f1-bc35-f5b0b2963f67"
+   ]
+  },
+  {
    "id": "the-range-wilko-homebase-2026-12",
    "date": "2026-12-15",
    "title": "The Range, Wilko and Homebase say hackers saw shopper data",

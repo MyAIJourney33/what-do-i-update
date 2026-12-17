@@ -24,7 +24,10 @@ Data updated Dec 17, 2026.
 
 ## News
 
+- [Resy went down after what it calls suspicious activity](https://whatdoiupdate.com/news/resy-outage-2026-12.html): Heads up. Might affect you. Dec 16, 2026.
+- [Origin Energy says someone got into a customer system](https://whatdoiupdate.com/news/origin-portal-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 16, 2026.
 - [Justice Department says an old hacked system is offline](https://whatdoiupdate.com/news/doj-legacy-system-2026-12.html): Heads up. Not home devices. Dec 16, 2026.
+- [Cdiscount says some shoppers' details were captured](https://whatdoiupdate.com/news/cdiscount-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 16, 2026.
 - [Woolworths online shopping is still off after the hack](https://whatdoiupdate.com/news/woolworths-stores-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
 - [Trend Micro says hackers took partner login details](https://whatdoiupdate.com/news/trend-micro-partners-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
 - [The Range, Wilko and Homebase say hackers saw shopper data](https://whatdoiupdate.com/news/the-range-wilko-homebase-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
@@ -46,9 +49,6 @@ Data updated Dec 17, 2026.
 - [Mailbird's Windows installer was rigged with malware](https://whatdoiupdate.com/news/mailbird-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Teams and OneDrive went down for many in Europe](https://whatdoiupdate.com/news/m365-europe-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [FTC warns of work-from-home job scams](https://whatdoiupdate.com/news/ftc-wfh-scams-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
-- [Etherscan says hackers exploited some of its servers](https://whatdoiupdate.com/news/etherscan-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
-- [Barnes & Noble says a reviews vendor was hacked](https://whatdoiupdate.com/news/bn-yotpo-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
-- [Australia Post says stolen data is being sold online](https://whatdoiupdate.com/news/australia-post-sale-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
