@@ -8,6 +8,7 @@ Data updated Dec 17, 2026.
 
 ## Current alerts
 
+- [Install Windows' December update](https://whatdoiupdate.com/alerts/install-windows-december-update-cve-2026-145705.html): Do now: hackers are using this flaw. Affects Windows PC. Added Dec 16, 2026.
 - [Make sure Chrome is up to date](https://whatdoiupdate.com/alerts/make-sure-chrome-is-up-to-date-cve-2024-3157.html): Do now: hackers are using this flaw. Affects Chromebook, Chrome, Microsoft Edge, Brave, Opera or Vivaldi. Added Dec 16, 2026.
 - [Make sure your Apple devices are up to date](https://whatdoiupdate.com/alerts/make-sure-your-apple-devices-are-up-to-date-cve-2022-32793.html): Do now: hackers are using this flaw. Affects iPhone, iPad, Apple Watch, Apple TV, Mac. Added Dec 16, 2026.
 - [Make sure your Apple devices are up to date](https://whatdoiupdate.com/alerts/make-sure-your-apple-devices-are-up-to-date-cve-2022-26771.html): Do now: hackers are using this flaw. Affects iPhone, iPad, Apple Watch, Apple TV. Added Dec 16, 2026.
@@ -23,8 +24,10 @@ Data updated Dec 17, 2026.
 
 ## News
 
+- [Justice Department says an old hacked system is offline](https://whatdoiupdate.com/news/doj-legacy-system-2026-12.html): Heads up. Not home devices. Dec 16, 2026.
 - [Woolworths online shopping is still off after the hack](https://whatdoiupdate.com/news/woolworths-stores-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
 - [Trend Micro says hackers took partner login details](https://whatdoiupdate.com/news/trend-micro-partners-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
+- [The Range, Wilko and Homebase say hackers saw shopper data](https://whatdoiupdate.com/news/the-range-wilko-homebase-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
 - [Sainsbury's says its party food ordering site was hacked](https://whatdoiupdate.com/news/sainsburys-fto-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
 - [Principal says its 401(k) systems are back online](https://whatdoiupdate.com/news/principal-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
 - [MetLife says hackers reached its group benefits sites](https://whatdoiupdate.com/news/metlife-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
@@ -46,8 +49,6 @@ Data updated Dec 17, 2026.
 - [Etherscan says hackers exploited some of its servers](https://whatdoiupdate.com/news/etherscan-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Barnes & Noble says a reviews vendor was hacked](https://whatdoiupdate.com/news/bn-yotpo-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Australia Post says stolen data is being sold online](https://whatdoiupdate.com/news/australia-post-sale-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
-- [Atlas Copco disconnects apps after a cyber incident](https://whatdoiupdate.com/news/atlas-copco-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
-- [Athene says hackers likely reached many people's data](https://whatdoiupdate.com/news/athene-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 

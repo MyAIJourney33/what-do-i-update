@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -138,9 +138,48 @@
    "links": [
     "https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html"
    ]
+  },
+  "CVE-2026-145705": {
+   "title": "Install Windows' December update",
+   "why": "CISA says hackers are now using a flaw in a Windows part that handles web traffic, mostly on computers running Microsoft's IIS web server, usually business servers. It can leak memory to an attacker. The Hacker News says Microsoft's December 8 updates fix it: Settings › Windows Update.",
+   "source": "CISA, added Dec 16, 2026; The Hacker News, Dec 9, 2026",
+   "links": [
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
+   ]
   }
  },
  "items": [
+  {
+   "id": "the-range-wilko-homebase-2026-12",
+   "date": "2026-12-15",
+   "title": "The Range, Wilko and Homebase say hackers saw shopper data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've ordered online from The Range, Wilko or Homebase in the UK: this was a hack. Names, contact details and addresses were seen; The Range also lost partial card numbers, not full cards. The Range tells its account holders to change their password and to expect scam messages.",
+   "if_not": "Nothing for you to do.",
+   "source": "ITV News, Dec 15, 2026; The Range security update",
+   "links": [
+    "https://www.itv.com/news/2026-12-15/the-range-wilko-and-homebase-customer-data-accessed-in-cyberattack",
+    "https://www.therange.co.uk/important-security-update-faqs/"
+   ]
+  },
+  {
+   "id": "doj-legacy-system-2026-12",
+   "date": "2026-12-16",
+   "title": "Justice Department says an old hacked system is offline",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "A government staff system, not your devices. The Justice Department says a system it was retiring was hit and is now offline. SecurityWeek says reports tie it to the NemesIIS server flaw. Nothing to update.",
+   "source": "SecurityWeek, Dec 17, 2026",
+   "links": [
+    "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
+   ]
+  },
   {
    "id": "empower-2026-12",
    "date": "2026-12-15",
