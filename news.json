@@ -142,6 +142,37 @@
  },
  "items": [
   {
+   "id": "empower-2026-12",
+   "date": "2026-12-15",
+   "title": "Empower says hackers reached some customer data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have a 401(k) or other retirement account with Empower: this was a hack. Empower says someone reached some customer data, no money was taken and its systems are working. It will notify those affected and offer free credit monitoring. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "CBS News Colorado (Empower statement), Dec 15, 2026",
+   "links": [
+    "https://www.cbsnews.com/colorado/news/colorado-empower-retirement-data-breach-accessed-customer-information/"
+   ]
+  },
+  {
+   "id": "redsys-2026-12",
+   "date": "2026-12-14",
+   "title": "Spain's card processor Redsys says 500,000 cards may be exposed",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you shopped online with a Spanish bank card in late November: a hack. Redsys, Spain's card payment processor, says an attack on part of its online checkout, stopped Nov 30, may have exposed about 500,000 cards. It says in-store payments, Bizum and saved cards weren't affected and it has seen no fraud. Check your statements; some banks have blocked cards.",
+   "if_not": "Nothing for you to do.",
+   "source": "Redsys on X, Dec 14, 2026; Reuters via WSAU, Dec 15, 2026",
+   "links": [
+    "https://x.com/Redsys_es/status/2132588359050461221",
+    "https://wsau.com/2026/12/15/spains-redsys-says-cyberattack-affected-500000-bank-cards/"
+   ]
+  },
+  {
    "id": "chrome-159-dec15-2026-12",
    "date": "2026-12-15",
    "title": "Chrome update fixes 22 more critical flaws",

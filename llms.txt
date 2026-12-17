@@ -30,10 +30,12 @@ Data updated Dec 16, 2026.
 - [MetLife says hackers reached its group benefits sites](https://whatdoiupdate.com/news/metlife-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
 - [Researcher publishes an iPhone flaw Apple hasn't fixed](https://whatdoiupdate.com/news/ios-sandbox-0day-2026-12.html): Heads up. Affects: iPhone. Dec 15, 2026.
 - [iOS 27.3 can leak your address past Private Relay](https://whatdoiupdate.com/news/icloud-relay-leak-2026-12.html): Heads up. Affects: iPhone. Dec 15, 2026.
+- [Empower says hackers reached some customer data](https://whatdoiupdate.com/news/empower-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
 - [Chrome update fixes 22 more critical flaws](https://whatdoiupdate.com/news/chrome-159-dec15-2026-12.html): Heads up. Affects: Chrome. Dec 15, 2026.
 - [Hackers got into dozens of US government web servers](https://whatdoiupdate.com/news/us-gov-servers-2026-12.html): Heads up. Not home devices. Dec 14, 2026.
 - [UK says Russian spies hacked an energy target in June](https://whatdoiupdate.com/news/uk-fsb-energy-2026-12.html): Heads up. Not home devices. Dec 14, 2026.
 - [Travelodge says its booking system was breached](https://whatdoiupdate.com/news/travelodge-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
+- [Spain's card processor Redsys says 500,000 cards may be exposed](https://whatdoiupdate.com/news/redsys-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Origin Energy's 1Bill app taken offline after a hack](https://whatdoiupdate.com/news/origin-1bill-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Omega's online watch store was hacked](https://whatdoiupdate.com/news/omega-store-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Mutual of Omaha says a hacker got into a server](https://whatdoiupdate.com/news/mutual-of-omaha-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
@@ -46,8 +48,6 @@ Data updated Dec 16, 2026.
 - [Australia Post says stolen data is being sold online](https://whatdoiupdate.com/news/australia-post-sale-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Atlas Copco disconnects apps after a cyber incident](https://whatdoiupdate.com/news/atlas-copco-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Athene says hackers likely reached many people's data](https://whatdoiupdate.com/news/athene-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
-- [Apple's December updates fix many security flaws](https://whatdoiupdate.com/news/apple-dec-2026.html): Heads up. Affects: iPhone, iPad, Mac, Apple Watch, Apple TV, Safari. Dec 14, 2026.
-- [AJ Bell says an outsider reached some customer details](https://whatdoiupdate.com/news/aj-bell-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
