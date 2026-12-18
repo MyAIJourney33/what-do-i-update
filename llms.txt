@@ -24,8 +24,11 @@ Data updated Dec 17, 2026.
 
 ## News
 
+- [Redis says hackers took some Redis Cloud backups](https://whatdoiupdate.com/news/redis-dev-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
+- [Booking.com says an ID check vendor was hacked](https://whatdoiupdate.com/news/booking-id-vendor-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
 - [Resy went down after what it calls suspicious activity](https://whatdoiupdate.com/news/resy-outage-2026-12.html): Heads up. Might affect you. Dec 16, 2026.
 - [Origin Energy says someone got into a customer system](https://whatdoiupdate.com/news/origin-portal-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 16, 2026.
+- [Germany warns owners of tablets with built-in malware](https://whatdoiupdate.com/news/keenadu-bsi-2026-12.html): Heads up. Might affect you. Dec 16, 2026.
 - [Justice Department says an old hacked system is offline](https://whatdoiupdate.com/news/doj-legacy-system-2026-12.html): Heads up. Not home devices. Dec 16, 2026.
 - [Cdiscount says some shoppers' details were captured](https://whatdoiupdate.com/news/cdiscount-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 16, 2026.
 - [Woolworths online shopping is still off after the hack](https://whatdoiupdate.com/news/woolworths-stores-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
@@ -39,16 +42,13 @@ Data updated Dec 17, 2026.
 - [Empower says hackers reached some customer data](https://whatdoiupdate.com/news/empower-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
 - [Chrome update fixes 22 more critical flaws](https://whatdoiupdate.com/news/chrome-159-dec15-2026-12.html): Heads up. Affects: Chrome. Dec 15, 2026.
 - [Allstate says its outage came from AI-driven cyberattacks](https://whatdoiupdate.com/news/allstate-outage-2026-11.html): Heads up. Might affect you. Dec 15, 2026.
+- [Windows PCs without TPM 2.0 may freeze after update](https://whatdoiupdate.com/news/windows-no-tpm-freeze-2026-12.html): Heads up. Affects: Windows PC. Dec 14, 2026.
 - [Hackers got into dozens of US government web servers](https://whatdoiupdate.com/news/us-gov-servers-2026-12.html): Heads up. Not home devices. Dec 14, 2026.
 - [UK says Russian spies hacked an energy target in June](https://whatdoiupdate.com/news/uk-fsb-energy-2026-12.html): Heads up. Not home devices. Dec 14, 2026.
 - [Travelodge says its booking system was breached](https://whatdoiupdate.com/news/travelodge-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Spain's card processor Redsys says 500,000 cards may be exposed](https://whatdoiupdate.com/news/redsys-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Origin Energy's 1Bill app taken offline after a hack](https://whatdoiupdate.com/news/origin-1bill-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 - [Omega's online watch store was hacked](https://whatdoiupdate.com/news/omega-store-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
-- [Mutual of Omaha says a hacker got into a server](https://whatdoiupdate.com/news/mutual-of-omaha-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
-- [Hospital billing firm MedCom says patient files were taken](https://whatdoiupdate.com/news/medcom-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
-- [Mailbird's Windows installer was rigged with malware](https://whatdoiupdate.com/news/mailbird-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
-- [Teams and OneDrive went down for many in Europe](https://whatdoiupdate.com/news/m365-europe-2026-12.html): Heads up. Might affect you. Dec 14, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
