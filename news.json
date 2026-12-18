@@ -1595,25 +1595,6 @@
    ]
   },
   {
-   "id": "outlook-com-send-2026-12",
-   "date": "2026-12-09",
-   "title": "Outlook.com couldn't send some emails Wednesday",
-   "kind": "outage",
-   "affects": [
-    "microsoft-account",
-    "outlook"
-   ],
-   "verdict": "heads_up",
-   "if_affected": "An outage, not a hack. Tech sites report Microsoft said some Outlook.com users couldn't send email on Wednesday and got a bounce-back message instead. Microsoft's status page showed Outlook working again that evening. Nothing to update.",
-   "if_not": "Nothing for you to do.",
-   "source": "Android Authority, Dec 9, 2026; Mashable via Yahoo, Dec 9, 2026",
-   "reported_by": "tech news sites",
-   "links": [
-    "https://www.androidauthority.com/microsoft-outlook-outage-dec-2026-3744739/",
-    "https://tech.yahoo.com/computing/articles/outlook-down-microsoft-reports-outlook-170059518.html"
-   ]
-  },
-  {
    "id": "fortra-cobalt-2026-12",
    "date": "2026-12-08",
    "title": "Fortra cancels Cobalt Strike licenses after a cyberattack",
