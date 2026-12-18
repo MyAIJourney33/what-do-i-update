@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -150,6 +150,84 @@
   }
  },
  "items": [
+  {
+   "id": "alberta-gov-2026-12",
+   "date": "2026-12-17",
+   "title": "Alberta says hackers posted residents' personal data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you live in Alberta: a hack. The province says data posted online may include names, birth dates, addresses, health care and social insurance numbers. It says it won't call, text or email asking for your SIN, and to check your statements.",
+   "if_not": "Nothing for you to do.",
+   "source": "Government of Alberta, Dec 17, 2026",
+   "links": [
+    "https://www.alberta.ca/announcements.cfm?xID=9830738BA0264-D60A-7862-A2294DEC3C0F58B6"
+   ]
+  },
+  {
+   "id": "fbi-cita-lab-2026-12",
+   "date": "2026-12-17",
+   "title": "FBI warns of fake crypto job tests hiding malware",
+   "kind": "scam",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you work in crypto and a recruiter sends you a coding test: a scam. The FBI says North Korean hackers posing as \"CITA Lab\" hide malware in the test. It says check recruiters on your own and don't run code from unverified sources.",
+   "if_not": "Nothing for you to do.",
+   "source": "FBI IC3 public service announcement, Dec 17, 2026",
+   "links": [
+    "https://www.ic3.gov/PSA/2026/PSA261217"
+   ]
+  },
+  {
+   "id": "1password-report-2026-12",
+   "date": "2026-12-17",
+   "title": "1Password says its hack began with a fake job test",
+   "kind": "hack",
+   "affects": [
+    "password-manager"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "If you use 1Password: an update on November's hack. 1Password says only US accounts' names, emails and account details were taken, not vaults or keys, and you don't need to change anything. It says open the app yourself, not links in invite or recovery emails.",
+   "if_not": "Nothing for you to do.",
+   "source": "1Password, Dec 17, 2026; The Hacker News, Dec 18, 2026",
+   "links": [
+    "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+    "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
+    "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+   ]
+  },
+  {
+   "id": "lowes-skimmer-2026-12",
+   "date": "2026-12-17",
+   "title": "Researchers say a card skimmer ran on Lowe's site",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bought something on lowes.com on Dec 15: researchers say a hacked file loaded a card skimmer for about 9.5 hours, after card numbers, CVV codes, names and addresses. How many people were hit isn't known. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Hacker News, Dec 17, 2026",
+   "links": [
+    "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
+   ]
+  },
+  {
+   "id": "wechat-zero-click-2026-12",
+   "date": "2026-12-17",
+   "title": "Researchers detail a fixed WeChat no-tap hack",
+   "kind": "fix",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use WeChat on Android: researchers say spyware got in through friend requests with no tap needed. Tencent says it's fixed and users don't need to act. The researchers recommend WeChat 8.0.80 or later.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Hacker News, Dec 17, 2026",
+   "links": [
+    "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
+   ]
+  },
   {
    "id": "booking-id-vendor-2026-12",
    "date": "2026-12-17",
