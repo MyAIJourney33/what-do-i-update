@@ -151,6 +151,54 @@
  },
  "items": [
   {
+   "id": "ftc-ferguson-scam-2026-12",
+   "date": "2026-12-17",
+   "title": "FTC warns of callers posing as its chairman",
+   "kind": "scam",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If someone calls claiming to be FTC Chairman Andrew Ferguson: not a hack, a scam. The FTC says it will never ask you to withdraw, mail or hand over money, even in a shoebox. It says hang up and look up the agency's number yourself.",
+   "if_not": "Nothing for you to do.",
+   "source": "Federal Trade Commission, Dec 17, 2026",
+   "links": [
+    "https://consumer.ftc.gov/consumer-alerts/2026/12/scammers-are-still-pretending-be-chairman-andrew-ferguson"
+   ]
+  },
+  {
+   "id": "chrome-159-dec17-2026-12",
+   "date": "2026-12-17",
+   "title": "Chrome update fixes another critical flaw",
+   "kind": "fix",
+   "affects": [
+    "chrome"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "Not a hack. Google fixed 16 Chrome security flaws, one of them critical, and hasn't said anyone is using them. Google's fix is Chrome 159.0.8154.112 or newer on computers and Android. Chrome updates itself; check Settings › About Chrome and restart if it asks.",
+   "if_not": "Nothing for you to do.",
+   "source": "Chrome Releases blog, Dec 17, 2026",
+   "links": [
+    "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
+    "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01616861603.html"
+   ]
+  },
+  {
+   "id": "get-covered-illinois-2026-12",
+   "date": "2026-12-16",
+   "title": "Get Covered Illinois says customer data was accessed",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you used Get Covered Illinois for health insurance: a hack at its enrollment software vendor. The state says 63,126 customers' personal information was accessed; those affected get a notice and free credit monitoring. It says it will never ask for your password, one-time code or full Social Security number.",
+   "if_not": "Nothing for you to do.",
+   "source": "Get Covered Illinois, Dec 16, 2026",
+   "links": [
+    "https://getcovered.illinois.gov/latest-news/release-1216202611",
+    "https://getcovered.illinois.gov/get-help/help-center/protecting-personal-information"
+   ]
+  },
+  {
    "id": "alberta-gov-2026-12",
    "date": "2026-12-17",
    "title": "Alberta says hackers posted residents' personal data",
@@ -314,11 +362,11 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you're an Origin Energy customer in Australia: a hack. Reuters reports Origin found the break-in during its own security testing, and that names, addresses and phone numbers were seen. Origin says it has secured the system. Be wary of calls or texts that claim to be from Origin.",
+   "if_affected": "If you're an Origin Energy customer in Australia: a hack. Origin says it found the break-in to its online customer portal during security testing, and believes names, addresses and phone numbers were seen. It says it has secured the system. It says watch for suspicious emails, texts and calls.",
    "if_not": "Nothing for you to do.",
-   "source": "Reuters via Insurance Journal, Dec 16, 2026",
-   "reported_by": "Reuters, via an insurance news site",
+   "source": "Origin Energy via ASX announcements, Dec 16, 2026; Reuters via Insurance Journal, Dec 16, 2026",
    "links": [
+    "https://announcements.asx.com.au/asxpdf/20261216/pdf/077x5sg0mn48qj.pdf",
     "https://www.insurancejournal.com/news/international/2026/12/16/896067.htm"
    ]
   },
