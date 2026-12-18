@@ -1068,6 +1068,21 @@
    ]
   },
   {
+   "id": "msi-member-2026-12",
+   "date": "2026-12-07",
+   "title": "MSI says its member system may have been accessed",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have an MSI member account: a suspected hack. MSI says someone may have gotten into its member system and some member data may be involved. It shut the access path, is investigating, and says it will send more information.",
+   "if_not": "Nothing for you to do.",
+   "source": "MSI statement, Dec 7, 2026",
+   "links": [
+    "https://www.msi.com/news/detail/MSI-Statement-Regarding-Member-Data-Security-150392"
+   ]
+  },
+  {
    "id": "ionos-2026-12",
    "date": "2026-12-03",
    "title": "Web host IONOS says hackers got into its systems",
@@ -1182,11 +1197,12 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If Abbott's cancer testing business (formerly Exact Sciences) sends you a letter: this was a hack that began around June 19. The letter says names and Social Security numbers, and possibly birth dates, financial, insurance and diagnosis details, were involved. It's offering 24 months of free Kroll identity monitoring.",
+   "if_affected": "If Abbott's cancer testing business (formerly Exact Sciences) sends you a letter: a hack that began around June 19. Abbott told Texas's attorney general about 1.3 million Texans are affected. The letter says names, Social Security numbers and possibly health and financial details were involved. Kroll monitoring is free for 24 months.",
    "if_not": "Nothing for you to do.",
-   "source": "California Attorney General breach list (Abbott Cancer Diagnostics notice), Dec 11, 2026",
+   "source": "California Attorney General breach list (Abbott Cancer Diagnostics notice), Dec 11, 2026; SecurityWeek on the Texas Attorney General notice, Dec 17, 2026",
    "links": [
-    "https://oag.ca.gov/ecrime/databreach/reports/sb24-634188"
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-634188",
+    "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
    ]
   },
   {
