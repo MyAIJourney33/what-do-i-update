@@ -33,6 +33,7 @@ Data updated Dec 18, 2026.
 - [Booking.com says an ID check vendor was hacked](https://whatdoiupdate.com/news/booking-id-vendor-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
 - [Alberta says hackers posted residents' personal data](https://whatdoiupdate.com/news/alberta-gov-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
 - [1Password says its hack began with a fake job test](https://whatdoiupdate.com/news/1password-report-2026-12.html): Heads up. Affects: Password manager (1Password, Bitwarden, LastPass, iCloud Keychain). Dec 17, 2026.
+- [Universal Store says shopper names and addresses were seen](https://whatdoiupdate.com/news/universal-store-2026-12.html): Heads up. Might affect you. Dec 16, 2026.
 - [Resy went down after what it calls suspicious activity](https://whatdoiupdate.com/news/resy-outage-2026-12.html): Heads up. Might affect you. Dec 16, 2026.
 - [Origin Energy says someone got into a customer system](https://whatdoiupdate.com/news/origin-portal-2026-12.html): Heads up. Might affect you. Dec 16, 2026.
 - [Germany warns owners of tablets with built-in malware](https://whatdoiupdate.com/news/keenadu-bsi-2026-12.html): Heads up. Might affect you. Dec 16, 2026.
@@ -48,7 +49,6 @@ Data updated Dec 18, 2026.
 - [Researcher publishes an iPhone flaw Apple hasn't fixed](https://whatdoiupdate.com/news/ios-sandbox-0day-2026-12.html): Heads up. Affects: iPhone. Dec 15, 2026.
 - [iOS 27.3 can leak your address past Private Relay](https://whatdoiupdate.com/news/icloud-relay-leak-2026-12.html): Heads up. Affects: iPhone. Dec 15, 2026.
 - [Empower says hackers reached some customer data](https://whatdoiupdate.com/news/empower-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
-- [Chrome update fixes 22 more critical flaws](https://whatdoiupdate.com/news/chrome-159-dec15-2026-12.html): Heads up. Affects: Chrome. Dec 15, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 

@@ -199,6 +199,21 @@
    ]
   },
   {
+   "id": "universal-store-2026-12",
+   "date": "2026-12-16",
+   "title": "Universal Store says shopper names and addresses were seen",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've shopped with Universal Store in Australia: a hack. The retailer says names, addresses, items ordered and delivery phone numbers were accessed, not card or bank details. It says it will never ask for your password, a code or payment details, and warns of fake order or parcel messages.",
+   "if_not": "Nothing for you to do.",
+   "source": "Universal Store, Dec 16, 2026",
+   "links": [
+    "https://www.universalstore.com/pages/cyber-security-notice"
+   ]
+  },
+  {
    "id": "alberta-gov-2026-12",
    "date": "2026-12-17",
    "title": "Alberta says hackers posted residents' personal data",
