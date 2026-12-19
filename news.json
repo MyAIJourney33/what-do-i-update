@@ -151,6 +151,21 @@
  },
  "items": [
   {
+   "id": "amp-bank-simpology-2026-12",
+   "date": "2026-12-18",
+   "title": "AMP Bank says home loan customers' ID details were exposed",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have an AMP Bank home loan (Australia): a hack at Simpology, its mortgage software supplier. AMP says ID details like driver's licences, passports and Medicare cards, plus names and contacts, were accessed, not savings or transaction accounts. It will contact those affected and warns of scam calls.",
+   "if_not": "Nothing for you to do.",
+   "source": "AMP Bank security alerts, Dec 18, 2026",
+   "links": [
+    "https://amp.com.au/amp/online-services/security-alerts"
+   ]
+  },
+  {
    "id": "coinbase-au10tix-2026-12",
    "date": "2026-12-18",
    "title": "Coinbase says its ID check vendor was hacked",
@@ -939,11 +954,11 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you run apps, sites or databases on Microsoft Azure at work: an outage, not a hack. Microsoft says a storage software fault knocked services offline in many regions from Sunday afternoon until about 11:30 pm ET, and it found no evidence of a cyberattack. Nothing to update.",
+   "if_affected": "If you run apps, sites or databases on Microsoft Azure at work: an outage, not a hack. Microsoft says an internal security scan it authorized set off a storage software bug, knocking services offline in many regions from Sunday afternoon until about 11:30 pm ET. Nothing to update.",
    "if_not": "Nothing for you to do.",
-   "source": "Azure status history, Dec 14, 2026; The Register, Dec 13, 2026",
+   "source": "Azure status history (Microsoft's post-incident review), Dec 2026; The Register, Dec 13, 2026",
    "links": [
-    "https://azure.status.microsoft/en-us/status/history/",
+    "https://azure.status.microsoft/en-us/status/history/?trackingId=YG6T-SK8",
     "https://theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
    ]
   },
