@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -150,6 +150,51 @@
   }
  },
  "items": [
+  {
+   "id": "coinbase-au10tix-2026-12",
+   "date": "2026-12-18",
+   "title": "Coinbase says its ID check vendor was hacked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you verified your ID with Coinbase: a hack at Au10tix, an ID check company it used. Coinbase says names, ID details and links to ID photos and selfies were reached, not funds, passwords or Social Security numbers. It never calls or texts for login or two-factor codes.",
+   "if_not": "Nothing for you to do.",
+   "source": "California Attorney General breach list (Coinbase notice), Dec 18, 2026",
+   "links": [
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-634701"
+   ]
+  },
+  {
+   "id": "quest-lsm-2026-12",
+   "date": "2026-12-18",
+   "title": "Quest Diagnostics says a hacker reached a lab system",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've had lab work through Quest Diagnostics: a hack. Quest says someone got into a lab system with patient information from Oct 12 until it found it on Oct 21; card, bank and driver's license numbers weren't involved. Its letters offer free Kroll identity monitoring.",
+   "if_not": "Nothing for you to do.",
+   "source": "California Attorney General breach list (Quest Diagnostics notice), Dec 18, 2026",
+   "links": [
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-634693"
+   ]
+  },
+  {
+   "id": "hostelworld-2026-12",
+   "date": "2026-12-16",
+   "title": "Hostelworld says a flaw exposed guest booking details",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you booked through Hostelworld: a hack. Hostelworld says a flaw exposed some guests' booking details on Dec 10, not passwords or payment details. BleepingComputer reports WhatsApp messages about upcoming stays asking guests to confirm and pay; hostels say these are scams.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 16, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
+   ]
+  },
   {
    "id": "ftc-ferguson-scam-2026-12",
    "date": "2026-12-17",

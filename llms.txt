@@ -24,6 +24,8 @@ Data updated Dec 19, 2026.
 
 ## News
 
+- [Quest Diagnostics says a hacker reached a lab system](https://whatdoiupdate.com/news/quest-lsm-2026-12.html): Heads up. Might affect you. Dec 18, 2026.
+- [Coinbase says its ID check vendor was hacked](https://whatdoiupdate.com/news/coinbase-au10tix-2026-12.html): Heads up. Might affect you. Dec 18, 2026.
 - [Researchers detail a fixed WeChat no-tap hack](https://whatdoiupdate.com/news/wechat-zero-click-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
 - [Redis says hackers took some Redis Cloud backups](https://whatdoiupdate.com/news/redis-dev-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
 - [Researchers say a card skimmer ran on Lowe's site](https://whatdoiupdate.com/news/lowes-skimmer-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
@@ -37,6 +39,7 @@ Data updated Dec 19, 2026.
 - [Resy went down after what it calls suspicious activity](https://whatdoiupdate.com/news/resy-outage-2026-12.html): Heads up. Might affect you. Dec 16, 2026.
 - [Origin Energy says someone got into a customer system](https://whatdoiupdate.com/news/origin-portal-2026-12.html): Heads up. Might affect you. Dec 16, 2026.
 - [Germany warns owners of tablets with built-in malware](https://whatdoiupdate.com/news/keenadu-bsi-2026-12.html): Heads up. Might affect you. Dec 16, 2026.
+- [Hostelworld says a flaw exposed guest booking details](https://whatdoiupdate.com/news/hostelworld-2026-12.html): Heads up. Might affect you. Dec 16, 2026.
 - [Get Covered Illinois says customer data was accessed](https://whatdoiupdate.com/news/get-covered-illinois-2026-12.html): Heads up. Might affect you. Dec 16, 2026.
 - [Justice Department says an old hacked system is offline](https://whatdoiupdate.com/news/doj-legacy-system-2026-12.html): Heads up. Not home devices. Dec 16, 2026.
 - [Cdiscount says some shoppers' details were captured](https://whatdoiupdate.com/news/cdiscount-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 16, 2026.
@@ -46,9 +49,6 @@ Data updated Dec 19, 2026.
 - [Sainsbury's says its party food ordering site was hacked](https://whatdoiupdate.com/news/sainsburys-fto-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
 - [Principal says its 401(k) systems are back online](https://whatdoiupdate.com/news/principal-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
 - [MetLife says hackers reached its group benefits sites](https://whatdoiupdate.com/news/metlife-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
-- [Researcher publishes an iPhone flaw Apple hasn't fixed](https://whatdoiupdate.com/news/ios-sandbox-0day-2026-12.html): Heads up. Affects: iPhone. Dec 15, 2026.
-- [iOS 27.3 can leak your address past Private Relay](https://whatdoiupdate.com/news/icloud-relay-leak-2026-12.html): Heads up. Affects: iPhone. Dec 15, 2026.
-- [Empower says hackers reached some customer data](https://whatdoiupdate.com/news/empower-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
