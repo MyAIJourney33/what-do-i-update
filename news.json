@@ -846,11 +846,11 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If Facebook or Instagram wouldn't load for you Sunday night: an outage, not a hack. KTLA reports Meta's spokesperson said a technical issue in an internal system caused it and it was not a cyber attack. Most services were back by Monday morning. Nothing to update.",
+   "if_affected": "If Facebook or Instagram wouldn't load for you Sunday night: an outage, not a hack. CNN reports Meta said a technical issue caused it and it was resolved by Monday morning. KTLA reports Meta's spokesperson said it was not a cyber attack. Nothing to update.",
    "if_not": "Nothing for you to do.",
-   "source": "KTLA, Dec 14, 2026",
-   "reported_by": "local news",
+   "source": "CNN, Dec 14, 2026; KTLA, Dec 14, 2026",
    "links": [
+    "https://www.wrdw.com/2026/12/14/meta-says-outages-affecting-instagram-facebook-whatsapp-have-been-resolved/",
     "https://ktla.com/news/nationworld/facebook-and-instagram-down-as-meta-hit-by-outages/"
    ]
   },
