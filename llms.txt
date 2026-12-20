@@ -24,9 +24,13 @@ Data updated Dec 19, 2026.
 
 ## News
 
+- [Kmart Australia says a marketing vendor was hacked](https://whatdoiupdate.com/news/kmart-yotpo-2026-12.html): Heads up. Might affect you. Dec 19, 2026.
+- [Fake AI apps on Apple's App Store stole Facebook logins](https://whatdoiupdate.com/news/fake-meta-ai-apps-2026-12.html): Heads up. Might affect you. Dec 19, 2026.
+- [Aldi Australia says some internal systems were hit](https://whatdoiupdate.com/news/aldi-au-2026-12.html): Heads up. Not home devices. Dec 19, 2026.
 - [Quest Diagnostics says a hacker reached a lab system](https://whatdoiupdate.com/news/quest-lsm-2026-12.html): Heads up. Might affect you. Dec 18, 2026.
 - [Coinbase says its ID check vendor was hacked](https://whatdoiupdate.com/news/coinbase-au10tix-2026-12.html): Heads up. Might affect you. Dec 18, 2026.
 - [AMP Bank says home loan customers' ID details were exposed](https://whatdoiupdate.com/news/amp-bank-simpology-2026-12.html): Heads up. Might affect you. Dec 18, 2026.
+- [YAZIO says hackers reached some users' profile data](https://whatdoiupdate.com/news/yazio-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
 - [Researchers detail a fixed WeChat no-tap hack](https://whatdoiupdate.com/news/wechat-zero-click-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
 - [Redis says hackers took some Redis Cloud backups](https://whatdoiupdate.com/news/redis-dev-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
 - [Researchers say a card skimmer ran on Lowe's site](https://whatdoiupdate.com/news/lowes-skimmer-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
@@ -45,10 +49,6 @@ Data updated Dec 19, 2026.
 - [Justice Department says an old hacked system is offline](https://whatdoiupdate.com/news/doj-legacy-system-2026-12.html): Heads up. Not home devices. Dec 16, 2026.
 - [Cdiscount says some shoppers' details were captured](https://whatdoiupdate.com/news/cdiscount-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 16, 2026.
 - [Woolworths online shopping is still off after the hack](https://whatdoiupdate.com/news/woolworths-stores-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
-- [Trend Micro says hackers took partner login details](https://whatdoiupdate.com/news/trend-micro-partners-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
-- [The Range, Wilko and Homebase say hackers saw shopper data](https://whatdoiupdate.com/news/the-range-wilko-homebase-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
-- [Sainsbury's says its party food ordering site was hacked](https://whatdoiupdate.com/news/sainsburys-fto-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
-- [Principal says its 401(k) systems are back online](https://whatdoiupdate.com/news/principal-2026-12.html): Heads up. Might affect you. Dec 15, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 

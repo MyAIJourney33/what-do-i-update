@@ -151,6 +151,66 @@
  },
  "items": [
   {
+   "id": "fake-meta-ai-apps-2026-12",
+   "date": "2026-12-19",
+   "title": "Fake AI apps on Apple's App Store stole Facebook logins",
+   "kind": "scam",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you installed an iPhone AI app called Muse, Agen AI or Business Manager Pilot AI: a scam. The Hacker News says they took over Facebook accounts, even with two-factor on, and Apple removed them. It says delete the app, sign out other sessions and change your password.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Hacker News, Dec 19, 2026",
+   "links": [
+    "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+   ]
+  },
+  {
+   "id": "kmart-yotpo-2026-12",
+   "date": "2026-12-19",
+   "title": "Kmart Australia says a marketing vendor was hacked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've shopped with Kmart in Australia: a hack at Yotpo, a marketing company it uses. Kmart says names, emails, order numbers and items ordered were accessed, not phone numbers, addresses, passwords or payment details. It asks customers to stay alert to suspicious messages.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters, Dec 19, 2026",
+   "links": [
+    "https://wifc.com/2026/12/18/australian-retailer-kmart-apologises-after-customers-hit-in-cyberattack/"
+   ]
+  },
+  {
+   "id": "aldi-au-2026-12",
+   "date": "2026-12-19",
+   "title": "Aldi Australia says some internal systems were hit",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "Aldi's internal apps and some supplier systems, not your devices or accounts. Aldi told Reuters no customer data was affected and its supply chains weren't disrupted. Nothing to update.",
+   "source": "Reuters, Dec 19, 2026",
+   "links": [
+    "https://wifc.com/2026/12/18/australian-retailer-kmart-apologises-after-customers-hit-in-cyberattack/"
+   ]
+  },
+  {
+   "id": "yazio-2026-12",
+   "date": "2026-12-17",
+   "title": "YAZIO says hackers reached some users' profile data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use the YAZIO calorie app: a hack in mid-November. YAZIO says emails, names, birth dates, weight, height, goals and some billing details may have been reached, not full card numbers or passwords. It says it never asks for passwords or payment details by email.",
+   "if_not": "Nothing for you to do.",
+   "source": "California Attorney General breach list (YAZIO notice), Dec 17, 2026; YAZIO help center notice",
+   "links": [
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-634656",
+    "https://help.yazio.com/hc/de/articles/53342829722129-Wichtige-Sicherheitsinformation-von-Yazio"
+   ]
+  },
+  {
    "id": "amp-bank-simpology-2026-12",
    "date": "2026-12-18",
    "title": "AMP Bank says home loan customers' ID details were exposed",
@@ -786,11 +846,11 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If Facebook or Instagram wouldn't load for you Sunday night: an outage, not a hack. KTLA reports Meta's spokesperson said a technical issue in an internal system caused it and it was not a cyber attack. Most services were back by Monday morning. Nothing to update.",
+   "if_affected": "If Facebook or Instagram wouldn't load for you Sunday night: an outage, not a hack. CNN reports Meta said a technical issue caused it and it was resolved by Monday morning. KTLA reports Meta's spokesperson said it was not a cyber attack. Nothing to update.",
    "if_not": "Nothing for you to do.",
-   "source": "KTLA, Dec 14, 2026",
-   "reported_by": "local news",
+   "source": "CNN, Dec 14, 2026; KTLA, Dec 14, 2026",
    "links": [
+    "https://www.wrdw.com/2026/12/14/meta-says-outages-affecting-instagram-facebook-whatsapp-have-been-resolved/",
     "https://ktla.com/news/nationworld/facebook-and-instagram-down-as-meta-hit-by-outages/"
    ]
   },
