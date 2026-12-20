@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -150,6 +150,37 @@
   }
  },
  "items": [
+  {
+   "id": "freshbooks-2026-12",
+   "date": "2026-12-20",
+   "title": "FreshBooks is back after a security threat shutdown",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use FreshBooks for invoices, payments or payroll: it shut its systems Dec 17 after spotting a security threat. FreshBooks says you can log in again as of Dec 20, some parts are still slow, and it has no sign your account data was affected. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "FreshBooks status page, Dec 20, 2026; BleepingComputer, Dec 18, 2026",
+   "links": [
+    "https://status.freshbooks.com/",
+    "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
+   ]
+  },
+  {
+   "id": "orlen-tauron-2026-12",
+   "date": "2026-12-18",
+   "title": "Hackers hit Poland's Orlen and Tauron energy firms",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you buy fuel at Orlen or get power from Tauron in Poland: both were hit by cyberattacks. Card payments at Orlen stations were disrupted. Tauron says customer data may have been taken, and advises locking your PESEL number and watching for phishing.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 18, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+   ]
+  },
   {
    "id": "fake-meta-ai-apps-2026-12",
    "date": "2026-12-19",
