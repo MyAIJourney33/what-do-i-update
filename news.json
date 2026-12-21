@@ -151,6 +151,21 @@
  },
  "items": [
   {
+   "id": "konami-style-2026-12",
+   "date": "2026-12-17",
+   "title": "Konami says its Konami Style store was hacked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've shopped at Konami Style in Japan: a hack. Konami says up to 2.24 million customer records may have leaked, with names, birth dates, contact details and order history, but not passwords or card details. Some game codes leaked too. It says ignore calls, emails and texts claiming to be Konami.",
+   "if_not": "Nothing for you to do.",
+   "source": "Konami Digital Entertainment notice, Dec 17, 2026",
+   "links": [
+    "https://www.konami.com/games/corporate/ja/news/notice/20261217/"
+   ]
+  },
+  {
    "id": "eurostar-2026-12",
    "date": "2026-12-19",
    "title": "Eurostar says a supplier hack exposed passenger details",
