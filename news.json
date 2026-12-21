@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -150,6 +150,95 @@
   }
  },
  "items": [
+  {
+   "id": "home-affairs-au-2026-12",
+   "date": "2026-12-20",
+   "title": "Australia's Home Affairs took some online forms offline",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use Australia's Home Affairs online forms or portals: a cyber incident. The department says it hit a limited number of non-core online services, which are offline while it investigates, with other ways to reach them where possible. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters, Dec 20, 2026",
+   "links": [
+    "https://srnnews.com/australias-home-affairs-hit-by-cyber-attack-on-online-services/"
+   ]
+  },
+  {
+   "id": "libya-state-sites-2026-12",
+   "date": "2026-12-19",
+   "title": "Cyberattack disrupts Libyan government websites",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "Libyan government websites, not your accounts or devices. Libya's cybersecurity agency says an attack on the state telecom company's servers partly cut access, and it is restoring services. Nothing to update.",
+   "source": "Reuters, Dec 20, 2026",
+   "links": [
+    "https://wsau.com/2026/12/20/cyberattack-disrupts-libyan-state-websites/"
+   ]
+  },
+  {
+   "id": "hmrc-2023-records-2026-12",
+   "date": "2026-12-18",
+   "title": "HMRC says a 2023 hack took 8.5 million contact records",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've dealt with HMRC in the UK: a hack in late 2023 reached 8.5 million customer contact records (names, addresses and when people contacted HMRC). HMRC says no tax accounts were accessed, it found no fraud, and customers don't need to contact it.",
+   "if_not": "Nothing for you to do.",
+   "source": "GOV.UK (HMRC), Dec 18, 2026",
+   "links": [
+    "https://www.gov.uk/government/publications/hmrcs-response-to-the-information-commission-report/hmrcs-response-to-the-information-commission-report-on-a-2023-data-incident"
+   ]
+  },
+  {
+   "id": "ohiohealth-2026-12",
+   "date": "2026-12-18",
+   "title": "OhioHealth says a hacker copied patient data in July",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're an OhioHealth patient: a hack. OhioHealth says someone copied names, birth dates, Social Security numbers and medical record or treatment details in July. It is mailing letters to people affected, with free credit monitoring and identity protection. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "OhioHealth security incident notice, Dec 2026",
+   "links": [
+    "https://www.ohiohealth.com/security-incident-notice"
+   ]
+  },
+  {
+   "id": "konami-sports-shop-2026-12",
+   "date": "2026-12-17",
+   "title": "Konami says its old Japan online shop was hacked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bought from Konami Sports' former online shop in Japan before mid-April 2018: a hack. Konami says names, birth dates, contact details and purchase history were reached, plus some expired card details. It says to check card statements and ignore messages claiming to be Konami.",
+   "if_not": "Nothing for you to do.",
+   "source": "Konami Sports notice, Dec 17, 2026",
+   "links": [
+    "https://www.konami.com/sportsclub/corporate/notice/2026/12/17/"
+   ]
+  },
+  {
+   "id": "advancedmd-outage-2026-12",
+   "date": "2026-12-17",
+   "title": "AdvancedMD medical office software is still offline",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If your doctor's office uses AdvancedMD: the company took its system offline on Dec 17 while it looks into what it calls a security concern. It expects it to stay down through at least Dec 20. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "AdvancedMD status page, Dec 19, 2026",
+   "links": [
+    "https://status.advancedmd.com/incidents/nssrqblm2jqv"
+   ]
+  },
   {
    "id": "fake-meta-ai-apps-2026-12",
    "date": "2026-12-19",
@@ -3827,21 +3916,6 @@
     "https://www.trmlabs.com/resources/blog/north-korea-steals-usd-6-36-billion-from-binance-in-the-largest-hack-in-history"
    ],
    "kind": "hack"
-  },
-  {
-   "id": "gcloud-london-2026-10",
-   "date": "2026-10-20",
-   "title": "Google Cloud outage in London",
-   "affects": [],
-   "verdict": "heads_up",
-   "if_affected": "",
-   "if_not": "Hit UK banks and services. Backup power failed; nothing for you to update.",
-   "source": "Google Cloud Service Health, Oct 20, 2026; Technology Magazine, Oct 2026",
-   "links": [
-    "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj",
-    "https://technologymagazine.com/news/the-google-cloud-outage-what-industry-experts-have-to-say"
-   ],
-   "kind": "outage"
   }
  ]
 }
