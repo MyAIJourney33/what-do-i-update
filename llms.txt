@@ -29,6 +29,7 @@ Data updated Dec 21, 2026.
 - [Cyberattack disrupts Libyan government websites](https://whatdoiupdate.com/news/libya-state-sites-2026-12.html): Heads up. Not home devices. Dec 19, 2026.
 - [Kmart Australia says a marketing vendor was hacked](https://whatdoiupdate.com/news/kmart-yotpo-2026-12.html): Heads up. Might affect you. Dec 19, 2026.
 - [Fake AI apps on Apple's App Store stole Facebook logins](https://whatdoiupdate.com/news/fake-meta-ai-apps-2026-12.html): Heads up. Might affect you. Dec 19, 2026.
+- [Eurostar says a supplier hack exposed passenger details](https://whatdoiupdate.com/news/eurostar-2026-12.html): Heads up. Might affect you. Dec 19, 2026.
 - [Aldi Australia says some internal systems were hit](https://whatdoiupdate.com/news/aldi-au-2026-12.html): Heads up. Not home devices. Dec 19, 2026.
 - [Quest Diagnostics says a hacker reached a lab system](https://whatdoiupdate.com/news/quest-lsm-2026-12.html): Heads up. Might affect you. Dec 18, 2026.
 - [Hackers hit Poland's Orlen and Tauron energy firms](https://whatdoiupdate.com/news/orlen-tauron-2026-12.html): Heads up. Might affect you. Dec 18, 2026.
@@ -48,7 +49,6 @@ Data updated Dec 21, 2026.
 - [Ardian says hackers got into its client records](https://whatdoiupdate.com/news/ardian-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
 - [Alberta says hackers posted residents' personal data](https://whatdoiupdate.com/news/alberta-gov-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
 - [AdvancedMD medical office software is still offline](https://whatdoiupdate.com/news/advancedmd-outage-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
-- [1Password says its hack began with a fake job test](https://whatdoiupdate.com/news/1password-report-2026-12.html): Heads up. Affects: Password manager (1Password, Bitwarden, LastPass, iCloud Keychain). Dec 17, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
