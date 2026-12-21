@@ -182,6 +182,21 @@
    ]
   },
   {
+   "id": "wellsky-home-health-2026-12",
+   "date": "2026-12-17",
+   "title": "WellSky home health software is back after a security scare",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you get home health or hospice care: WellSky, software many agencies use, says it took those systems offline Dec 17 after spotting suspicious activity. It says they were back online Dec 20 evening, with extra login checks for staff. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "WellSky status page, Dec 21, 2026",
+   "links": [
+    "https://status.home.wellsky.com/incidents/6tk9ytvqbcts"
+   ]
+  },
+  {
    "id": "esso-mobil-gift-cards-2026-12",
    "date": "2026-12-16",
    "title": "Esso and Mobil gift cards paused after a vendor hack",
@@ -336,15 +351,16 @@
   {
    "id": "advancedmd-outage-2026-12",
    "date": "2026-12-17",
-   "title": "AdvancedMD medical office software is still offline",
+   "title": "AdvancedMD medical office software is coming back in stages",
    "kind": "outage",
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If your doctor's office uses AdvancedMD: the company took its system offline Dec 17 over what it calls a security concern. It plans to start bringing it back in stages from midday Dec 21 (Mountain time), with claims, card payments and e-prescribing still off at first. Nothing to update.",
+   "if_affected": "If your doctor's office uses AdvancedMD: the company says it took its system offline Dec 17 after finding unauthorized activity, and so far doesn't believe patient data was involved. It says it's restoring services in stages starting Dec 21, with e-prescribing and outside connections still off at first. Nothing to update.",
    "if_not": "Nothing for you to do.",
-   "source": "AdvancedMD status page, Dec 20, 2026",
+   "source": "AdvancedMD security update page, Dec 21, 2026; AdvancedMD status page, Dec 20, 2026",
    "links": [
+    "https://info.advancedmd.com/security-update-resource-center.html",
     "https://status.advancedmd.com/incidents/nssrqblm2jqv"
    ]
   },
