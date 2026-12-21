@@ -151,6 +151,53 @@
  },
  "items": [
   {
+   "id": "eurostar-2026-12",
+   "date": "2026-12-19",
+   "title": "Eurostar says a supplier hack exposed passenger details",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you travel on Eurostar: a hack. Eurostar says a supplier's app was breached Dec 17 and it has told affected customers. It says payment, passport and password details weren't taken. It warns of fake emails, texts or calls about your trip; check bookings in its own app or website.",
+   "if_not": "Nothing for you to do.",
+   "source": "Eurostar statement, Dec 19, 2026; BleepingComputer, Dec 21, 2026",
+   "links": [
+    "https://press.eurostar.com/information-on-data-security-incident/?lang=en&country=US",
+    "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+   ]
+  },
+  {
+   "id": "esso-mobil-gift-cards-2026-12",
+   "date": "2026-12-16",
+   "title": "Esso and Mobil gift cards paused after a vendor hack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have an Esso or Mobil gift card in Canada: a hack at Imperial's gift card vendor compromised some activated cards. Imperial says payment and contact details weren't affected, but activations, purchases and balance checks are paused for now. It says it will post more for affected card holders.",
+   "if_not": "Nothing for you to do.",
+   "source": "Imperial Oil statement, Dec 16, 2026",
+   "links": [
+    "https://news.imperialoil.ca/news-releases/news-releases/2026/Important-update-regarding-Esso-and-Mobil-gift-cards/default.aspx"
+   ]
+  },
+  {
+   "id": "goldwin-store-2026-12",
+   "date": "2026-12-16",
+   "title": "Goldwin says hackers likely took its shoppers' data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've shopped at Goldwin's online store in Japan: a hack. Goldwin says names, contact details, birth dates, hashed passwords and, for some, card last four digits were likely taken; full card numbers weren't. It says it never asks for card details, passwords or codes by phone, email or text.",
+   "if_not": "Nothing for you to do.",
+   "source": "Goldwin notices, Dec 16 and Dec 17, 2026",
+   "links": [
+    "https://about.goldwin.co.jp/news/page-41201",
+    "https://about.goldwin.co.jp/news/page-41211"
+   ]
+  },
+  {
    "id": "freshbooks-2026-12",
    "date": "2026-12-20",
    "title": "FreshBooks is back after a security threat shutdown",
@@ -279,9 +326,9 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If your doctor's office uses AdvancedMD: the company took its system offline on Dec 17 while it looks into what it calls a security concern. It expects it to stay down through at least Dec 20. Nothing to update.",
+   "if_affected": "If your doctor's office uses AdvancedMD: the company took its system offline Dec 17 over what it calls a security concern. It plans to start bringing it back in stages from midday Dec 21 (Mountain time), with claims, card payments and e-prescribing still off at first. Nothing to update.",
    "if_not": "Nothing for you to do.",
-   "source": "AdvancedMD status page, Dec 19, 2026",
+   "source": "AdvancedMD status page, Dec 20, 2026",
    "links": [
     "https://status.advancedmd.com/incidents/nssrqblm2jqv"
    ]
