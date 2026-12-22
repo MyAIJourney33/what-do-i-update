@@ -26,6 +26,7 @@ Data updated Dec 22, 2026.
 
 - [Australia's Home Affairs took some online forms offline](https://whatdoiupdate.com/news/home-affairs-au-2026-12.html): Heads up. Might affect you. Dec 20, 2026.
 - [FreshBooks is back after a security threat shutdown](https://whatdoiupdate.com/news/freshbooks-2026-12.html): Heads up. Might affect you. Dec 20, 2026.
+- [Rolex says some customers' details were taken](https://whatdoiupdate.com/news/rolex-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 19, 2026.
 - [Cyberattack disrupts Libyan government websites](https://whatdoiupdate.com/news/libya-state-sites-2026-12.html): Heads up. Not home devices. Dec 19, 2026.
 - [Kmart Australia says a marketing vendor was hacked](https://whatdoiupdate.com/news/kmart-yotpo-2026-12.html): Heads up. Might affect you. Dec 19, 2026.
 - [Fake AI apps on Apple's App Store stole Facebook logins](https://whatdoiupdate.com/news/fake-meta-ai-apps-2026-12.html): Heads up. Might affect you. Dec 19, 2026.
@@ -38,6 +39,7 @@ Data updated Dec 22, 2026.
 - [Coinbase says its ID check vendor was hacked](https://whatdoiupdate.com/news/coinbase-au10tix-2026-12.html): Heads up. Might affect you. Dec 18, 2026.
 - [AMP Bank says home loan customers' ID details were exposed](https://whatdoiupdate.com/news/amp-bank-simpology-2026-12.html): Heads up. Might affect you. Dec 18, 2026.
 - [YAZIO says hackers reached some users' profile data](https://whatdoiupdate.com/news/yazio-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
+- [WellSky home health software is back after a security scare](https://whatdoiupdate.com/news/wellsky-home-health-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
 - [Researchers detail a fixed WeChat no-tap hack](https://whatdoiupdate.com/news/wechat-zero-click-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
 - [Redis says hackers took some Redis Cloud backups](https://whatdoiupdate.com/news/redis-dev-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
 - [Researchers say a card skimmer ran on Lowe's site](https://whatdoiupdate.com/news/lowes-skimmer-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
@@ -47,8 +49,6 @@ Data updated Dec 22, 2026.
 - [FBI warns of fake crypto job tests hiding malware](https://whatdoiupdate.com/news/fbi-cita-lab-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
 - [Chrome update fixes another critical flaw](https://whatdoiupdate.com/news/chrome-159-dec17-2026-12.html): Heads up. Affects: Chrome. Dec 17, 2026.
 - [Booking.com says an ID check vendor was hacked](https://whatdoiupdate.com/news/booking-id-vendor-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
-- [Ardian says hackers got into its client records](https://whatdoiupdate.com/news/ardian-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
-- [Alberta says hackers posted residents' personal data](https://whatdoiupdate.com/news/alberta-gov-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
