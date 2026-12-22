@@ -1995,15 +1995,16 @@
   {
    "id": "nemesiis-2026-12",
    "date": "2026-12-09",
-   "title": "Hackers break into Windows web servers through a new flaw",
+   "title": "A worm is spreading through a Windows web server flaw",
    "kind": "hack",
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If your workplace runs websites on Microsoft's IIS web server: this is a hack. Attackers are using a flaw Microsoft fixed on December 8. The UK's cyber agency says to install Microsoft's fix, restart the server and check for intruders.",
+   "if_affected": "If your workplace runs websites on Microsoft's IIS web server: this is a hack. Microsoft says a self-spreading worm now uses this flaw, fixed December 8, to hit unpatched servers. It says to install the fix, fully restart and check for intruders, since patching won't remove an infection.",
    "if_not": "Nothing for you to do.",
-   "source": "Microsoft Security Response Center (CVE-2026-142748), Dec 8, 2026; The Register, Dec 9, 2026",
+   "source": "Microsoft Security blog, updated Dec 15, 2026; Microsoft Security Response Center (CVE-2026-142748), Dec 8, 2026; The Register, Dec 9, 2026",
    "links": [
+    "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
     "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
     "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704"
    ]
