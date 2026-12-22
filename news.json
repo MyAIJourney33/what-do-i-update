@@ -151,6 +151,52 @@
  },
  "items": [
   {
+   "id": "usps-claim-2026-12",
+   "date": "2026-12-21",
+   "title": "USPS is looking into a hacking group's claim",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use USPS business mailing tools or work for USPS: a hacking group claims it stole Postal Service databases. USPS told Reuters it's investigating, sees no sign of a widespread attack, and its systems are running for the holidays. The claim isn't verified. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters, Dec 21, 2026",
+   "links": [
+    "https://whbl.com/2026/12/21/us-postal-service-tackles-cyber-incident-in-wake-of-hacking-group-claims/"
+   ]
+  },
+  {
+   "id": "ivanti-itsm-2026-12",
+   "date": "2026-12-21",
+   "title": "Ivanti shut its cloud help desk tools after an incident",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If your workplace uses Ivanti's cloud IT help desk or asset tools: a security incident. Ivanti says it suspended those services on Dec 21 to contain it and is still investigating. It hasn't said whether customer data was involved. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Ivanti cloud status page, Dec 22, 2026",
+   "links": [
+    "https://status.ivanticloud.com/incidents/7s1snlgcr914"
+   ]
+  },
+  {
+   "id": "guitar-center-2026-12",
+   "date": "2026-12-01",
+   "date_label": "December 2026",
+   "title": "Guitar Center says card details may have been exposed",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've paid at Guitar Center: a data security incident. Guitar Center is telling customers some personal and payment card details may have been exposed. It offers a year of free Equifax credit monitoring, and its letter says you can place a free credit freeze or fraud alert.",
+   "if_not": "Nothing for you to do.",
+   "source": "Massachusetts Office of Consumer Affairs, Guitar Center notice letter, December 2026",
+   "links": [
+    "https://www.mass.gov/doc/2026-2261-guitar-center-inc/download"
+   ]
+  },
+  {
    "id": "rolex-2026-12",
    "date": "2026-12-19",
    "title": "Rolex says some customers' details were taken",
@@ -368,14 +414,14 @@
   {
    "id": "advancedmd-outage-2026-12",
    "date": "2026-12-17",
-   "title": "AdvancedMD medical office software is coming back in stages",
+   "title": "AdvancedMD medical office software is still offline",
    "kind": "outage",
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If your doctor's office uses AdvancedMD: the company says it took its system offline Dec 17 after finding unauthorized activity, and so far doesn't believe patient data was involved. It says it's restoring services in stages starting Dec 21, with e-prescribing and outside connections still off at first. Nothing to update.",
+   "if_affected": "If your doctor's office uses AdvancedMD: the company says it took its system offline Dec 17 after finding unauthorized activity, and doesn't believe patient data was involved. It now says restoring is taking longer than planned, with no confirmed timeline, and it won't be back Dec 22. Nothing to update.",
    "if_not": "Nothing for you to do.",
-   "source": "AdvancedMD security update page, Dec 21, 2026; AdvancedMD status page, Dec 20, 2026",
+   "source": "AdvancedMD security update page, Dec 21, 2026; AdvancedMD status page, Dec 21, 2026",
    "links": [
     "https://info.advancedmd.com/security-update-resource-center.html",
     "https://status.advancedmd.com/incidents/nssrqblm2jqv"
@@ -1018,17 +1064,17 @@
   },
   {
    "id": "woolworths-stores-2026-12",
-   "date": "2026-12-15",
-   "title": "Woolworths online shopping is still off after the hack",
+   "date": "2026-12-16",
+   "title": "Woolworths online shopping won't return until the new year",
    "kind": "hack",
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you shop with Woolworths in Australia or New Zealand: this follows the hack. Woolworths says stores are open but shelf levels vary, and its websites and apps are still offline. It warns to watch for scam messages using its name.",
+   "if_affected": "If you shop with Woolworths in Australia or New Zealand: this follows the hack. Woolworths says online shopping returns in stages in the new year; some products can be delivered through DoorDash meanwhile. Stores are open with some gaps. It says credit cards weren't accessed and warns of scam messages using its name.",
    "if_not": "Nothing for you to do.",
-   "source": "Woolworths Group updates, Dec 15, 2026; BleepingComputer, Dec 15, 2026",
+   "source": "Woolworths Group CEO update, Dec 16, 2026; BleepingComputer, Dec 15, 2026",
    "links": [
-    "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
+    "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-Woolworths-Group-provides-further-update-on-criminal-cyber-incidents.html",
     "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
    ]
   },

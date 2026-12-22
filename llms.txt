@@ -24,6 +24,8 @@ Data updated Dec 22, 2026.
 
 ## News
 
+- [USPS is looking into a hacking group's claim](https://whatdoiupdate.com/news/usps-claim-2026-12.html): Heads up. Might affect you. Dec 21, 2026.
+- [Ivanti shut its cloud help desk tools after an incident](https://whatdoiupdate.com/news/ivanti-itsm-2026-12.html): Heads up. Might affect you. Dec 21, 2026.
 - [Australia's Home Affairs took some online forms offline](https://whatdoiupdate.com/news/home-affairs-au-2026-12.html): Heads up. Might affect you. Dec 20, 2026.
 - [FreshBooks is back after a security threat shutdown](https://whatdoiupdate.com/news/freshbooks-2026-12.html): Heads up. Might affect you. Dec 20, 2026.
 - [Rolex says some customers' details were taken](https://whatdoiupdate.com/news/rolex-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 19, 2026.
@@ -47,8 +49,6 @@ Data updated Dec 22, 2026.
 - [Konami says its old Japan online shop was hacked](https://whatdoiupdate.com/news/konami-sports-shop-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
 - [FTC warns of callers posing as its chairman](https://whatdoiupdate.com/news/ftc-ferguson-scam-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
 - [FBI warns of fake crypto job tests hiding malware](https://whatdoiupdate.com/news/fbi-cita-lab-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
-- [Chrome update fixes another critical flaw](https://whatdoiupdate.com/news/chrome-159-dec17-2026-12.html): Heads up. Affects: Chrome. Dec 17, 2026.
-- [Booking.com says an ID check vendor was hacked](https://whatdoiupdate.com/news/booking-id-vendor-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
