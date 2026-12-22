@@ -181,6 +181,22 @@
    ]
   },
   {
+   "id": "duke-cmu-2026-12",
+   "date": "2026-12-20",
+   "title": "Duke and Carnegie Mellon limit online access after attacks",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you study or work at Duke or Carnegie Mellon: a cyberattack. Duke says Duke Stores' website and some Fuqua business school sites are limited or down. Carnegie Mellon told local TV it restricted remote access and sees no sign personal data was taken. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Duke Today, Dec 20, 2026; WTAE, Dec 21, 2026",
+   "links": [
+    "https://today.duke.edu/2026/12/access-duke-online-resources-restricted-due-cyberattacks",
+    "https://www.wtae.com/article/carnegie-mellon-ai-cyberattack/74762584"
+   ]
+  },
+  {
    "id": "guitar-center-2026-12",
    "date": "2026-12-01",
    "date_label": "December 2026",
