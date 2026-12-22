@@ -26,6 +26,7 @@ Data updated Dec 22, 2026.
 
 - [Australia's Home Affairs took some online forms offline](https://whatdoiupdate.com/news/home-affairs-au-2026-12.html): Heads up. Might affect you. Dec 20, 2026.
 - [FreshBooks is back after a security threat shutdown](https://whatdoiupdate.com/news/freshbooks-2026-12.html): Heads up. Might affect you. Dec 20, 2026.
+- [Rolex says some customers' details were taken](https://whatdoiupdate.com/news/rolex-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 19, 2026.
 - [Cyberattack disrupts Libyan government websites](https://whatdoiupdate.com/news/libya-state-sites-2026-12.html): Heads up. Not home devices. Dec 19, 2026.
 - [Kmart Australia says a marketing vendor was hacked](https://whatdoiupdate.com/news/kmart-yotpo-2026-12.html): Heads up. Might affect you. Dec 19, 2026.
 - [Fake AI apps on Apple's App Store stole Facebook logins](https://whatdoiupdate.com/news/fake-meta-ai-apps-2026-12.html): Heads up. Might affect you. Dec 19, 2026.
@@ -48,7 +49,6 @@ Data updated Dec 22, 2026.
 - [FBI warns of fake crypto job tests hiding malware](https://whatdoiupdate.com/news/fbi-cita-lab-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
 - [Chrome update fixes another critical flaw](https://whatdoiupdate.com/news/chrome-159-dec17-2026-12.html): Heads up. Affects: Chrome. Dec 17, 2026.
 - [Booking.com says an ID check vendor was hacked](https://whatdoiupdate.com/news/booking-id-vendor-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
-- [Ardian says hackers got into its client records](https://whatdoiupdate.com/news/ardian-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 

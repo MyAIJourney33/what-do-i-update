@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "plain": {
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
@@ -150,6 +150,23 @@
   }
  },
  "items": [
+  {
+   "id": "rolex-2026-12",
+   "date": "2026-12-19",
+   "title": "Rolex says some customers' details were taken",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're a Rolex customer: a hack. Rolex told Swiss news that an outsider got into its systems and exported customer data, confirmed in early December. Names and email addresses were taken for some customers; it says passwords and payment details weren't. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "VOL.AT, citing Rolex's statement to Blick, Dec 19, 2026; GBHackers on Rolex Australia's notice, Dec 21, 2026",
+   "reported_by": "Austrian news and a security news site",
+   "links": [
+    "https://www.vol.at/hacker-attackieren-schweizer-uhrenriesen/11684417",
+    "https://gbhackers.com/rolex-confirms-data-breach/"
+   ]
+  },
   {
    "id": "konami-style-2026-12",
    "date": "2026-12-17",
