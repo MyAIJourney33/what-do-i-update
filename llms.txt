@@ -8,6 +8,7 @@ Data updated Dec 22, 2026.
 
 ## Current alerts
 
+- [Update your iPhone or iPad to 27.3.1](https://whatdoiupdate.com/alerts/update-your-iphone-or-ipad-to-27-3-1-cve-2026-145459.html): Do now: hackers are using this flaw. Affects iPhone, iPad. Added Dec 22, 2026.
 - [Install Windows' December update](https://whatdoiupdate.com/alerts/install-windows-december-update-cve-2026-145705.html): Do now: hackers are using this flaw. Affects Windows PC. Added Dec 16, 2026.
 - [Make sure Chrome is up to date](https://whatdoiupdate.com/alerts/make-sure-chrome-is-up-to-date-cve-2024-3157.html): Do now: hackers are using this flaw. Affects Chromebook, Chrome, Microsoft Edge, Brave, Opera or Vivaldi. Added Dec 16, 2026.
 - [Make sure your Apple devices are up to date](https://whatdoiupdate.com/alerts/make-sure-your-apple-devices-are-up-to-date-cve-2022-32793.html): Do now: hackers are using this flaw. Affects iPhone, iPad, Apple Watch, Apple TV, Mac. Added Dec 16, 2026.
@@ -24,8 +25,11 @@ Data updated Dec 22, 2026.
 
 ## News
 
+- [Xbox sign-in is back after a server error](https://whatdoiupdate.com/news/xbox-signin-2026-12.html): Heads up. Affects: Xbox. Dec 22, 2026.
+- [Starbucks Japan says a member site was hacked](https://whatdoiupdate.com/news/starbucks-japan-2026-12.html): Heads up. Might affect you. Dec 22, 2026.
 - [USPS is looking into a hacking group's claim](https://whatdoiupdate.com/news/usps-claim-2026-12.html): Heads up. Might affect you. Dec 21, 2026.
 - [Ivanti shut its cloud help desk tools after an incident](https://whatdoiupdate.com/news/ivanti-itsm-2026-12.html): Heads up. Might affect you. Dec 21, 2026.
+- [Researcher shows a Google Messages no-tap flaw](https://whatdoiupdate.com/news/google-messages-rcs-2026-12.html): Heads up. Affects: Android phone (any brand), Google Pixel, Samsung Galaxy. Dec 21, 2026.
 - [Australia's Home Affairs took some online forms offline](https://whatdoiupdate.com/news/home-affairs-au-2026-12.html): Heads up. Might affect you. Dec 20, 2026.
 - [FreshBooks is back after a security threat shutdown](https://whatdoiupdate.com/news/freshbooks-2026-12.html): Heads up. Might affect you. Dec 20, 2026.
 - [Duke and Carnegie Mellon limit online access after attacks](https://whatdoiupdate.com/news/duke-cmu-2026-12.html): Heads up. Might affect you. Dec 20, 2026.
@@ -46,9 +50,6 @@ Data updated Dec 22, 2026.
 - [Researchers detail a fixed WeChat no-tap hack](https://whatdoiupdate.com/news/wechat-zero-click-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
 - [Redis says hackers took some Redis Cloud backups](https://whatdoiupdate.com/news/redis-dev-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
 - [Researchers say a card skimmer ran on Lowe's site](https://whatdoiupdate.com/news/lowes-skimmer-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
-- [Konami says its Konami Style store was hacked](https://whatdoiupdate.com/news/konami-style-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
-- [Konami says its old Japan online shop was hacked](https://whatdoiupdate.com/news/konami-sports-shop-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
-- [FTC warns of callers posing as its chairman](https://whatdoiupdate.com/news/ftc-ferguson-scam-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
