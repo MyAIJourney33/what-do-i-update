@@ -160,6 +160,36 @@
  },
  "items": [
   {
+   "id": "kansas-unemployment-data-2026-12",
+   "date": "2026-12-21",
+   "title": "Kansas says hackers took unemployment claimants' data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you filed for unemployment in Kansas since July 2018: this was a hack. Kansas says an AI agent took data that may include Social Security and bank details. It says letters offering free credit monitoring are coming, and to be wary of unexpected calls, texts or emails asking for personal info.",
+   "if_not": "Nothing for you to do.",
+   "source": "Kansas Office of the Governor, Dec 21, 2026",
+   "links": [
+    "https://www.governor.ks.gov/Home/Components/News/News/1192/56"
+   ]
+  },
+  {
+   "id": "nojima-mobile-2026-12",
+   "date": "2026-12-18",
+   "title": "Nojima says 18 million mobile members' data leaked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're a Nojima Mobile member in Japan: this was a hack. Nojima says up to 18.48 million members' emails, birth dates and point card numbers leaked, but not names, phone numbers or card details. It says the app is safe to use, and to watch for fake emails, texts and calls.",
+   "if_not": "Nothing for you to do.",
+   "source": "Nojima notice, Dec 18, 2026",
+   "links": [
+    "https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf"
+   ]
+  },
+  {
    "id": "fidelity-intl-uk-2026-12",
    "date": "2026-12-23",
    "title": "Fidelity says hackers got some UK investors' details",
@@ -878,10 +908,11 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you use Redis or Redis Cloud at work: a hack. Redis says attackers got into its development systems and took backups of 26 Redis Cloud customer databases. Redis says to switch to its new package signing key before your next install or update.",
+   "if_affected": "If you use Redis or Redis Cloud at work: a hack. Redis says attackers got into its development systems and took backups of 26 Redis Cloud customer databases, and it has found no sign any customer account was accessed. Redis says to switch to its new package signing key before your next install or update.",
    "if_not": "Nothing for you to do.",
-   "source": "SecurityWeek, Dec 17, 2026",
+   "source": "Redis security notice, Dec 22, 2026; SecurityWeek, Dec 17, 2026",
    "links": [
+    "https://redis.io/blog/security-incident-redis-development-systems-122026/",
     "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
    ]
   },
