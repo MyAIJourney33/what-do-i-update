@@ -25,15 +25,20 @@ Data updated Dec 23, 2026.
 
 ## News
 
+- [Fidelity says hackers got some UK investors' details](https://whatdoiupdate.com/news/fidelity-intl-uk-2026-12.html): Heads up. Might affect you. Dec 23, 2026.
+- [Hacked news sites tried to break into older iPhones](https://whatdoiupdate.com/news/darksword-news-sites-2026-12.html): Heads up. Affects: iPhone. Dec 23, 2026.
 - [Xbox sign-in is back after a server error](https://whatdoiupdate.com/news/xbox-signin-2026-12.html): Heads up. Affects: Xbox. Dec 22, 2026.
 - [Starbucks Japan says a member site was hacked](https://whatdoiupdate.com/news/starbucks-japan-2026-12.html): Heads up. Might affect you. Dec 22, 2026.
+- [FTC warns of fake passport websites](https://whatdoiupdate.com/news/ftc-passport-sites-2026-12.html): Heads up. Might affect you. Dec 22, 2026.
+- [Ransomware gang claims it stole Apple design files](https://whatdoiupdate.com/news/apple-safepay-claim-2026-12.html): Heads up (unconfirmed). Not home devices. Dec 22, 2026.
 - [USPS is looking into a hacking group's claim](https://whatdoiupdate.com/news/usps-claim-2026-12.html): Heads up. Might affect you. Dec 21, 2026.
 - [Ivanti shut its cloud help desk tools after an incident](https://whatdoiupdate.com/news/ivanti-itsm-2026-12.html): Heads up. Might affect you. Dec 21, 2026.
 - [Researcher shows a Google Messages no-tap flaw](https://whatdoiupdate.com/news/google-messages-rcs-2026-12.html): Heads up. Affects: Android phone (any brand), Google Pixel, Samsung Galaxy. Dec 21, 2026.
+- [FTC warns of fake brand ads with too-good prices](https://whatdoiupdate.com/news/ftc-holiday-ads-2026-12.html): Heads up. Might affect you. Dec 21, 2026.
 - [Australia's Home Affairs took some online forms offline](https://whatdoiupdate.com/news/home-affairs-au-2026-12.html): Heads up. Might affect you. Dec 20, 2026.
 - [FreshBooks is back after a security threat shutdown](https://whatdoiupdate.com/news/freshbooks-2026-12.html): Heads up. Might affect you. Dec 20, 2026.
 - [Duke and Carnegie Mellon limit online access after attacks](https://whatdoiupdate.com/news/duke-cmu-2026-12.html): Heads up. Might affect you. Dec 20, 2026.
-- [Rolex says some customers' details were taken](https://whatdoiupdate.com/news/rolex-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 19, 2026.
+- [Rolex says some customers' details were taken](https://whatdoiupdate.com/news/rolex-2026-12.html): Heads up. Might affect you. Dec 19, 2026.
 - [Cyberattack disrupts Libyan government websites](https://whatdoiupdate.com/news/libya-state-sites-2026-12.html): Heads up. Not home devices. Dec 19, 2026.
 - [Kmart Australia says a marketing vendor was hacked](https://whatdoiupdate.com/news/kmart-yotpo-2026-12.html): Heads up. Might affect you. Dec 19, 2026.
 - [Fake AI apps on Apple's App Store stole Facebook logins](https://whatdoiupdate.com/news/fake-meta-ai-apps-2026-12.html): Heads up. Might affect you. Dec 19, 2026.
@@ -45,11 +50,6 @@ Data updated Dec 23, 2026.
 - [HMRC says a 2023 hack took 8.5 million contact records](https://whatdoiupdate.com/news/hmrc-2023-records-2026-12.html): Heads up. Might affect you. Dec 18, 2026.
 - [Coinbase says its ID check vendor was hacked](https://whatdoiupdate.com/news/coinbase-au10tix-2026-12.html): Heads up. Might affect you. Dec 18, 2026.
 - [AMP Bank says home loan customers' ID details were exposed](https://whatdoiupdate.com/news/amp-bank-simpology-2026-12.html): Heads up. Might affect you. Dec 18, 2026.
-- [YAZIO says hackers reached some users' profile data](https://whatdoiupdate.com/news/yazio-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
-- [WellSky home health software is back after a security scare](https://whatdoiupdate.com/news/wellsky-home-health-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
-- [Researchers detail a fixed WeChat no-tap hack](https://whatdoiupdate.com/news/wechat-zero-click-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
-- [Redis says hackers took some Redis Cloud backups](https://whatdoiupdate.com/news/redis-dev-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
-- [Researchers say a card skimmer ran on Lowe's site](https://whatdoiupdate.com/news/lowes-skimmer-2026-12.html): Heads up. Might affect you. Dec 17, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
