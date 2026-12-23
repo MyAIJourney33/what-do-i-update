@@ -1,6 +1,15 @@
 {
  "updated": "2026-12-22",
  "plain": {
+  "CVE-2026-145459": {
+   "title": "Update your iPhone or iPad to 27.3.1",
+   "why": "Apple fixed a flaw it says may have been used in an extremely sophisticated attack on specific people. A booby-trapped file handled during a backup could run code on the device. Fixed Dec 21, 2026: you need iOS or iPadOS 27.3.1 or newer.",
+   "source": "Apple security notes, Dec 21, 2026; CISA, added Dec 22, 2026",
+   "fixed": "iOS and iPadOS 27.3.1 or newer",
+   "links": [
+    "https://support.apple.com/en-us/150281"
+   ]
+  },
   "CVE-2026-125350": {
    "title": "Update Chrome and restart it",
    "why": "Google fixed a flaw hackers are already using. A booby-trapped web page could run code inside your browser. Fixed Nov 9, 2026: you need version 157.0.8103.50 or newer.",
@@ -150,6 +159,56 @@
   }
  },
  "items": [
+  {
+   "id": "xbox-signin-2026-12",
+   "date": "2026-12-22",
+   "title": "Xbox sign-in is back after a server error",
+   "kind": "outage",
+   "affects": [
+    "xbox"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "Not a hack. Xbox Support says a syncing error in its servers stopped many players from signing in on Dec 22. Xbox's status page now shows all services up and running. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Xbox status page, Dec 22, 2026; Xbox Support on X, Dec 22, 2026",
+   "links": [
+    "https://support.xbox.com/en-US/xbox-live-status",
+    "https://x.com/XBOXSupport/status/2135407131851415790"
+   ]
+  },
+  {
+   "id": "starbucks-japan-2026-12",
+   "date": "2026-12-22",
+   "title": "Starbucks Japan says a member site was hacked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have a My Starbucks account in Japan: a stolen admin login was used to read member codes, nicknames and comments on its drink ideas site. Starbucks says passwords, emails, payment details and card balances weren't there, and it never asks for passwords by email or phone.",
+   "if_not": "Nothing for you to do.",
+   "source": "Starbucks Coffee Japan notice, Dec 22, 2026",
+   "links": [
+    "https://www.starbucks.co.jp/notice/20270101/"
+   ]
+  },
+  {
+   "id": "google-messages-rcs-2026-12",
+   "date": "2026-12-21",
+   "title": "Researcher shows a Google Messages no-tap flaw",
+   "kind": "fix",
+   "affects": [
+    "android",
+    "pixel",
+    "samsung-galaxy"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "Not an attack. A researcher showed that one text from an unknown number could run code inside Google Messages on a Pixel. Google has fixed the bug the attack started with, and no attacks have been reported.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Hacker News, Dec 21, 2026",
+   "links": [
+    "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
+   ]
+  },
   {
    "id": "usps-claim-2026-12",
    "date": "2026-12-21",
@@ -971,16 +1030,17 @@
   {
    "id": "icloud-relay-leak-2026-12",
    "date": "2026-12-15",
-   "title": "iOS 27.3 can leak your address past Private Relay",
+   "title": "iOS 27.3.1 fixes the Private Relay address leak",
    "kind": "fix",
    "affects": [
     "iphone"
    ],
    "verdict": "heads_up",
-   "if_affected": "Not a hack. Researchers say iOS 27.3 brought back a bug that can show websites your real internet address even with iCloud Private Relay on. Apple hasn't fixed it yet. The researchers say Lockdown Mode blocks the leak.",
+   "if_affected": "Not a hack. Researchers found iOS 27.3 could show websites your real internet address even with iCloud Private Relay on. Apple fixed it on Dec 21 in iOS 27.3.1. Install the update when your iPhone offers it.",
    "if_not": "Nothing for you to do.",
-   "source": "The Hacker News, Dec 15, 2026",
+   "source": "Apple security notes, Dec 21, 2026; The Hacker News, Dec 15, 2026",
    "links": [
+    "https://support.apple.com/en-us/150281",
     "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html"
    ]
   },
