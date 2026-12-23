@@ -191,6 +191,21 @@
    ]
   },
   {
+   "id": "apple-safepay-claim-2026-12",
+   "date": "2026-12-22",
+   "title": "Ransomware gang claims it stole Apple design files",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "A gang's claim about Apple's internal engineering files, not your devices or Apple account. Apple hasn't commented, and the claim isn't confirmed. Nothing to update.",
+   "source": "Escudo Digital, Dec 22, 2026",
+   "reported_by": "a tech news site",
+   "links": [
+    "https://escudodigital.com/en/cybersecurity/ransomware-gang-claims-apple-data-breach-alleging-theft-of-confidential-blueprints-and-thousands-of-internal-records.html"
+   ]
+  },
+  {
    "id": "ftc-passport-sites-2026-12",
    "date": "2026-12-22",
    "title": "FTC warns of fake passport websites",
@@ -340,11 +355,11 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you're a Rolex customer: a hack. Rolex told Swiss news that an outsider got into its systems and exported customer data, confirmed in early December. Names and email addresses were taken for some customers; it says passwords and payment details weren't. Nothing to update.",
+   "if_affected": "If you're a Rolex customer: a hack. Rolex told Le Temps that an outsider got into some of its systems, and told Swiss news customer data was exported. Names and email addresses were taken for some customers; it says passwords and payment details weren't. Nothing to update.",
    "if_not": "Nothing for you to do.",
-   "source": "VOL.AT, citing Rolex's statement to Blick, Dec 19, 2026; GBHackers on Rolex Australia's notice, Dec 21, 2026",
-   "reported_by": "Austrian news and a security news site",
+   "source": "Le Temps, quoting a Rolex spokeswoman, December 2026; VOL.AT, citing Rolex's statement to Blick, Dec 19, 2026; GBHackers on Rolex Australia's notice, Dec 21, 2026",
    "links": [
+    "https://www.letemps.ch/en/articles/rolex-the-latest-victim-of-an-unprecedented-wave-of-data-theft-sweeping-switzerland",
     "https://www.vol.at/hacker-attackieren-schweizer-uhrenriesen/11684417",
     "https://gbhackers.com/rolex-confirms-data-breach/"
    ]
