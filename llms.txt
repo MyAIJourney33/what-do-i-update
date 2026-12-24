@@ -25,13 +25,18 @@ Data updated Dec 24, 2026.
 
 ## News
 
+- [Microsoft warns of an unfixed Windows file-sharing flaw](https://whatdoiupdate.com/news/windows-smb-flaw-2026-12.html): Heads up. Affects: Windows PC. Dec 23, 2026.
+- [Suntory says a hack exposed staff and drivers' details](https://whatdoiupdate.com/news/suntory-shipping-hack-2026-12.html): Heads up. Might affect you. Dec 23, 2026.
+- [Hackers swapped downloads on five game and software sites](https://whatdoiupdate.com/news/hijacked-download-sites-2026-12.html): Heads up. Might affect you. Dec 23, 2026.
 - [Fidelity says hackers got some UK investors' details](https://whatdoiupdate.com/news/fidelity-intl-uk-2026-12.html): Heads up. Might affect you. Dec 23, 2026.
 - [Hacked news sites tried to break into older iPhones](https://whatdoiupdate.com/news/darksword-news-sites-2026-12.html): Heads up. Affects: iPhone. Dec 23, 2026.
 - [Xbox sign-in is back after a server error](https://whatdoiupdate.com/news/xbox-signin-2026-12.html): Heads up. Affects: Xbox. Dec 22, 2026.
 - [Starbucks Japan says a member site was hacked](https://whatdoiupdate.com/news/starbucks-japan-2026-12.html): Heads up. Might affect you. Dec 22, 2026.
 - [FTC warns of fake passport websites](https://whatdoiupdate.com/news/ftc-passport-sites-2026-12.html): Heads up. Might affect you. Dec 22, 2026.
 - [Ransomware gang claims it stole Apple design files](https://whatdoiupdate.com/news/apple-safepay-claim-2026-12.html): Heads up (unconfirmed). Not home devices. Dec 22, 2026.
+- [Voya says hackers got financial advisors' details](https://whatdoiupdate.com/news/voya-advisors-2026-12.html): Heads up. Might affect you. Dec 21, 2026.
 - [USPS is looking into a hacking group's claim](https://whatdoiupdate.com/news/usps-claim-2026-12.html): Heads up. Might affect you. Dec 21, 2026.
+- [Sompo Japan says a survey vendor hack hit 27M records](https://whatdoiupdate.com/news/sompo-japan-vendor-2026-12.html): Heads up. Might affect you. Dec 21, 2026.
 - [Kansas says hackers took unemployment claimants' data](https://whatdoiupdate.com/news/kansas-unemployment-data-2026-12.html): Heads up. Might affect you. Dec 21, 2026.
 - [Ivanti shut its cloud help desk tools after an incident](https://whatdoiupdate.com/news/ivanti-itsm-2026-12.html): Heads up. Might affect you. Dec 21, 2026.
 - [Researcher shows a Google Messages no-tap flaw](https://whatdoiupdate.com/news/google-messages-rcs-2026-12.html): Heads up. Affects: Android phone (any brand), Google Pixel, Samsung Galaxy. Dec 21, 2026.
@@ -40,16 +45,11 @@ Data updated Dec 24, 2026.
 - [FreshBooks is back after a security threat shutdown](https://whatdoiupdate.com/news/freshbooks-2026-12.html): Heads up. Might affect you. Dec 20, 2026.
 - [Duke and Carnegie Mellon limit online access after attacks](https://whatdoiupdate.com/news/duke-cmu-2026-12.html): Heads up. Might affect you. Dec 20, 2026.
 - [French bank Arkéa's cyber theft put at 220 million euros](https://whatdoiupdate.com/news/credit-mutuel-arkea-2026-12.html): Heads up. Might affect you. Dec 20, 2026.
+- [Portugal's biggest bank paused its app after an attack](https://whatdoiupdate.com/news/cgd-portugal-2026-12.html): Heads up. Might affect you. Dec 20, 2026.
 - [Rolex says some customers' details were taken](https://whatdoiupdate.com/news/rolex-2026-12.html): Heads up. Might affect you. Dec 19, 2026.
 - [Cyberattack disrupts Libyan government websites](https://whatdoiupdate.com/news/libya-state-sites-2026-12.html): Heads up. Not home devices. Dec 19, 2026.
 - [Kmart Australia says a marketing vendor was hacked](https://whatdoiupdate.com/news/kmart-yotpo-2026-12.html): Heads up. Might affect you. Dec 19, 2026.
 - [Fake AI apps on Apple's App Store stole Facebook logins](https://whatdoiupdate.com/news/fake-meta-ai-apps-2026-12.html): Heads up. Might affect you. Dec 19, 2026.
-- [Eurostar says a supplier hack exposed passenger details](https://whatdoiupdate.com/news/eurostar-2026-12.html): Heads up. Might affect you. Dec 19, 2026.
-- [Aldi Australia says some internal systems were hit](https://whatdoiupdate.com/news/aldi-au-2026-12.html): Heads up. Not home devices. Dec 19, 2026.
-- [Quest Diagnostics says a hacker reached a lab system](https://whatdoiupdate.com/news/quest-lsm-2026-12.html): Heads up. Might affect you. Dec 18, 2026.
-- [Hackers hit Poland's Orlen and Tauron energy firms](https://whatdoiupdate.com/news/orlen-tauron-2026-12.html): Heads up. Might affect you. Dec 18, 2026.
-- [OhioHealth says a hacker copied patient data in July](https://whatdoiupdate.com/news/ohiohealth-2026-12.html): Heads up. Might affect you. Dec 18, 2026.
-- [Nojima says 18 million mobile members' data leaked](https://whatdoiupdate.com/news/nojima-mobile-2026-12.html): Heads up. Might affect you. Dec 18, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
