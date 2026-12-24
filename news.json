@@ -1329,11 +1329,12 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you send or get parcels with Australia Post: data stolen in its hack is now being offered for sale online. It says customer data was names, addresses and emails, with no bank or card details. It says watch for scams, and you can call its enquiry line to check if you're affected.",
+   "if_affected": "If you send or get parcels with Australia Post: data stolen in its hack is now being offered for sale online. It says customer data was names, addresses and emails, with no bank or card details. It says watch for scams, and you can call its enquiry line to check if you're affected. Australia's government blames offshore criminals after money, not a foreign government, and advises passkeys, multi-factor sign-in and updating software.",
    "if_not": "Nothing for you to do.",
-   "source": "Australia Post statement, Dec 14, 2026",
+   "source": "Australia Post statement, Dec 14, 2026; Prime Minister of Australia, press conference with the Australian Signals Directorate, Dec 22, 2026",
    "links": [
-    "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident"
+    "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident",
+    "https://www.pm.gov.au/media/press-conference-sydney-42"
    ]
   },
   {
@@ -1376,11 +1377,12 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you shop with Woolworths in Australia or New Zealand: this follows the hack. Woolworths says online shopping returns in stages in the new year; some products can be delivered through DoorDash meanwhile. Stores are open with some gaps. It says credit cards weren't accessed and warns of scam messages using its name.",
+   "if_affected": "If you shop with Woolworths in Australia or New Zealand: this follows the hack. Woolworths says online shopping returns in stages in the new year; some products can be delivered through DoorDash meanwhile. Stores are open with some gaps. It says credit cards weren't accessed and warns of scam messages using its name. Australia's government blames offshore criminals after money, not a foreign government, and advises passkeys, multi-factor sign-in and updating software.",
    "if_not": "Nothing for you to do.",
-   "source": "Woolworths Group CEO update, Dec 16, 2026; BleepingComputer, Dec 15, 2026",
+   "source": "Woolworths Group CEO update, Dec 16, 2026; Prime Minister of Australia, press conference with the Australian Signals Directorate, Dec 22, 2026; BleepingComputer, Dec 15, 2026",
    "links": [
     "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-Woolworths-Group-provides-further-update-on-criminal-cyber-incidents.html",
+    "https://www.pm.gov.au/media/press-conference-sydney-42",
     "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
    ]
   },
