@@ -160,6 +160,130 @@
  },
  "items": [
   {
+   "id": "matchworks-2026-12",
+   "date": "2026-12-23",
+   "title": "Job agency MatchWorks says hackers took client files",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're a MatchWorks client in Australia: this was a hack. MatchWorks says files with client details were downloaded and it has emailed everyone affected; no email means your data wasn't involved. It says it will never ask for your password, and to check any contact through its official website.",
+   "if_not": "Nothing for you to do.",
+   "source": "MatchWorks data breach notice, Dec 23, 2026 (updated Dec 24)",
+   "links": [
+    "https://www.matchworks.com.au/news/data-breach-december-2026/"
+   ]
+  },
+  {
+   "id": "asic-holiday-pause-2026-12",
+   "date": "2026-12-23",
+   "title": "Australia's ASIC paused its online services until Jan 4",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you deal with an Australian company register: this isn't a hack. ASIC took its registers, searches and online lodging offline from Dec 23 to Jan 4 on government cyber advice. It says it won't charge late fees for deadlines missed because of the pause. Some employment department systems are also offline.",
+   "if_not": "Nothing for you to do.",
+   "source": "ASIC service availability notice, Dec 23, 2026; BleepingComputer, Dec 24, 2026",
+   "links": [
+    "https://www.asic.gov.au/online-services/online-services-information-and-support/service-availability",
+    "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
+   ]
+  },
+  {
+   "id": "casio-yotpo-2026-12",
+   "date": "2026-12-22",
+   "title": "Casio says a reviews vendor hack exposed shoppers' details",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've shopped at Casio's online stores in the US, UK or Japan: this was a hack at Yotpo, its reviews vendor. Casio says names, emails and phone numbers may be exposed, not card details. It says to watch for fake order messages and contact stores through official channels.",
+   "if_not": "Nothing for you to do.",
+   "source": "Casio notice, Dec 22, 2026",
+   "links": [
+    "https://world.casio.com/news/2026/1222-yotpo/",
+    "https://www.casio.co.jp/release/2026/1222-yotpo/"
+   ]
+  },
+  {
+   "id": "anaconda-2026-12",
+   "date": "2026-12-22",
+   "title": "Anaconda says a hacker reached users' names and emails",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have an Anaconda account (the Python tools): this was a hack. Anaconda says names and emails were reached, with no sign they were taken, and its software wasn't changed. It reset package-site access tokens, so you may need new ones, and warns of fake messages using its name.",
+   "if_not": "Nothing for you to do.",
+   "source": "Anaconda security incident notice, Dec 22, 2026",
+   "links": [
+    "https://www.anaconda.com/blog/anaconda-security-incident"
+   ]
+  },
+  {
+   "id": "erie-insurance-2026-12",
+   "date": "2026-12-21",
+   "title": "Erie Insurance says hackers took policy and claims data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're insured with Erie: this was a hack. Erie told regulators some policy and claims information was taken. Its online accounts and app are down for now; Insurance Journal reports Erie will accept late payments and says to report claims through your Erie agent.",
+   "if_not": "Nothing for you to do.",
+   "source": "Erie Indemnity SEC filing (8-K), Dec 21, 2026; Insurance Journal, Dec 22, 2026",
+   "links": [
+    "https://www.sec.gov/Archives/edgar/data/922621/000162828026080658/erie-20261216.htm",
+    "https://www.insurancejournal.com/news/national/2026/12/22/896770.htm"
+   ]
+  },
+  {
+   "id": "wyoming-state-sites-2026-12",
+   "date": "2026-12-20",
+   "title": "Wyoming took state websites offline after a cyberattack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use Wyoming state websites: this was a hack. Governor Gordon's office says the governor's site and several Secretary of State online services were taken offline as a precaution, and there's no sign personal information was taken. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Office of the Governor of Wyoming, news release, Dec 20, 2026",
+   "links": [
+    "https://content.govdelivery.com/accounts/WYGOV/bulletins/43719bf"
+   ]
+  },
+  {
+   "id": "lastpass-phishing-2026-12",
+   "date": "2026-12-18",
+   "title": "LastPass warns of fake security emails",
+   "kind": "scam",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use LastPass: this is a scam, not a hack of LastPass. LastPass says fake security emails lead to a lookalike sign-in page that steals your master password and codes. It says don't click the link, and nobody at LastPass will ever ask for your master password.",
+   "if_not": "Nothing for you to do.",
+   "source": "LastPass blog, Dec 18, 2026",
+   "links": [
+    "https://blog.lastpass.com/posts/limolane-phishing-campaign"
+   ]
+  },
+  {
+   "id": "ikea-yotpo-2026-12",
+   "date": "2026-12-17",
+   "title": "IKEA says its reviews vendor Yotpo was breached",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've left a review on IKEA's website: this was a hack at Yotpo, which runs IKEA's reviews. IKEA says a breach happened in Yotpo's systems and it is informing affected customers. It hasn't said what details were involved.",
+   "if_not": "Nothing for you to do.",
+   "source": "Ingka Group (IKEA) statement, Dec 17, 2026; Yotpo security notice, Dec 14, 2026",
+   "links": [
+    "https://www.ingka.com/newsroom/corporate-statements/third-party-data-security-incident-yotpo/",
+    "https://www.yotpo.com/blog/notice-of-security-incident.md"
+   ]
+  },
+  {
    "id": "suntory-shipping-hack-2026-12",
    "date": "2026-12-23",
    "title": "Suntory says a hack exposed staff and drivers' details",
