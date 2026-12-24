@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "plain": {
   "CVE-2026-145459": {
    "title": "Update your iPhone or iPad to 27.3.1",
@@ -187,6 +187,21 @@
    "source": "Nojima notice, Dec 18, 2026",
    "links": [
     "https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf"
+   ]
+  },
+  {
+   "id": "credit-mutuel-arkea-2026-12",
+   "date": "2026-12-20",
+   "title": "French bank Arkéa's cyber theft put at 220 million euros",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank with Crédit Mutuel Arkéa in France: this was a hack. Reuters says prosecutors put the money stolen from the bank at 220 million euros, through a flaw at an IT provider, and nine people are under investigation. Reuters doesn't say customers' accounts were touched. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters, Dec 20, 2026",
+   "links": [
+    "https://whtc.com/2026/12/20/french-prosecutors-put-credit-mutuel-arkea-cyber-heist-at-220-million-euros-les-echos-reports/"
    ]
   },
   {

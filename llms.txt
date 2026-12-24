@@ -39,6 +39,7 @@ Data updated Dec 24, 2026.
 - [Australia's Home Affairs took some online forms offline](https://whatdoiupdate.com/news/home-affairs-au-2026-12.html): Heads up. Might affect you. Dec 20, 2026.
 - [FreshBooks is back after a security threat shutdown](https://whatdoiupdate.com/news/freshbooks-2026-12.html): Heads up. Might affect you. Dec 20, 2026.
 - [Duke and Carnegie Mellon limit online access after attacks](https://whatdoiupdate.com/news/duke-cmu-2026-12.html): Heads up. Might affect you. Dec 20, 2026.
+- [French bank Arkéa's cyber theft put at 220 million euros](https://whatdoiupdate.com/news/credit-mutuel-arkea-2026-12.html): Heads up. Might affect you. Dec 20, 2026.
 - [Rolex says some customers' details were taken](https://whatdoiupdate.com/news/rolex-2026-12.html): Heads up. Might affect you. Dec 19, 2026.
 - [Cyberattack disrupts Libyan government websites](https://whatdoiupdate.com/news/libya-state-sites-2026-12.html): Heads up. Not home devices. Dec 19, 2026.
 - [Kmart Australia says a marketing vendor was hacked](https://whatdoiupdate.com/news/kmart-yotpo-2026-12.html): Heads up. Might affect you. Dec 19, 2026.
@@ -49,7 +50,6 @@ Data updated Dec 24, 2026.
 - [Hackers hit Poland's Orlen and Tauron energy firms](https://whatdoiupdate.com/news/orlen-tauron-2026-12.html): Heads up. Might affect you. Dec 18, 2026.
 - [OhioHealth says a hacker copied patient data in July](https://whatdoiupdate.com/news/ohiohealth-2026-12.html): Heads up. Might affect you. Dec 18, 2026.
 - [Nojima says 18 million mobile members' data leaked](https://whatdoiupdate.com/news/nojima-mobile-2026-12.html): Heads up. Might affect you. Dec 18, 2026.
-- [HMRC says a 2023 hack took 8.5 million contact records](https://whatdoiupdate.com/news/hmrc-2023-records-2026-12.html): Heads up. Might affect you. Dec 18, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
