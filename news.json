@@ -160,6 +160,114 @@
  },
  "items": [
   {
+   "id": "suntory-shipping-hack-2026-12",
+   "date": "2026-12-23",
+   "title": "Suntory says a hack exposed staff and drivers' details",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you work for Suntory in Japan, are an employee's family member, or drive for its delivery contractors: this was a hack. Suntory says about 3,000 drivers' names and phone numbers leaked, and staff and family details may have. It says to be careful with unexpected contact.",
+   "if_not": "Nothing for you to do.",
+   "source": "Suntory notice, Dec 23, 2026",
+   "links": [
+    "https://www.suntory.co.jp/note/detail/261223_008220.html"
+   ]
+  },
+  {
+   "id": "suntory-cloud-2026-12",
+   "date": "2026-12-18",
+   "title": "Suntory says a cloud hack took staff and user emails",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have a Suntory Account in Japan, applied for a 2026 Suntory graduate job, or work there: this was a hack. Suntory says names, emails and some phone numbers of about 117,000 people were taken, but no payment details, and it hasn't seen them misused.",
+   "if_not": "Nothing for you to do.",
+   "source": "Suntory notice, Dec 18, 2026",
+   "links": [
+    "https://www.suntory.co.jp/note/detail/261218_008214.html"
+   ]
+  },
+  {
+   "id": "sompo-japan-vendor-2026-12",
+   "date": "2026-12-21",
+   "title": "Sompo Japan says a survey vendor hack hit 27M records",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have Sompo Japan insurance: this was a hack of a survey vendor, not Sompo's own systems. Sompo says names, contact details, policy numbers and some birth dates may be exposed, not bank or card details. It says to watch for calls or emails pretending to be Sompo.",
+   "if_not": "Nothing for you to do.",
+   "source": "Sompo Japan Insurance notice, Dec 21, 2026; SecurityWeek, Dec 23, 2026",
+   "links": [
+    "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261221_1.pdf",
+    "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/"
+   ]
+  },
+  {
+   "id": "voya-advisors-2026-12",
+   "date": "2026-12-21",
+   "title": "Voya says hackers got financial advisors' details",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're a financial advisor who uses Voya's online portals: this was a hack. Voya says a significant number of advisors' personal information was taken and it's offering free credit monitoring. It says customer funds stayed secure and account access wasn't disrupted.",
+   "if_not": "Nothing for you to do.",
+   "source": "Voya Financial SEC filing, Dec 21, 2026; SecurityWeek, Dec 23, 2026",
+   "links": [
+    "https://www.sec.gov/Archives/edgar/data/0001535929/000153592926000202/voya-20261221.htm",
+    "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
+   ]
+  },
+  {
+   "id": "cgd-portugal-2026-12",
+   "date": "2026-12-20",
+   "title": "Portugal's biggest bank paused its app after an attack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank with Caixa Geral de Depósitos in Portugal: this was a cyberattack. Reuters says the bank paused its website and app, cards kept working, and it found no sign customers' data or accounts were breached. The bank says to be wary of anyone mentioning the attack and asking for personal info.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters, Dec 21, 2026",
+   "links": [
+    "https://srnnews.com/portugals-caixa-geral-de-depositos-targeted-by-cyberattack/"
+   ]
+  },
+  {
+   "id": "windows-smb-flaw-2026-12",
+   "date": "2026-12-23",
+   "title": "Microsoft warns of an unfixed Windows file-sharing flaw",
+   "kind": "fix",
+   "affects": [
+    "windows"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "Not a hack. Microsoft says a Windows 11 file-sharing flaw was made public before a fix was ready. It says it hasn't seen it used and is working on an update. Nothing to install yet.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Hacker News, Dec 24, 2026",
+   "links": [
+    "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+   ]
+  },
+  {
+   "id": "hijacked-download-sites-2026-12",
+   "date": "2026-12-23",
+   "title": "Hackers swapped downloads on five game and software sites",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you downloaded games or software from Vimm's Lair, MyRealGames, Ziperto, Windows10Download or ETS2World: this was a hack. Researchers at Censys say an attacker swapped some download links for Windows malware that gives remote control. They gave no dates, and the sites haven't commented.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Hacker News, Dec 23, 2026",
+   "links": [
+    "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+   ]
+  },
+  {
    "id": "kansas-unemployment-data-2026-12",
    "date": "2026-12-21",
    "title": "Kansas says hackers took unemployment claimants' data",
