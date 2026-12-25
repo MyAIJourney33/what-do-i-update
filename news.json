@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "plain": {
   "CVE-2026-145459": {
    "title": "Update your iPhone or iPad to 27.3.1",
@@ -159,6 +159,21 @@
   }
  },
  "items": [
+  {
+   "id": "quickfetch-skimmer-2026-12",
+   "date": "2026-12-23",
+   "title": "Card-stealing code hit DigiCert's checkout and store scripts",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you shopped online at DigiCert, Barnes & Noble, SparkNotes, Paper Source, Music & Arts or Musician's Friend around Dec 21 to 22: this was a hack. Researchers at Sansec say card-stealing code hit DigiCert's checkout, and scripts on the other sites were tampered with and cleaned the same day.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 23, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+   ]
+  },
   {
    "id": "suntory-shipping-hack-2026-12",
    "date": "2026-12-23",
