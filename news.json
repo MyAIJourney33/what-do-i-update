@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "plain": {
   "CVE-2026-145459": {
    "title": "Update your iPhone or iPad to 27.3.1",
@@ -159,6 +159,22 @@
   }
  },
  "items": [
+  {
+   "id": "yahoo-mail-outage-2026-12",
+   "date": "2026-12-24",
+   "title": "Yahoo Mail went down in Europe on Christmas Eve",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use Yahoo Mail: this wasn't a hack. Yahoo told the Daily Mail a power cut at a data centre in Dublin knocked out Yahoo Mail for some users in Europe, and that service was recovering. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Daily Mail (via NewsBreak), Dec 24, 2026",
+   "reported_by": "a UK newspaper",
+   "links": [
+    "https://www.newsbreak.com/daily-mail-560402/5089352619200-yahoo-outage-sees-millions-locked-out-of-their-emails-on-christmas-eve"
+   ]
+  },
   {
    "id": "matchworks-2026-12",
    "date": "2026-12-23",

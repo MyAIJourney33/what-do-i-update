@@ -25,6 +25,7 @@ Data updated Dec 25, 2026.
 
 ## News
 
+- [Yahoo Mail went down in Europe on Christmas Eve](https://whatdoiupdate.com/news/yahoo-mail-outage-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
 - [Microsoft warns of an unfixed Windows file-sharing flaw](https://whatdoiupdate.com/news/windows-smb-flaw-2026-12.html): Heads up. Affects: Windows PC. Dec 23, 2026.
 - [Suntory says a hack exposed staff and drivers' details](https://whatdoiupdate.com/news/suntory-shipping-hack-2026-12.html): Heads up. Might affect you. Dec 23, 2026.
 - [Job agency MatchWorks says hackers took client files](https://whatdoiupdate.com/news/matchworks-2026-12.html): Heads up. Might affect you. Dec 23, 2026.
@@ -49,7 +50,6 @@ Data updated Dec 25, 2026.
 - [Wyoming took state websites offline after a cyberattack](https://whatdoiupdate.com/news/wyoming-state-sites-2026-12.html): Heads up. Might affect you. Dec 20, 2026.
 - [Australia's Home Affairs took some online forms offline](https://whatdoiupdate.com/news/home-affairs-au-2026-12.html): Heads up. Might affect you. Dec 20, 2026.
 - [FreshBooks is back after a security threat shutdown](https://whatdoiupdate.com/news/freshbooks-2026-12.html): Heads up. Might affect you. Dec 20, 2026.
-- [Duke and Carnegie Mellon limit online access after attacks](https://whatdoiupdate.com/news/duke-cmu-2026-12.html): Heads up. Might affect you. Dec 20, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
