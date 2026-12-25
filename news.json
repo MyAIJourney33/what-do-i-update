@@ -160,6 +160,68 @@
  },
  "items": [
   {
+   "id": "supre-skimming-2026-12",
+   "date": "2026-12-24",
+   "title": "Supré shoppers' card details stolen in a website hack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bought from Supré online since Nov 10: this was a hack. ABC News says card-stealing code on its checkout took full card details and contact info from more than 32,000 customers until Dec 24. Supré says it told those customers and its site is now secure.",
+   "if_not": "Nothing for you to do.",
+   "source": "ABC News (Australia), Dec 24, 2026",
+   "links": [
+    "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746"
+   ]
+  },
+  {
+   "id": "bank-of-india-2026-12",
+   "date": "2026-12-24",
+   "title": "Bank of India paused online transfers after an attack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank with Bank of India: Indian news sites say the bank paused online transfers and adding new payees on Dec 24 after an attempted attack, and suspects a few customers' logins were exposed. It hasn't said when the services return.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Week, Dec 25, 2026",
+   "reported_by": "Indian news sites",
+   "links": [
+    "https://www.theweek.in/news/biz-tech/2026/12/25/bank-of-india-cyber-incident-digital-banking-outage.html"
+   ]
+  },
+  {
+   "id": "france-fines-site-2026-12",
+   "date": "2026-12-24",
+   "title": "France paused online fine payments after a hack claim",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you pay French traffic fines online: France paused online fine payments on Dec 24 after a hack claim. The Interior Ministry says nothing shows its fine agency was breached and no personal data is involved. It also confirmed a break-in at fewer than 20 staff accounts.",
+   "if_not": "Nothing for you to do.",
+   "source": "RFI with AFP (via Yahoo Actualités), Dec 24, 2026",
+   "reported_by": "French radio RFI and AFP",
+   "links": [
+    "https://fr.news.yahoo.com/france-syst%C3%A8me-messagerie-minist%C3%A8re-lint%C3%A9rieur-223718476.html"
+   ]
+  },
+  {
+   "id": "quickfetch-skimmer-2026-12",
+   "date": "2026-12-23",
+   "title": "Card-stealing code hit DigiCert's checkout and store scripts",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you shopped online at DigiCert, Barnes & Noble, SparkNotes, Paper Source, Music & Arts or Musician's Friend around Dec 21 to 22: this was a hack. Researchers at Sansec say card-stealing code hit DigiCert's checkout, and scripts on the other sites were tampered with and cleaned the same day.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 23, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+   ]
+  },
+  {
    "id": "yahoo-mail-outage-2026-12",
    "date": "2026-12-24",
    "title": "Yahoo Mail went down in Europe on Christmas Eve",
