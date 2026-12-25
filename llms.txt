@@ -4,7 +4,7 @@
 
 Alerts come from CISA's Known Exploited Vulnerabilities catalog (flaws used in real attacks), refreshed hourly. News items lead with the maker's or a government's own notice; items not yet confirmed by the company or an agency are labeled Unconfirmed. We never send download links.
 
-Data updated Dec 24, 2026.
+Data updated Dec 25, 2026.
 
 ## Current alerts
 
@@ -13,7 +13,7 @@ Data updated Dec 24, 2026.
 - [Make sure Chrome is up to date](https://whatdoiupdate.com/alerts/make-sure-chrome-is-up-to-date-cve-2024-3157.html): Do now: hackers are using this flaw. Affects Chromebook, Chrome, Microsoft Edge, Brave, Opera or Vivaldi. Added Dec 16, 2026.
 - [Make sure your Apple devices are up to date](https://whatdoiupdate.com/alerts/make-sure-your-apple-devices-are-up-to-date-cve-2022-32793.html): Do now: hackers are using this flaw. Affects iPhone, iPad, Apple Watch, Apple TV, Mac. Added Dec 16, 2026.
 - [Make sure your Apple devices are up to date](https://whatdoiupdate.com/alerts/make-sure-your-apple-devices-are-up-to-date-cve-2022-26771.html): Do now: hackers are using this flaw. Affects iPhone, iPad, Apple Watch, Apple TV. Added Dec 16, 2026.
-- [Install Windows' emergency update and restart](https://whatdoiupdate.com/alerts/install-windows-emergency-update-and-restart-cve-2026-105519.html): Do now: hackers are using this flaw. Affects Windows PC. Added Dec 10, 2026.
+- [Install Windows' emergency update and restart](https://whatdoiupdate.com/alerts/install-windows-emergency-update-and-restart-cve-2026-105519.html): Update this week: hackers are using this flaw. Affects Windows PC. Added Dec 10, 2026.
 - [Update WhatsApp on Android](https://whatdoiupdate.com/alerts/update-whatsapp-on-android-cve-2026-23871.html): Update this week: hackers are using this flaw. Affects WhatsApp. Added Dec 9, 2026.
 - [Install Windows' December update](https://whatdoiupdate.com/alerts/install-windows-december-update-cve-2026-142748.html): Update this week: hackers are using this flaw. Affects Windows PC. Added Dec 9, 2026.
 - [Update your Synology drive](https://whatdoiupdate.com/alerts/update-your-synology-drive-cve-2024-10441.html): Update this week: hackers are using this flaw. Affects Synology drives (DSM and BeeStation). Added Nov 18, 2026.
