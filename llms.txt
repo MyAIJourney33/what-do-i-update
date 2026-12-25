@@ -25,6 +25,11 @@ Data updated Dec 25, 2026.
 
 ## News
 
+- [Italy's Nexi says hackers stole card payment data](https://whatdoiupdate.com/news/nexi-card-data-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
+- [South Korea's customs site hack hit 860,000 travelers](https://whatdoiupdate.com/news/korea-customs-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
+- [Coinbase says a bug let someone take company cash](https://whatdoiupdate.com/news/coinbase-deposit-bug-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
+- [Backdoor found in a Linux tool on Ubuntu 26.10](https://whatdoiupdate.com/news/anacron-backdoor-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
+- [ZeroTier says hackers got into its systems](https://whatdoiupdate.com/news/zerotier-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
 - [Yahoo Mail went down in Europe on Christmas Eve](https://whatdoiupdate.com/news/yahoo-mail-outage-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
 - [Supré shoppers' card details stolen in a website hack](https://whatdoiupdate.com/news/supre-skimming-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
 - [France paused online fine payments after a hack claim](https://whatdoiupdate.com/news/france-fines-site-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
@@ -45,11 +50,6 @@ Data updated Dec 25, 2026.
 - [Anaconda says a hacker reached users' names and emails](https://whatdoiupdate.com/news/anaconda-2026-12.html): Heads up. Might affect you. Dec 22, 2026.
 - [Voya says hackers got financial advisors' details](https://whatdoiupdate.com/news/voya-advisors-2026-12.html): Heads up. Might affect you. Dec 21, 2026.
 - [USPS is looking into a hacking group's claim](https://whatdoiupdate.com/news/usps-claim-2026-12.html): Heads up. Might affect you. Dec 21, 2026.
-- [Sompo Japan says a survey vendor hack hit 27M records](https://whatdoiupdate.com/news/sompo-japan-vendor-2026-12.html): Heads up. Might affect you. Dec 21, 2026.
-- [Kansas says hackers took unemployment claimants' data](https://whatdoiupdate.com/news/kansas-unemployment-data-2026-12.html): Heads up. Might affect you. Dec 21, 2026.
-- [Ivanti shut its cloud help desk tools after an incident](https://whatdoiupdate.com/news/ivanti-itsm-2026-12.html): Heads up. Might affect you. Dec 21, 2026.
-- [Researcher shows a Google Messages no-tap flaw](https://whatdoiupdate.com/news/google-messages-rcs-2026-12.html): Heads up. Affects: Android phone (any brand), Google Pixel, Samsung Galaxy. Dec 21, 2026.
-- [FTC warns of fake brand ads with too-good prices](https://whatdoiupdate.com/news/ftc-holiday-ads-2026-12.html): Heads up. Might affect you. Dec 21, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 

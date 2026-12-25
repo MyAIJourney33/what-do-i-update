@@ -160,6 +160,81 @@
  },
  "items": [
   {
+   "id": "zerotier-2026-12",
+   "date": "2026-12-24",
+   "title": "ZeroTier says hackers got into its systems",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use ZeroTier: this was a hack. ZeroTier says intruders were in its systems Dec 18 to 22 and may have reached keys that run hosted networks. It says to make new networks and move devices, reset two-step login, and look for devices you don't know.",
+   "if_not": "Nothing for you to do.",
+   "source": "ZeroTier status page, Dec 24, 2026",
+   "links": [
+    "https://status.zerotier.com/posts/details/PEAUZTB"
+   ]
+  },
+  {
+   "id": "coinbase-deposit-bug-2026-12",
+   "date": "2026-12-25",
+   "title": "Coinbase says a bug let someone take company cash",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use Coinbase: The Hacker News says Coinbase found a deposit bug on Christmas morning that someone used to take a small amount of its own cash. Coinbase says it fixed the bug and customer funds weren't affected. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Hacker News, Dec 25, 2026",
+   "links": [
+    "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+   ]
+  },
+  {
+   "id": "nexi-card-data-2026-12",
+   "date": "2026-12-25",
+   "title": "Italy's Nexi says hackers stole card payment data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have a card or pay with cards in Italy: this was a hack. Reuters says payments company Nexi confirmed card details from transactions were stolen, with security codes in a few cases. Nexi says to watch for charges you don't know and report them to your bank.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters, Dec 25, 2026",
+   "links": [
+    "https://whtc.com/2026/12/25/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says/"
+   ]
+  },
+  {
+   "id": "korea-customs-2026-12",
+   "date": "2026-12-25",
+   "title": "South Korea's customs site hack hit 860,000 travelers",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you filled in South Korea's online customs form for travelers: this was a hack. Reuters says names, birth dates, part of passport numbers and declaration details of about 860,000 people may be exposed. The agency says it will contact everyone affected.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters (via Al Jazeera), Dec 25, 2026",
+   "links": [
+    "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea"
+   ]
+  },
+  {
+   "id": "anacron-backdoor-2026-12",
+   "date": "2026-12-25",
+   "title": "Backdoor found in a Linux tool on Ubuntu 26.10",
+   "kind": "fix",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you run Ubuntu 26.10, Kali Linux, or Debian testing or unstable: BleepingComputer says Google found hidden code in the anacron package that could give a local user full control. It's unclear if it was used. It says to update anacron to 2.3-53.1 or newer.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 25, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+   ]
+  },
+  {
    "id": "supre-skimming-2026-12",
    "date": "2026-12-24",
    "title": "Supré shoppers' card details stolen in a website hack",
