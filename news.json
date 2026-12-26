@@ -182,10 +182,11 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you use Coinbase: The Hacker News says Coinbase found a deposit bug on Christmas morning that someone used to take a small amount of its own cash. Coinbase says it fixed the bug and customer funds weren't affected. Nothing to update.",
+   "if_affected": "If you use Coinbase: Coinbase says a deposit bug found on Christmas morning was used to take a small amount of its own company cash. It says the bug is fixed, nobody got into its systems or accounts, and customer funds weren't affected. Nothing to update.",
    "if_not": "Nothing for you to do.",
-   "source": "The Hacker News, Dec 25, 2026",
+   "source": "Coinbase Support on X, Dec 25, 2026; The Hacker News, Dec 25, 2026",
    "links": [
+    "https://x.com/CoinbaseSupport/status/2136434487609184487",
     "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
    ]
   },
@@ -279,6 +280,22 @@
    "reported_by": "French radio RFI and AFP",
    "links": [
     "https://fr.news.yahoo.com/france-syst%C3%A8me-messagerie-minist%C3%A8re-lint%C3%A9rieur-223718476.html"
+   ]
+  },
+  {
+   "id": "indian-bank-2026-12",
+   "date": "2026-12-23",
+   "title": "Indian Bank shut online banking after bot traffic",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank with Indian Bank: an Indian news agency says the bank turned off internet banking for a time after a flood of malicious bot traffic, and it was back early Dec 23. Its IndSMART app kept working. The report doesn't say any data or money was taken.",
+   "if_not": "Nothing for you to do.",
+   "source": "IANS (via NewKerala), Dec 24, 2026",
+   "reported_by": "an Indian news agency",
+   "links": [
+    "https://www.newkerala.com/news/a/indian-bank-restores-internet-banking-services-after-bot-based-404.htm"
    ]
   },
   {

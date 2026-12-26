@@ -38,6 +38,7 @@ Data updated Dec 25, 2026.
 - [Suntory says a hack exposed staff and drivers' details](https://whatdoiupdate.com/news/suntory-shipping-hack-2026-12.html): Heads up. Might affect you. Dec 23, 2026.
 - [Card-stealing code hit DigiCert's checkout and store scripts](https://whatdoiupdate.com/news/quickfetch-skimmer-2026-12.html): Heads up. Might affect you. Dec 23, 2026.
 - [Job agency MatchWorks says hackers took client files](https://whatdoiupdate.com/news/matchworks-2026-12.html): Heads up. Might affect you. Dec 23, 2026.
+- [Indian Bank shut online banking after bot traffic](https://whatdoiupdate.com/news/indian-bank-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 23, 2026.
 - [Hackers swapped downloads on five game and software sites](https://whatdoiupdate.com/news/hijacked-download-sites-2026-12.html): Heads up. Might affect you. Dec 23, 2026.
 - [Fidelity says hackers got some UK investors' details](https://whatdoiupdate.com/news/fidelity-intl-uk-2026-12.html): Heads up. Might affect you. Dec 23, 2026.
 - [Hacked news sites tried to break into older iPhones](https://whatdoiupdate.com/news/darksword-news-sites-2026-12.html): Heads up. Affects: iPhone. Dec 23, 2026.
@@ -49,7 +50,6 @@ Data updated Dec 25, 2026.
 - [Ransomware gang claims it stole Apple design files](https://whatdoiupdate.com/news/apple-safepay-claim-2026-12.html): Heads up (unconfirmed). Not home devices. Dec 22, 2026.
 - [Anaconda says a hacker reached users' names and emails](https://whatdoiupdate.com/news/anaconda-2026-12.html): Heads up. Might affect you. Dec 22, 2026.
 - [Voya says hackers got financial advisors' details](https://whatdoiupdate.com/news/voya-advisors-2026-12.html): Heads up. Might affect you. Dec 21, 2026.
-- [USPS is looking into a hacking group's claim](https://whatdoiupdate.com/news/usps-claim-2026-12.html): Heads up. Might affect you. Dec 21, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
