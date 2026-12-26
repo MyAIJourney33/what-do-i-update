@@ -25,6 +25,7 @@ Data updated Dec 26, 2026.
 
 ## News
 
+- [Greek bank Snappi says 20,737 customers' data may be exposed](https://whatdoiupdate.com/news/snappi-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
 - [Italy's Nexi says hackers stole card payment data](https://whatdoiupdate.com/news/nexi-card-data-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
 - [South Korea's customs site hack hit 860,000 travelers](https://whatdoiupdate.com/news/korea-customs-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
 - [Coinbase says a bug let someone take company cash](https://whatdoiupdate.com/news/coinbase-deposit-bug-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
@@ -32,12 +33,14 @@ Data updated Dec 26, 2026.
 - [ZeroTier says hackers got into its systems](https://whatdoiupdate.com/news/zerotier-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
 - [Yahoo Mail went down in Europe on Christmas Eve](https://whatdoiupdate.com/news/yahoo-mail-outage-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
 - [Supré shoppers' card details stolen in a website hack](https://whatdoiupdate.com/news/supre-skimming-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
+- [NHG Health hack exposed 1.1M Singapore residents' details](https://whatdoiupdate.com/news/nhg-health-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
 - [France paused online fine payments after a hack claim](https://whatdoiupdate.com/news/france-fines-site-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
 - [Bank of India paused online transfers after an attack](https://whatdoiupdate.com/news/bank-of-india-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
 - [Microsoft warns of an unfixed Windows file-sharing flaw](https://whatdoiupdate.com/news/windows-smb-flaw-2026-12.html): Heads up. Affects: Windows PC. Dec 23, 2026.
 - [Suntory says a hack exposed staff and drivers' details](https://whatdoiupdate.com/news/suntory-shipping-hack-2026-12.html): Heads up. Might affect you. Dec 23, 2026.
 - [Card-stealing code hit DigiCert's checkout and store scripts](https://whatdoiupdate.com/news/quickfetch-skimmer-2026-12.html): Heads up. Might affect you. Dec 23, 2026.
 - [Job agency MatchWorks says hackers took client files](https://whatdoiupdate.com/news/matchworks-2026-12.html): Heads up. Might affect you. Dec 23, 2026.
+- [KFC Japan says app members' details may have leaked](https://whatdoiupdate.com/news/kfc-japan-2026-12.html): Heads up. Might affect you. Dec 23, 2026.
 - [Indian Bank shut online banking after bot traffic](https://whatdoiupdate.com/news/indian-bank-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 23, 2026.
 - [Hackers swapped downloads on five game and software sites](https://whatdoiupdate.com/news/hijacked-download-sites-2026-12.html): Heads up. Might affect you. Dec 23, 2026.
 - [Fidelity says hackers got some UK investors' details](https://whatdoiupdate.com/news/fidelity-intl-uk-2026-12.html): Heads up. Might affect you. Dec 23, 2026.
@@ -47,9 +50,6 @@ Data updated Dec 26, 2026.
 - [Starbucks Japan says a member site was hacked](https://whatdoiupdate.com/news/starbucks-japan-2026-12.html): Heads up. Might affect you. Dec 22, 2026.
 - [FTC warns of fake passport websites](https://whatdoiupdate.com/news/ftc-passport-sites-2026-12.html): Heads up. Might affect you. Dec 22, 2026.
 - [Casio says a reviews vendor hack exposed shoppers' details](https://whatdoiupdate.com/news/casio-yotpo-2026-12.html): Heads up. Might affect you. Dec 22, 2026.
-- [Ransomware gang claims it stole Apple design files](https://whatdoiupdate.com/news/apple-safepay-claim-2026-12.html): Heads up (unconfirmed). Not home devices. Dec 22, 2026.
-- [Anaconda says a hacker reached users' names and emails](https://whatdoiupdate.com/news/anaconda-2026-12.html): Heads up. Might affect you. Dec 22, 2026.
-- [Voya says hackers got financial advisors' details](https://whatdoiupdate.com/news/voya-advisors-2026-12.html): Heads up. Might affect you. Dec 21, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
