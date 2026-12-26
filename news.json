@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "plain": {
   "CVE-2026-145459": {
    "title": "Update your iPhone or iPad to 27.3.1",
@@ -159,6 +159,52 @@
   }
  },
  "items": [
+  {
+   "id": "snappi-2026-12",
+   "date": "2026-12-25",
+   "title": "Greek bank Snappi says 20,737 customers' data may be exposed",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank with Snappi in Greece: a hack on Dec 24. Snappi says names, tax IDs, contact details and account or card details may be exposed, not passwords, PINs or full card numbers, and no money was affected. It never asks for passwords, PINs or one-time codes.",
+   "if_not": "Nothing for you to do.",
+   "source": "Snappi announcement, Dec 25, 2026",
+   "links": [
+    "https://www.snappibank.com/en/blog/snappi-announcement-regarding-data-security-incident/"
+   ]
+  },
+  {
+   "id": "nhg-health-2026-12",
+   "date": "2026-12-24",
+   "title": "NHG Health hack exposed 1.1M Singapore residents' details",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're served by NHG Health in Singapore: a hack of its patient contact system. NHG Health says names, contact details, NRIC numbers, ages and chronic disease codes were accessed, not medical records or bank details. It warns patients to watch for identity fraud and phishing.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 24, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+   ]
+  },
+  {
+   "id": "kfc-japan-2026-12",
+   "date": "2026-12-23",
+   "title": "KFC Japan says app members' details may have leaked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use KFC's app in Japan: a hack at an analytics vendor. KFC Japan says names, phone numbers, birth dates and prepaid card numbers and PINs may be exposed, not credit cards. It paused some prepaid card features and never asks for PINs or passwords by phone, text or email.",
+   "if_not": "Nothing for you to do.",
+   "source": "KFC Japan notice, Dec 23, 2026; BleepingComputer, Dec 24, 2026",
+   "links": [
+    "https://japan.kfc.co.jp/news_release/8208",
+    "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+   ]
+  },
   {
    "id": "zerotier-2026-12",
    "date": "2026-12-24",
