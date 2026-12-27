@@ -37,6 +37,9 @@ h2{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
 p{margin:0}
 .brand{display:flex;align-items:center;gap:10px;font:700 18px "Space Grotesk",Inter,sans-serif}
 .sub{color:var(--body)}
+.nudge{display:flex;align-items:center;gap:10px;background:var(--blue-bg);color:var(--blue-ink);border-radius:14px;padding:10px 12px;font-size:14px;margin-top:12px}
+.nudge b{flex:1}.nudge button{font:inherit;font-weight:700;border:0;border-radius:10px;padding:8px 12px;cursor:pointer;background:var(--blue-ink);color:#fff}
+.nudge button.x{background:none;color:inherit;padding:8px;font-size:18px;line-height:1}
 .note{display:flex;gap:10px;background:var(--blue-bg);color:var(--blue-ink);border-radius:14px;padding:14px 16px;font-size:14px;margin-top:14px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .newstabs{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
@@ -137,7 +140,7 @@ ol.intro span{font-size:14px;color:var(--body)}
 const DO_NOW_DAYS = 14, THIS_WEEK_DAYS = 60, NEWS_DAYS = 45, REPLACE_DAYS = 730;
 const KEY_PROFILES = "wdiu.profiles.v1", KEY_OLD_DEVICES = "wdiu.devices.v1", KEY_FIXED = "wdiu.fixed.v1",
       KEY_CHECKS = "wdiu.checks.v1", KEY_BREACHES = "wdiu.breaches.v1", KEY_INTRO = "wdiu.intro.v1", KEY_PUSH = "wdiu.push.v1",
-      KEY_SEEN = "wdiu.seen.v1", KEY_COUNTED = "wdiu.counted.v1", KEY_COUNT_OFF = "wdiu.countoff.v1",
+      KEY_SEEN = "wdiu.seen.v1", KEY_COUNTED = "wdiu.counted.v1", KEY_COUNT_OFF = "wdiu.countoff.v1", KEY_NUDGE = "wdiu.alertnudge.v1",
       KEY_TERMS = "wdiu.terms.v1", KEY_DONE = "wdiu.fixed.v2", KEY_UNLOCK = "wdiu.unlock.v1";
 // Paid tiers (built, switched off). With PAID_ON false everything stays free and no unlock box shows.
 // CODE_KEY is the public half of the alerts server's code key (GET /code-key); fill it in when switching on.
@@ -484,6 +487,7 @@ function viewAlerts() {
     el("h1", {}, P.active === "Me" ? "Your alerts" : P.active + "'s alerts"),
     el("p", { class: "sub small" }, `Checked against ${list().devices.length + list().custom.length} ${list().devices.length + list().custom.length === 1 ? "item" : "items"} on this phone · alerts updated ${fmtDate(D.kev.builtAt)} · news ${fmtDate(D.news.updated)}`),
     staleBanner("alerts"),
+    alertNudge(),
     pingNote(),
     el("div", { class: "counts" },
       el("div", { class: "count now" }, el("b", {}, toDo(doNow)), el("span", {}, "Do now")),
@@ -748,13 +752,10 @@ function agreeBox(btn) {
     el("input", { type: "checkbox", id: "agree", onchange: e => { btn.disabled = !e.target.checked; } }),
     el("label", { for: "agree" }, "I agree to the ", el("a", { href: "privacy.html#terms" }, "Terms of use"), " and the ", el("a", { href: "privacy.html" }, "Privacy policy"), "."));
 }
-// Shown once to anyone who hasn't agreed to the current terms (people who started before there were terms, or after a change).
-function viewAgree() {
-  const btn = el("button", { type: "button", class: "btn", onclick: () => { agree(); dailyCount(); render(); } }, "Continue");
-  return [header(), el("h1", {}, "Before you continue"),
-    el("p", { class: "sub" }, "We added short terms of use. In plain words: this app gives you information, not a guarantee. It's free, it comes as is, and your lists stay on this phone."),
-    agreeBox(btn), btn];
-}
+// The terms are asked for only when someone turns on instant alerts (Hodler, Dec 26, 2026). Browsing needs no agreement.
+// A plain line points to them everywhere else.
+const termsLine = () => el("p", { class: "small" }, "Free, as is, and not a guarantee: read our ",
+  el("a", { href: "privacy.html#terms" }, "Terms of use"), " and ", el("a", { href: "privacy.html" }, "Privacy policy"), ".");
 
 // A real, recent alert for the welcome screen, straight from the live data: the newest flaw on CISA's list
 // (from the This week window) that we've written plain English for. Labeled as an example, never as "yours".
@@ -787,11 +788,11 @@ function viewWelcome() {
       el("li", {}, el("div", {}, el("b", {}, "Follow the steps"), el("span", {}, "Each alert tells you exactly where to tap in Settings. Think you got hacked? The Protect tab walks you through it.")))),
     el("p", { class: "note" }, icon("lock"), el("span", {}, el("b", {}, "No account. No tracking. "), "Your list stays on this phone, and we never send download links. If a message with a link claims to be us, it's a scam.")),
     ...(() => {
-      const btn = el("button", { type: "button", class: "btn", onclick: () => { if (!agreed()) { agree(); dailyCount(); } store.set(KEY_INTRO, true); go(fresh ? "setup" : "alerts"); } },
+      const btn = el("button", { type: "button", class: "btn", onclick: () => { store.set(KEY_INTRO, true); go(fresh ? "setup" : "alerts"); } },
         fresh ? "Get started" : "Back to my alerts");
       if (agreed()) return [el("p", { class: "small" }, `You agreed to the terms of use on ${fmtDate((store.get(KEY_TERMS, {}) || {}).on || TERMS_VERSION)}. `,
         el("a", { href: "privacy.html#terms" }, "Read them")), btn];
-      return [agreeBox(btn), btn];
+      return [termsLine(), btn];
     })()];
 }
 function viewSetup(first) {
@@ -1040,7 +1041,7 @@ async function alertsOff() {
 // Off if the person turns it off in Settings, or their browser sends Global Privacy Control / Do Not Track.
 const browserSaysDontTrack = () => navigator.globalPrivacyControl === true || navigator.doNotTrack === "1" || window.doNotTrack === "1";
 function dailyCount() {
-  if (!PUSH_WORKER || !agreed() || store.get(KEY_COUNT_OFF, false) || browserSaysDontTrack()) return;
+  if (!PUSH_WORKER || store.get(KEY_COUNT_OFF, false) || browserSaysDontTrack()) return;   // counts browsing phones too (Hodler, Dec 26, 2026)
   const d = new Date(), day = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
   if (store.get(KEY_COUNTED, "") === day) return;
   store.set(KEY_COUNTED, day);
@@ -1089,6 +1090,15 @@ function viewNotify() {
     el("p", { class: "note" }, icon("shield"), el("span", {}, "Every alert says only \"New alert — open the app.\" It never contains a link. If a notification or text with a link claims to be us, it's a scam.")),
     live ? alertsBox() : null];
 }
+// A small line at the top of the alerts list until alerts are on or the person closes it (remembered on this phone).
+// It opens Get notified, where the terms are asked for. It sits in the page, so it never covers anything.
+function alertNudge() {
+  if (!PUSH_WORKER || store.get(KEY_PUSH, false) || store.get(KEY_NUDGE, false)) return null;
+  return el("div", { class: "nudge", role: "region", "aria-label": "Instant alerts" },
+    el("b", {}, "Want a ping if your device is affected?"),
+    el("button", { type: "button", onclick: () => go("notify") }, "Set up alerts"),
+    el("button", { type: "button", class: "x", "aria-label": "Close", onclick: () => { store.set(KEY_NUDGE, true); render(); } }, "×"));
+}
 function alertsBox() {
   if (!PUSH_WORKER) return null;
   const on = store.get(KEY_PUSH, false), box = el("div", { class: "box" }, el("h3", {}, "Instant alerts"));
@@ -1107,6 +1117,10 @@ function alertsBox() {
     try { on ? await alertsOff() : await alertsOn(); render(); }
     catch (e) { btn.disabled = false; btn.textContent = on ? "Turn off instant alerts" : "Turn on instant alerts"; msg.textContent = e.message || "Something went wrong. Try again."; } } },
     on ? "Turn off instant alerts" : "Turn on instant alerts");
+  if (!on && !agreed()) {   // the one place the terms are asked for: ticking the box lets the button work, and tapping it saves the agreement
+    btn.addEventListener("click", () => { if (!agreed()) agree(); });
+    box.append(agreeBox(btn));
+  }
   box.append(btn);
   if (on) {
     const test = el("button", { type: "button", class: "btn secondary", style: "margin-top:8px", onclick: async () => {
@@ -1166,7 +1180,7 @@ function viewSettings() {
       el("a", { href: "how-we-work.html", class: "linkbtn", style: "display:inline-flex;align-items:center;text-decoration:none" }, "Read how we work ›")),
     el("button", { type: "button", class: "btn secondary", onclick: () => {
       P = { active: "Me", lists: { Me: { devices: [], custom: [], models: {} } } }; S.done = {}; S.checks = {}; S.used.clear();
-      saveProfiles(); store.set(KEY_FIXED, []); store.set(KEY_DONE, {}); store.set(KEY_UNLOCK, []); S.unlocked = new Set(); store.set(KEY_CHECKS, {}); store.set(KEY_BREACHES, []); store.set(KEY_SEEN, {}); store.set(KEY_COUNTED, ""); store.set(KEY_TERMS, null); store.set(KEY_INTRO, false); S.seenOpen = null; S.ping = null; go("welcome"); } }, "Erase everything on this phone"),
+      saveProfiles(); store.set(KEY_FIXED, []); store.set(KEY_DONE, {}); store.set(KEY_UNLOCK, []); S.unlocked = new Set(); store.set(KEY_CHECKS, {}); store.set(KEY_BREACHES, []); store.set(KEY_SEEN, {}); store.set(KEY_COUNTED, ""); store.set(KEY_TERMS, null); store.set(KEY_NUDGE, false); store.set(KEY_INTRO, false); S.seenOpen = null; S.ping = null; go("welcome"); } }, "Erase everything on this phone"),
     el("p", { class: "small", style: "margin-top:14px" }, `Data: ${D.kev.source || "CISA"} ${D.kev.catalogVersion || ""} · built ${D.kev.builtAt || ""} · news ${D.news.updated || ""}` +
       (D.support.fetched ? ` · support dates ${D.support.fetched} (endoflife.date)` : "") + (D.breaches.fetched ? ` · breaches ${D.breaches.fetched} (Have I Been Pwned)` : ""))];
 }
@@ -1205,8 +1219,8 @@ function render() {
   const empty = !list().devices.length && !list().custom.length;
   const views = { alerts: viewAlerts, detail: viewDetail, device: viewDevice, headlines: viewHeadlines, setup: () => viewSetup(empty), welcome: viewWelcome, notify: viewNotify,
                   protect: viewProtect, hacked: viewHacked, settings: viewSettings };
-  const gated = !agreed() && S.view !== "welcome";
-  app.replaceChildren(...[].concat((gated ? viewAgree : views[S.view] || viewAlerts)()).filter(x => x != null && x !== false));
+  const gated = false;   // no agreement screen: the terms are asked for at the alerts sign-up
+  app.replaceChildren(...[].concat((views[S.view] || viewAlerts)()).filter(x => x != null && x !== false));
   const tabs = document.getElementById("tabs");
   tabs.hidden = gated || (empty && Object.keys(P.lists).length === 1);
   const tab = { detail: "alerts", device: "alerts", hacked: "protect", welcome: "settings", notify: "settings" }[S.view] || S.view;
