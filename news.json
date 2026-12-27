@@ -1025,6 +1025,20 @@
    ]
   },
   {
+   "id": "virginia-cyber-guard-2026-12",
+   "date": "2026-12-15",
+   "title": "Virginia called up its National Guard cyber team",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "Not your devices. Virginia's governor called up National Guard cyber experts and set up a readiness hub after cyberattacks on states nationwide. No Virginia system was reported hit. Nothing to update.",
+   "source": "Office of the Governor of Virginia, news release, Dec 15, 2026",
+   "links": [
+    "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131160-en.html"
+   ]
+  },
+  {
    "id": "maryland-cyber-emergency-2026-12",
    "date": "2026-12-11",
    "title": "Maryland declared a cyber emergency over its jobless site",
@@ -1053,6 +1067,22 @@
    "source": "BleepingComputer, Dec 10, 2026",
    "links": [
     "https://bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark"
+   ]
+  },
+  {
+   "id": "cgi-state-payroll-2026-12",
+   "date": "2026-12-10",
+   "title": "State payroll systems went down after an incident at CGI",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you work for Arizona, Colorado, Illinois, Iowa, Michigan or Wyoming: this was a cyberattack, the AP says. Those states say contractor CGI took down their payment systems, and some paychecks may be late or wrong. CGI says it's working to restore services. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "KOLD (Associated Press), Dec 10, 2026",
+   "reported_by": "an AP story on a local TV site",
+   "links": [
+    "https://www.kold.com/2026/12/10/officials-multiple-states-say-employee-paychecks-might-be-delayed-because-cyberattacks/?outputType=amp"
    ]
   },
   {
