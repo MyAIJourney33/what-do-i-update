@@ -33,8 +33,11 @@ Data updated Dec 26, 2026.
 - [ZeroTier says hackers got into its systems](https://whatdoiupdate.com/news/zerotier-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
 - [Yahoo Mail went down in Europe on Christmas Eve](https://whatdoiupdate.com/news/yahoo-mail-outage-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
 - [Supré shoppers' card details stolen in a website hack](https://whatdoiupdate.com/news/supre-skimming-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
+- [Spotify fixed a Christmas Eve playback problem](https://whatdoiupdate.com/news/spotify-outage-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
+- [Seoul National University Hospital says payment data leaked](https://whatdoiupdate.com/news/snuh-payment-vendor-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
 - [NHG Health hack exposed 1.1M Singapore residents' details](https://whatdoiupdate.com/news/nhg-health-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
 - [France paused online fine payments after a hack claim](https://whatdoiupdate.com/news/france-fines-site-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
+- [Greece's DIAS payment system says some personal data leaked](https://whatdoiupdate.com/news/dias-greece-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
 - [Bank of India paused online transfers after an attack](https://whatdoiupdate.com/news/bank-of-india-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
 - [Microsoft warns of an unfixed Windows file-sharing flaw](https://whatdoiupdate.com/news/windows-smb-flaw-2026-12.html): Heads up. Affects: Windows PC. Dec 23, 2026.
 - [Suntory says a hack exposed staff and drivers' details](https://whatdoiupdate.com/news/suntory-shipping-hack-2026-12.html): Heads up. Might affect you. Dec 23, 2026.
@@ -47,9 +50,6 @@ Data updated Dec 26, 2026.
 - [Hacked news sites tried to break into older iPhones](https://whatdoiupdate.com/news/darksword-news-sites-2026-12.html): Heads up. Affects: iPhone. Dec 23, 2026.
 - [Australia's ASIC paused its online services until Jan 4](https://whatdoiupdate.com/news/asic-holiday-pause-2026-12.html): Heads up. Might affect you. Dec 23, 2026.
 - [Xbox sign-in is back after a server error](https://whatdoiupdate.com/news/xbox-signin-2026-12.html): Heads up. Affects: Xbox. Dec 22, 2026.
-- [Starbucks Japan says a member site was hacked](https://whatdoiupdate.com/news/starbucks-japan-2026-12.html): Heads up. Might affect you. Dec 22, 2026.
-- [FTC warns of fake passport websites](https://whatdoiupdate.com/news/ftc-passport-sites-2026-12.html): Heads up. Might affect you. Dec 22, 2026.
-- [Casio says a reviews vendor hack exposed shoppers' details](https://whatdoiupdate.com/news/casio-yotpo-2026-12.html): Heads up. Might affect you. Dec 22, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 

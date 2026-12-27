@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "plain": {
   "CVE-2026-145459": {
    "title": "Update your iPhone or iPad to 27.3.1",
@@ -159,6 +159,54 @@
   }
  },
  "items": [
+  {
+   "id": "spotify-outage-2026-12",
+   "date": "2026-12-24",
+   "title": "Spotify fixed a Christmas Eve playback problem",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use Spotify: not a hack. On Christmas Eve songs cut out after a few seconds or wouldn't play on phones, computers, the web and Cast devices. Spotify says it's fixed and suggests restarting the app if playback still fails.",
+   "if_not": "Nothing for you to do.",
+   "source": "Spotify Community Ongoing Issues board, Dec 24, 2026",
+   "links": [
+    "https://community.spotify.com/t5/Ongoing-Issues/Playback-issues-on-multiple-devices/idi-p/7421524"
+   ]
+  },
+  {
+   "id": "dias-greece-2026-12",
+   "date": "2026-12-24",
+   "title": "Greece's DIAS payment system says some personal data leaked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank in Greece: a hack at DIAS, which runs the country's interbank payments. DIAS says names, mobile numbers, tax IDs and IBANs leaked in a small-scale leak, and that no money moved and payments weren't affected. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "To Vima, Dec 24, 2026; Greek City Times, Dec 25, 2026",
+   "reported_by": "Greek news sites",
+   "links": [
+    "https://www.tovima.com/society/dias-hit-by-ai-assisted-cyberattack-personal-data-leaked/",
+    "https://greekcitytimes.com/2026/12/25/dias-cyberattack/"
+   ]
+  },
+  {
+   "id": "snuh-payment-vendor-2026-12",
+   "date": "2026-12-24",
+   "title": "Seoul National University Hospital says payment data leaked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've paid at Seoul National University Hospital: a hack at its card payment vendor, Korea Payment Networks. The hospital says patient numbers and masked card numbers were exposed, plus card numbers and expiry dates from 2014 payments, not security codes or medical records. It's texting affected patients.",
+   "if_not": "Nothing for you to do.",
+   "source": "The Herald Business, Dec 24, 2026",
+   "reported_by": "a Korean business newspaper",
+   "links": [
+    "https://biz.heraldcorp.com/article/10980147"
+   ]
+  },
   {
    "id": "snappi-2026-12",
    "date": "2026-12-25",
