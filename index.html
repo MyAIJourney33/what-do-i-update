@@ -1041,7 +1041,7 @@ async function alertsOff() {
 // Off if the person turns it off in Settings, or their browser sends Global Privacy Control / Do Not Track.
 const browserSaysDontTrack = () => navigator.globalPrivacyControl === true || navigator.doNotTrack === "1" || window.doNotTrack === "1";
 function dailyCount() {
-  if (!PUSH_WORKER || !agreed() || store.get(KEY_COUNT_OFF, false) || browserSaysDontTrack()) return;
+  if (!PUSH_WORKER || store.get(KEY_COUNT_OFF, false) || browserSaysDontTrack()) return;   // counts browsing phones too (Hodler, Dec 26, 2026)
   const d = new Date(), day = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
   if (store.get(KEY_COUNTED, "") === day) return;
   store.set(KEY_COUNTED, day);
@@ -1053,7 +1053,6 @@ function countBox() {
   const off = store.get(KEY_COUNT_OFF, false), dnt = browserSaysDontTrack();
   const text = dnt ? "Your browser asks websites not to track you, so this phone is never counted."
     : off ? "This phone isn't counted."
-    : !agreed() ? "This phone isn't counted. Counting starts only if you turn on instant alerts and agree to the terms, and you can stop it here any time."
     : "Once a day, this phone adds 1 to our count of people using the app, and says whether it watches more than one person's devices. No ID, no cookie, nothing about what you own.";
   return [el("h3", { style: "margin-top:14px" }, "Daily count"), el("p", { class: "small" }, text),
     dnt ? null : el("button", { type: "button", class: "btn secondary", style: "margin-top:8px",
@@ -1119,7 +1118,7 @@ function alertsBox() {
     catch (e) { btn.disabled = false; btn.textContent = on ? "Turn off instant alerts" : "Turn on instant alerts"; msg.textContent = e.message || "Something went wrong. Try again."; } } },
     on ? "Turn off instant alerts" : "Turn on instant alerts");
   if (!on && !agreed()) {   // the one place the terms are asked for: ticking the box lets the button work, and tapping it saves the agreement
-    btn.addEventListener("click", () => { if (!agreed()) { agree(); dailyCount(); } });
+    btn.addEventListener("click", () => { if (!agreed()) agree(); });
     box.append(agreeBox(btn));
   }
   box.append(btn);
