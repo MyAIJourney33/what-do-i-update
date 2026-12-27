@@ -29,7 +29,9 @@ Data updated Dec 27, 2026.
 - [Rogers says a hack hit some internet and TV customers](https://whatdoiupdate.com/news/rogers-eastern-canada-2026-12.html): Heads up. Might affect you. Dec 26, 2026.
 - [Blackboard went offline worldwide after a security incident](https://whatdoiupdate.com/news/blackboard-offline-2026-12.html): Heads up. Might affect you. Dec 26, 2026.
 - [Greek bank Snappi says 20,737 customers' data may be exposed](https://whatdoiupdate.com/news/snappi-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
+- [PointClickCare took nursing home records offline](https://whatdoiupdate.com/news/pointclickcare-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
 - [Italy's Nexi says hackers stole card payment data](https://whatdoiupdate.com/news/nexi-card-data-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
+- [Japan's My Number Portal hack may have hit 300,000 people](https://whatdoiupdate.com/news/mynaportal-japan-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
 - [South Korea's customs site hack hit 860,000 travelers](https://whatdoiupdate.com/news/korea-customs-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
 - [Coinbase says a bug let someone take company cash](https://whatdoiupdate.com/news/coinbase-deposit-bug-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
 - [Backdoor found in a Linux tool on Ubuntu 26.10](https://whatdoiupdate.com/news/anacron-backdoor-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
@@ -48,8 +50,6 @@ Data updated Dec 27, 2026.
 - [Suntory says a hack exposed staff and drivers' details](https://whatdoiupdate.com/news/suntory-shipping-hack-2026-12.html): Heads up. Might affect you. Dec 23, 2026.
 - [Card-stealing code hit DigiCert's checkout and store scripts](https://whatdoiupdate.com/news/quickfetch-skimmer-2026-12.html): Heads up. Might affect you. Dec 23, 2026.
 - [Job agency MatchWorks says hackers took client files](https://whatdoiupdate.com/news/matchworks-2026-12.html): Heads up. Might affect you. Dec 23, 2026.
-- [KFC Japan says app members' details may have leaked](https://whatdoiupdate.com/news/kfc-japan-2026-12.html): Heads up. Might affect you. Dec 23, 2026.
-- [Indian Bank shut online banking after bot traffic](https://whatdoiupdate.com/news/indian-bank-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 23, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 

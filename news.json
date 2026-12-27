@@ -160,6 +160,36 @@
  },
  "items": [
   {
+   "id": "mynaportal-japan-2026-12",
+   "date": "2026-12-25",
+   "title": "Japan's My Number Portal hack may have hit 300,000 people",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've applied for something online through Japan's My Number Portal: it was a hack. Japan's Digital Agency says names and addresses of about 300,000 people, and some My Numbers and bank account numbers, may have leaked. It says it never asks for passwords or card details by email or phone.",
+   "if_not": "Nothing for you to do.",
+   "source": "Japan Digital Agency notice, Dec 25, 2026",
+   "links": [
+    "https://digital.go.jp/press/20261225_01"
+   ]
+  },
+  {
+   "id": "pointclickcare-2026-12",
+   "date": "2026-12-25",
+   "title": "PointClickCare took nursing home records offline",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you work in a nursing home or have family in one: PointClickCare confirmed a security incident that took its Senior Care records system offline on Christmas Day. It says the system was back online late Dec 26. It hasn't said whether any data was taken. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "PointClickCare status page, Dec 26, 2026",
+   "links": [
+    "https://status.pointclickcare.com/pages/incident/5294ba94eb31165352000040/6b2e45621c9a31195ed83157"
+   ]
+  },
+  {
    "id": "rogers-eastern-canada-2026-12",
    "date": "2026-12-26",
    "title": "Rogers says a hack hit some internet and TV customers",
