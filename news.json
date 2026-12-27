@@ -267,6 +267,21 @@
    ]
   },
   {
+   "id": "ecb-cash-advice-2026-12",
+   "date": "2026-12-21",
+   "title": "ECB supervisor says keep some cash at home for outages",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank in the euro area: this isn't a hack. An ECB supervisor says banks' cyber incidents doubled in 2026 and short outages may become more common, but money won't disappear. She says to keep a limited amount of cash at home for emergencies. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "ECB Banking Supervision, Anneli Tuominen interview with Handelsblatt, published Dec 21, 2026",
+   "links": [
+    "https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html"
+   ]
+  },
+  {
    "id": "orlando-health-2026-12",
    "date": "2026-12-20",
    "title": "Orlando Health took systems offline during a cyberattack",
@@ -780,12 +795,12 @@
   {
    "id": "kansas-unemployment-data-2026-12",
    "date": "2026-12-21",
-   "title": "Kansas says hackers took unemployment claimants' data",
+   "title": "Kansas declared an emergency after a jobless data hack",
    "kind": "hack",
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you filed for unemployment in Kansas since July 2018: this was a hack. Kansas says an AI agent took data that may include Social Security and bank details. It says letters offering free credit monitoring are coming, and to be wary of unexpected calls, texts or emails asking for personal info.",
+   "if_affected": "If you filed for unemployment in Kansas since July 2018: this was a hack. Kansas says an AI agent took data that may include Social Security and bank details. The governor's emergency order lets claims missed during the outage be backdated. Be wary of unexpected calls, texts or emails.",
    "if_not": "Nothing for you to do.",
    "source": "Kansas Office of the Governor, Dec 21, 2026",
    "links": [
@@ -992,6 +1007,52 @@
    "links": [
     "https://today.duke.edu/2026/12/access-duke-online-resources-restricted-due-cyberattacks",
     "https://www.wtae.com/article/carnegie-mellon-ai-cyberattack/74762584"
+   ]
+  },
+  {
+   "id": "missouri-cyber-emergency-2026-12",
+   "date": "2026-12-15",
+   "title": "Missouri declared a cyber emergency to guard state systems",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you claim unemployment in Missouri: this is a precaution after an attempted hack. Governor Kehoe says the UInteract system saw an attempted break-in and some features are switched off, and state systems have had no recent data breaches. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Office of Missouri Governor Mike Kehoe, Dec 15, 2026",
+   "links": [
+    "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further"
+   ]
+  },
+  {
+   "id": "maryland-cyber-emergency-2026-12",
+   "date": "2026-12-11",
+   "title": "Maryland declared a cyber emergency over its jobless site",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you claim unemployment in Maryland: this was a hack. Governor Moore declared a state of emergency over cyber incidents, and the state's labor department says a cybersecurity incident took its unemployment site offline. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Maryland Governor Wes Moore (official X account), Dec 11, 2026; BleepingComputer, Dec 10, 2026",
+   "links": [
+    "https://x.com/GovWesMoore/status/2131556395686240478",
+    "https://bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark"
+   ]
+  },
+  {
+   "id": "texas-twc-2026-12",
+   "date": "2026-12-10",
+   "title": "Texas says a cyber incident took its jobless site offline",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you claim unemployment in Texas: this was a hack. The Texas Workforce Commission told BleepingComputer it had a cyber incident and that benefit payments for eligible claimants continue. Its online services were down for days. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 10, 2026",
+   "links": [
+    "https://bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark"
    ]
   },
   {
