@@ -204,6 +204,20 @@
    ]
   },
   {
+   "id": "kepco-military-files-2026-12",
+   "date": "2026-12-24",
+   "title": "KEPCO says a hack leaked classified military files",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "Planning files from a KEPCO project with South Korea's Air Force, not customers' data or your devices. Reuters says KEPCO apologized and called it a serious security breach. Nothing to update.",
+   "source": "Reuters (via The Star), Dec 24, 2026",
+   "links": [
+    "https://www.thestar.com.my/news/world/2026/12/24/data-breach-at-south-korean-power-corp-leads-to-leak-of-classified-military-documents"
+   ]
+  },
+  {
    "id": "kepco-on-2026-11",
    "date": "2026-11-23",
    "title": "Korea's power company KEPCO says a hack hit 1.5M people",
@@ -380,9 +394,9 @@
    "reach": "maybe",
    "if_affected": "If you bank in Greece: a hack at DIAS, which runs the country's interbank payments. DIAS says names, mobile numbers, tax IDs and IBANs leaked in a small-scale leak, and that no money moved and payments weren't affected. Nothing to update.",
    "if_not": "Nothing for you to do.",
-   "source": "To Vima, Dec 24, 2026; Greek City Times, Dec 25, 2026",
-   "reported_by": "Greek news sites",
+   "source": "Anadolu Agency, Dec 24, 2026; To Vima, Dec 24, 2026; Greek City Times, Dec 25, 2026",
    "links": [
+    "https://aa.com.tr/en/europe/ai-assisted-cyberattack-exposes-personal-data-at-greeces-dias-payment-system/4170199",
     "https://www.tovima.com/society/dias-hit-by-ai-assisted-cyberattack-personal-data-leaked/",
     "https://greekcitytimes.com/2026/12/25/dias-cyberattack/"
    ]
