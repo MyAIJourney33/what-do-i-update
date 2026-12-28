@@ -160,6 +160,79 @@
  },
  "items": [
   {
+   "id": "vodafone-uk-2026-12",
+   "date": "2026-12-27",
+   "title": "Vodafone UK says a hack reached some customers' bank details",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're a Vodafone UK customer: this was a hack. Vodafone says an outsider reached limited details of fewer than 25,000 customers, including bank account numbers, sort codes and partial card details for some. Its email says PINs and passwords weren't included. Vodafone has emailed those affected.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 27, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+   ]
+  },
+  {
+   "id": "china-payment-firms-2026-12",
+   "date": "2026-12-24",
+   "title": "Hackers hit over 50 Chinese payment firms, Reuters says",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "A hack on Chinese payment companies' business bank links, not personal accounts or your devices. Reuters, citing China's Caixin, says one firm lost millions of yuan. Nothing to update.",
+   "source": "Reuters (via WHTC), Dec 27, 2026",
+   "links": [
+    "https://whtc.com/2026/12/27/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports/"
+   ]
+  },
+  {
+   "id": "japan-post-bank-remittance-2026-12",
+   "date": "2026-12-25",
+   "title": "Japan Post Bank says its overseas transfer site was hacked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you send money abroad with Japan Post Bank: this was a hack. The bank says some customers' personal details leaked from its international remittance site, which is offline with no reopening date. It says no unauthorized transfers were found and it will write to those affected.",
+   "if_not": "Nothing for you to do.",
+   "source": "Japan Post Bank notice, Dec 25, 2026",
+   "links": [
+    "https://www.jp-bank.japanpost.jp/news/2026/news_id002656.html"
+   ]
+  },
+  {
+   "id": "kepco-military-files-2026-12",
+   "date": "2026-12-24",
+   "title": "KEPCO says a hack leaked classified military files",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "Planning files from a KEPCO project with South Korea's Air Force, not customers' data or your devices. Reuters says KEPCO apologized and called it a serious security breach. Nothing to update.",
+   "source": "Reuters (via The Star), Dec 24, 2026",
+   "links": [
+    "https://www.thestar.com.my/news/world/2026/12/24/data-breach-at-south-korean-power-corp-leads-to-leak-of-classified-military-documents"
+   ]
+  },
+  {
+   "id": "kepco-on-2026-11",
+   "date": "2026-11-23",
+   "title": "Korea's power company KEPCO says a hack hit 1.5M people",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use KEPCO's KEPCO ON service in South Korea: this was a hack. KEPCO says about 650,000 customers' names, ID details, addresses, bank account and card numbers may be exposed. It says never to share verification codes by call or text.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Nov 23, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/"
+   ]
+  },
+  {
    "id": "mynaportal-japan-2026-12",
    "date": "2026-12-25",
    "title": "Japan's My Number Portal hack may have hit 300,000 people",
@@ -321,9 +394,9 @@
    "reach": "maybe",
    "if_affected": "If you bank in Greece: a hack at DIAS, which runs the country's interbank payments. DIAS says names, mobile numbers, tax IDs and IBANs leaked in a small-scale leak, and that no money moved and payments weren't affected. Nothing to update.",
    "if_not": "Nothing for you to do.",
-   "source": "To Vima, Dec 24, 2026; Greek City Times, Dec 25, 2026",
-   "reported_by": "Greek news sites",
+   "source": "Anadolu Agency, Dec 24, 2026; To Vima, Dec 24, 2026; Greek City Times, Dec 25, 2026",
    "links": [
+    "https://aa.com.tr/en/europe/ai-assisted-cyberattack-exposes-personal-data-at-greeces-dias-payment-system/4170199",
     "https://www.tovima.com/society/dias-hit-by-ai-assisted-cyberattack-personal-data-leaked/",
     "https://greekcitytimes.com/2026/12/25/dias-cyberattack/"
    ]
@@ -1046,12 +1119,13 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you claim unemployment in Maryland: this was a hack. Governor Moore declared a state of emergency over cyber incidents, and the state's labor department says a cybersecurity incident took its unemployment site offline. Nothing to update.",
+   "if_affected": "If you claim unemployment in Maryland: this was a hack, and the BEACON site is still offline. The state says you can file weekly certifications on its online form or by phone, and you'll get all benefits you qualify for, including missed weeks. New claims aren't being accepted yet.",
    "if_not": "Nothing for you to do.",
-   "source": "Maryland Governor Wes Moore (official X account), Dec 11, 2026; BleepingComputer, Dec 10, 2026",
+   "source": "Maryland Department of Labor FAQ, updated Dec 24, 2026; Maryland Governor's Office, Dec 18, 2026; Maryland Governor Wes Moore (official X account), Dec 11, 2026",
    "links": [
-    "https://x.com/GovWesMoore/status/2131556395686240478",
-    "https://bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark"
+    "https://labor.md.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml",
+    "https://governor.maryland.gov/news/press-releases/gov-moore-maryland-department-labor-announce-new-options-unemployment-claimants-amid-ongoin",
+    "https://x.com/GovWesMoore/status/2131556395686240478"
    ]
   },
   {
@@ -1077,11 +1151,12 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you work for Arizona, Colorado, Illinois, Iowa, Michigan or Wyoming: this was a cyberattack, the AP says. Those states say contractor CGI took down their payment systems, and some paychecks may be late or wrong. CGI says it's working to restore services. Nothing to update.",
+   "if_affected": "If you work for Arizona, Colorado, Illinois, Iowa, Michigan or Wyoming: contractor CGI says it's investigating a cybersecurity incident, the AP reports, and some paychecks could be late or wrong. Iowa says its system is back and payroll went out on time Dec 11. Nothing to update.",
    "if_not": "Nothing for you to do.",
-   "source": "KOLD (Associated Press), Dec 10, 2026",
-   "reported_by": "an AP story on a local TV site",
+   "source": "Iowa Office of the Governor, Dec 11, 2026; PBS NewsHour (Associated Press), Dec 10, 2026; KOLD (Associated Press), Dec 10, 2026",
    "links": [
+    "https://governor.iowa.gov/press-release/2026-12-11/state-iowa-payment-processing-restored-payroll-processed-time",
+    "https://pbs.org/newshour/nation/cyberattacks-hit-unemployment-claims-and-government-payroll-systems-in-multiple-states",
     "https://www.kold.com/2026/12/10/officials-multiple-states-say-employee-paychecks-might-be-delayed-because-cyberattacks/?outputType=amp"
    ]
   },
