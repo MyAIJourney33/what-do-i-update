@@ -25,7 +25,10 @@ Data updated Dec 31, 2026.
 
 ## News
 
+- [Wyoming declared a cyber emergency as state sites stay down](https://whatdoiupdate.com/news/wyoming-cyber-emergency-2026-12.html): Heads up. Might affect you. Dec 28, 2026.
+- [Minnesota's tax agency says its website was breached](https://whatdoiupdate.com/news/minnesota-revenue-site-2026-12.html): Heads up. Might affect you. Dec 28, 2026.
 - [Vodafone UK says a hack reached some customers' bank details](https://whatdoiupdate.com/news/vodafone-uk-2026-12.html): Heads up. Might affect you. Dec 27, 2026.
+- [Hong Kong's Matilda hospital had patient data accessed](https://whatdoiupdate.com/news/matilda-hospital-hk-2026-12.html): Heads up. Might affect you. Dec 27, 2026.
 - [Telstra mobile data went down in NSW and the ACT](https://whatdoiupdate.com/news/telstra-data-outage-2026-12.html): Heads up. Might affect you. Dec 26, 2026.
 - [Rogers says a hack hit some internet and TV customers](https://whatdoiupdate.com/news/rogers-eastern-canada-2026-12.html): Heads up. Might affect you. Dec 26, 2026.
 - [Blackboard went offline worldwide after a security incident](https://whatdoiupdate.com/news/blackboard-offline-2026-12.html): Heads up. Might affect you. Dec 26, 2026.
@@ -47,9 +50,6 @@ Data updated Dec 31, 2026.
 - [KEPCO says a hack leaked classified military files](https://whatdoiupdate.com/news/kepco-military-files-2026-12.html): Heads up. Not home devices. Dec 24, 2026.
 - [HelloFresh says hackers got some customer details](https://whatdoiupdate.com/news/hellofresh-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
 - [France paused online fine payments after a hack claim](https://whatdoiupdate.com/news/france-fines-site-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
-- [Greece's DIAS payment system says some personal data leaked](https://whatdoiupdate.com/news/dias-greece-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
-- [Hackers hit over 50 Chinese payment firms, Reuters says](https://whatdoiupdate.com/news/china-payment-firms-2026-12.html): Heads up. Not home devices. Dec 24, 2026.
-- [Bank of India paused online transfers after an attack](https://whatdoiupdate.com/news/bank-of-india-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
