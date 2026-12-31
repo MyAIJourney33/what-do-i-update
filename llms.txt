@@ -25,8 +25,14 @@ Data updated Dec 31, 2026.
 
 ## News
 
+- [Leaked Vail Resorts data includes 8.9M guest emails](https://whatdoiupdate.com/news/vail-resorts-2026-12.html): Heads up. Might affect you. Dec 31, 2026.
+- [France shut its ID and passport site after a data breach](https://whatdoiupdate.com/news/france-titres-2026-12.html): Heads up. Might affect you. Dec 31, 2026.
+- [Zoho says hackers copied customer contact records](https://whatdoiupdate.com/news/zoho-2026-12.html): Heads up. Might affect you. Dec 30, 2026.
+- [France's lower house website went down in attacks](https://whatdoiupdate.com/news/france-national-assembly-2026-12.html): Heads up. Not home devices. Dec 30, 2026.
 - [Vodafone UK says a hack reached some customers' bank details](https://whatdoiupdate.com/news/vodafone-uk-2026-12.html): Heads up. Might affect you. Dec 27, 2026.
+- [KiwiSaver provider Booster says customer data was taken](https://whatdoiupdate.com/news/booster-nz-2026-12.html): Heads up. Might affect you. Dec 27, 2026.
 - [Telstra mobile data went down in NSW and the ACT](https://whatdoiupdate.com/news/telstra-data-outage-2026-12.html): Heads up. Might affect you. Dec 26, 2026.
+- [Singapore Pools says a hack exposed 494,000 customers](https://whatdoiupdate.com/news/singapore-pools-2026-12.html): Heads up. Might affect you. Dec 26, 2026.
 - [Rogers says a hack hit some internet and TV customers](https://whatdoiupdate.com/news/rogers-eastern-canada-2026-12.html): Heads up. Might affect you. Dec 26, 2026.
 - [Blackboard went offline worldwide after a security incident](https://whatdoiupdate.com/news/blackboard-offline-2026-12.html): Heads up. Might affect you. Dec 26, 2026.
 - [Greek bank Snappi says 20,737 customers' data may be exposed](https://whatdoiupdate.com/news/snappi-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
@@ -44,12 +50,6 @@ Data updated Dec 31, 2026.
 - [Spotify fixed a Christmas Eve playback problem](https://whatdoiupdate.com/news/spotify-outage-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
 - [Seoul National University Hospital says payment data leaked](https://whatdoiupdate.com/news/snuh-payment-vendor-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
 - [NHG Health hack exposed 1.1M Singapore residents' details](https://whatdoiupdate.com/news/nhg-health-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
-- [KEPCO says a hack leaked classified military files](https://whatdoiupdate.com/news/kepco-military-files-2026-12.html): Heads up. Not home devices. Dec 24, 2026.
-- [HelloFresh says hackers got some customer details](https://whatdoiupdate.com/news/hellofresh-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
-- [France paused online fine payments after a hack claim](https://whatdoiupdate.com/news/france-fines-site-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
-- [Greece's DIAS payment system says some personal data leaked](https://whatdoiupdate.com/news/dias-greece-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
-- [Hackers hit over 50 Chinese payment firms, Reuters says](https://whatdoiupdate.com/news/china-payment-firms-2026-12.html): Heads up. Not home devices. Dec 24, 2026.
-- [Bank of India paused online transfers after an attack](https://whatdoiupdate.com/news/bank-of-india-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-31",
  "plain": {
   "CVE-2026-145459": {
    "title": "Update your iPhone or iPad to 27.3.1",
@@ -160,6 +160,81 @@
  },
  "items": [
   {
+   "id": "france-titres-2026-12",
+   "date": "2026-12-31",
+   "title": "France shut its ID and passport site after a data breach",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use France Titres (ANTS) for an ID, passport or licence: this was a hack. The Interior Ministry says personal data from the site appears compromised and took it offline. No action is needed, it says, but be wary of texts, calls or emails claiming to be France Titres.",
+   "if_not": "Nothing for you to do.",
+   "source": "French Interior Ministry, press release, Dec 31, 2026",
+   "links": [
+    "https://www.interieur.gouv.fr/actualites/communiques-de-presse/france-titres-suspension-temporaire-du-site-des-services-en-ligne-a-suite-dun-incident-de-securite"
+   ]
+  },
+  {
+   "id": "vail-resorts-2026-12",
+   "date": "2026-12-31",
+   "title": "Leaked Vail Resorts data includes 8.9M guest emails",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have an Epic Pass or a Vail Resorts account: this was a hack. BleepingComputer says the leaked data includes names, contact details, birth dates, pass purchases and partial card details, with 8.9 million emails. Vail told staff it contained the intrusion. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 31, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+   ]
+  },
+  {
+   "id": "france-national-assembly-2026-12",
+   "date": "2026-12-30",
+   "title": "France's lower house website went down in attacks",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "France's parliament website, not your devices or accounts. Reuters says it was still down on Dec 30 amid a wave of cyberattacks on French sites. Nothing to update.",
+   "source": "Reuters, Dec 30, 2026",
+   "links": [
+    "https://wsau.com/2026/12/30/france-facing-wave-of-cyberattacks-of-unprecedented-intensity-pm-lecornu-says/"
+   ]
+  },
+  {
+   "id": "zoho-2026-12",
+   "date": "2026-12-30",
+   "title": "Zoho says hackers copied customer contact records",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If your business uses Zoho: this was a hack of two staff accounts. Zoho says contact details, invoices and contracts from its sales and support records were copied, not data in your Zoho apps, passwords or card numbers. It says to check any payment request, especially new bank details.",
+   "if_not": "Nothing for you to do.",
+   "source": "Zoho, security notice, Dec 30, 2026; BleepingComputer, Dec 31, 2026",
+   "links": [
+    "https://www.zoho.com/blog/general/security-notice.html",
+    "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+   ]
+  },
+  {
+   "id": "booster-nz-2026-12",
+   "date": "2026-12-27",
+   "title": "KiwiSaver provider Booster says customer data was taken",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're a Booster KiwiSaver or super member in New Zealand: this was a hack. Booster says old records like names, addresses, IRD numbers and balances were accessed, not logins or money. It has contacted those affected and says to be wary of messages about your account.",
+   "if_not": "Nothing for you to do.",
+   "source": "Booster, customer notice, Dec 28, 2026 (updated Dec 31)",
+   "links": [
+    "https://www.booster.co.nz/blog/our-data-security-incident-what-happened-and-what-you-can-do"
+   ]
+  },
+  {
    "id": "vodafone-uk-2026-12",
    "date": "2026-12-27",
    "title": "Vodafone UK says a hack reached some customers' bank details",
@@ -172,6 +247,53 @@
    "source": "BleepingComputer, Dec 27, 2026",
    "links": [
     "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+   ]
+  },
+  {
+   "id": "singapore-pools-2026-12",
+   "date": "2026-12-26",
+   "title": "Singapore Pools says a hack exposed 494,000 customers",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have a Singapore Pools account: this was a hack of its sign-up checks. It says names, ID numbers, addresses and birth dates of about 494,000 people were exposed, not betting accounts or balances. It's notifying people by email or text, with no links, and never asks for codes.",
+   "if_not": "Nothing for you to do.",
+   "source": "Singapore Pools, statement, Dec 29, 2026 (updated Dec 31); Anadolu Agency, Dec 29, 2026",
+   "links": [
+    "https://www.singaporepools.com.sg/en/pr/Pages/Cybersecurity2026.aspx",
+    "https://aa.com.tr/en/asia-pacific/cyberattack-compromises-data-of-494-000-customers-at-singapore-lottery-operator/4174719"
+   ]
+  },
+  {
+   "id": "france-cadastre-2026-12",
+   "date": "2026-12-24",
+   "title": "France's online land registry was hacked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've used France's online land registry (cadastre) site: this was a hack. France's public finances agency says an intruder got in overnight Dec 23 and accessed land parcel data, so it shut the site Dec 24. It says personal tax accounts weren't affected and it will notify affected users.",
+   "if_not": "Nothing for you to do.",
+   "source": "French Ministry of Economy and Finance, DGFiP press release, Dec 28, 2026; Reuters, Dec 30, 2026",
+   "links": [
+    "https://presse.economie.gouv.fr/acces-illegitimes-au-service-de-consultation-du-plan-cadastral-de-la-direction-generale-des-finances-publiques/",
+    "https://wsau.com/2026/12/30/france-facing-wave-of-cyberattacks-of-unprecedented-intensity-pm-lecornu-says/"
+   ]
+  },
+  {
+   "id": "maybank-singapore-2026-12",
+   "date": "2026-12-24",
+   "title": "Maybank Singapore paused web banking after a hack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank with Maybank in Singapore: this was a hack. Maybank says about 1,160 customers saw unauthorised activity, web banking is suspended, and it will reimburse unauthorised transfers. Its app still works with lower limits. It says never share your passwords, PINs or one-time codes with anyone.",
+   "if_not": "Nothing for you to do.",
+   "source": "Maybank Singapore, customer notice, Dec 27, 2026",
+   "links": [
+    "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page"
    ]
   },
   {
@@ -573,16 +695,16 @@
   {
    "id": "france-fines-site-2026-12",
    "date": "2026-12-24",
-   "title": "France paused online fine payments after a hack claim",
+   "title": "France reopened online fine payments after a pause",
    "kind": "hack",
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you pay French traffic fines online: France paused online fine payments on Dec 24 after a hack claim. The Interior Ministry says nothing shows its fine agency was breached and no personal data is involved. It also confirmed a break-in at fewer than 20 staff accounts.",
+   "if_affected": "If you pay French traffic or parking fines online: payments reopened on Dec 30 after a pause on Dec 24 over a suspected leak. The Interior Ministry says no personal data was compromised, and anyone whose deadline fell during the pause gets 12 extra days.",
    "if_not": "Nothing for you to do.",
-   "source": "RFI with AFP (via Yahoo Actualités), Dec 24, 2026",
-   "reported_by": "French radio RFI and AFP",
+   "source": "French Interior Ministry, press release, Dec 30, 2026; RFI with AFP (via Yahoo Actualités), Dec 24, 2026",
    "links": [
+    "https://www.interieur.gouv.fr/actualites/communiques-de-presse/reouverture-des-services-de-telepaiement-des-amendes-et-des-forfais-de-post-stationnement",
     "https://fr.news.yahoo.com/france-syst%C3%A8me-messagerie-minist%C3%A8re-lint%C3%A9rieur-223718476.html"
    ]
   },
@@ -939,21 +1061,6 @@
    "source": "The Hacker News, Dec 23, 2026",
    "links": [
     "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
-   ]
-  },
-  {
-   "id": "apple-safepay-claim-2026-12",
-   "date": "2026-12-22",
-   "title": "Ransomware gang claims it stole Apple design files",
-   "kind": "hack",
-   "affects": [],
-   "verdict": "heads_up",
-   "if_affected": "",
-   "if_not": "A gang's claim about Apple's internal engineering files, not your devices or Apple account. Apple hasn't commented, and the claim isn't confirmed. Nothing to update.",
-   "source": "Escudo Digital, Dec 22, 2026",
-   "reported_by": "a tech news site",
-   "links": [
-    "https://escudodigital.com/en/cybersecurity/ransomware-gang-claims-apple-data-breach-alleging-theft-of-confidential-blueprints-and-thousands-of-internal-records.html"
    ]
   },
   {
@@ -5025,23 +5132,6 @@
    "links": [
     "https://www.internazionale.it/ultime-notizie-reuters/2026/12/07/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans"
    ]
-  },
-  {
-   "id": "binance-2026-10",
-   "date": "2026-10-29",
-   "title": "$6.3 billion stolen from Binance",
-   "affects": [
-    "crypto-exchange"
-   ],
-   "verdict": "heads_up",
-   "if_affected": "If you use Binance: the exchange says it refilled affected wallets. Ignore messages offering refunds or asking you to \"verify\" your account.",
-   "if_not": "Nothing for you to do.",
-   "source": "FBI cyber alert, Nov 2026; TRM Labs, Oct 30, 2026",
-   "links": [
-    "https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack",
-    "https://www.trmlabs.com/resources/blog/north-korea-steals-usd-6-36-billion-from-binance-in-the-largest-hack-in-history"
-   ],
-   "kind": "hack"
   }
  ]
 }
