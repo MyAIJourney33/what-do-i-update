@@ -25,6 +25,9 @@ Data updated Jan 1, 2027.
 
 ## News
 
+- [Free tools can now snoop on un-updated Apple devices](https://whatdoiupdate.com/news/apple-tls-tool-2027-01.html): Heads up. Affects: iPhone, iPad, Mac, Apple Watch, Apple TV. Jan 1, 2027.
+- [Woolworths says online shopping returns by end of January](https://whatdoiupdate.com/news/woolworths-stores-2026-12.html): Heads up. Might affect you. Dec 31, 2026.
+- [Virginia declared a state of emergency over cyberattacks](https://whatdoiupdate.com/news/virginia-emergency-2026-12.html): Heads up. Might affect you. Dec 31, 2026.
 - [Vodafone UK says a hack reached some customers' bank details](https://whatdoiupdate.com/news/vodafone-uk-2026-12.html): Heads up. Might affect you. Dec 27, 2026.
 - [Telstra mobile data went down in NSW and the ACT](https://whatdoiupdate.com/news/telstra-data-outage-2026-12.html): Heads up. Might affect you. Dec 26, 2026.
 - [Rogers says a hack hit some internet and TV customers](https://whatdoiupdate.com/news/rogers-eastern-canada-2026-12.html): Heads up. Might affect you. Dec 26, 2026.
@@ -47,9 +50,6 @@ Data updated Jan 1, 2027.
 - [KEPCO says a hack leaked classified military files](https://whatdoiupdate.com/news/kepco-military-files-2026-12.html): Heads up. Not home devices. Dec 24, 2026.
 - [HelloFresh says hackers got some customer details](https://whatdoiupdate.com/news/hellofresh-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
 - [France paused online fine payments after a hack claim](https://whatdoiupdate.com/news/france-fines-site-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
-- [Greece's DIAS payment system says some personal data leaked](https://whatdoiupdate.com/news/dias-greece-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
-- [Hackers hit over 50 Chinese payment firms, Reuters says](https://whatdoiupdate.com/news/china-payment-firms-2026-12.html): Heads up. Not home devices. Dec 24, 2026.
-- [Bank of India paused online transfers after an attack](https://whatdoiupdate.com/news/bank-of-india-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
