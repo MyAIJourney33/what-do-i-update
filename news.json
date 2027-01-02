@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "plain": {
   "CVE-2026-145459": {
    "title": "Update your iPhone or iPad to 27.3.1",
@@ -159,6 +159,162 @@
   }
  },
  "items": [
+  {
+   "id": "bank-of-valletta-2026-12",
+   "date": "2026-12-27",
+   "title": "Bank of Valletta paused online banking after a breach",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank with Bank of Valletta in Malta: this was a hack. The bank says some customer information was exposed and it paused internet and mobile banking, but found no unauthorised transactions. Branches and cards work. It says it never asks for passwords, PINs or one-time codes.",
+   "if_not": "Nothing for you to do.",
+   "source": "Bank of Valletta (company announcements), Dec 28, 2026",
+   "links": [
+    "https://cdn.borzamalta.com.mt/download/announcements/BOV619.pdf"
+   ]
+  },
+  {
+   "id": "maine-unemployment-2026-12",
+   "date": "2026-12-14",
+   "title": "Maine's jobless site is offline after suspicious activity",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you claim unemployment in Maine: the ReEmployME site has been offline since Dec 14 after what the state calls suspicious activity. The Bangor Daily News says to file weekly claims by phone, missed weeks can be filed, and payments restarted Dec 24.",
+   "if_not": "Nothing for you to do.",
+   "source": "Bangor Daily News, Dec 28, 2026",
+   "reported_by": "a Maine newspaper",
+   "links": [
+    "https://www.bangordailynews.com/2026/12/28/politics/state-politics/maine-restarts-unemployment-payments-after-cyberattack"
+   ]
+  },
+  {
+   "id": "bng-bank-payments-2026-12",
+   "date": "2026-12-28",
+   "title": "Dutch bank BNG's outage delayed town benefit payments",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you get benefits from a Dutch town: BNG Bank, which many towns use, took systems offline after a security incident, so some payments were delayed. NOS says towns like Oss are contacting residents, and Raalte says to tell companies you can't pay because of it.",
+   "if_not": "Nothing for you to do.",
+   "source": "NOS, Dec 28, 2026",
+   "links": [
+    "https://nos.nl/l/2645685"
+   ]
+  },
+  {
+   "id": "phoenix-contact-2026-12",
+   "date": "2026-12-26",
+   "title": "Phoenix Contact says data was stolen in a cyberattack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "A German maker of factory equipment, not your devices or accounts. Phoenix Contact says data was stolen and it shut down IT systems as a precaution. Nothing to update.",
+   "source": "Phoenix Contact newsroom, Dec 28, 2026; SecurityWeek, Dec 29, 2026",
+   "links": [
+    "https://www.phoenixcontact.com/en-gb/events-and-news/news/it-security-incident-at-phoenix-contact",
+    "https://securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack"
+   ]
+  },
+  {
+   "id": "le-temps-subscribers-2026-12",
+   "date": "2026-12-27",
+   "title": "Swiss paper Le Temps says reader details were taken",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have a Le Temps digital account: this was a hack on Dec 27. Le Temps says names, some email addresses and subscription types were taken, not passwords, postal addresses or bank details, and it has told those affected.",
+   "if_not": "Nothing for you to do.",
+   "source": "Le Temps, Dec 2026",
+   "links": [
+    "https://www.letemps.ch/en/cyber/cybersecurity/le-temps-has-also-been-hit-by-a-cyberattack"
+   ]
+  },
+  {
+   "id": "lausanne-city-2026-12",
+   "date": "2026-12-27",
+   "title": "Lausanne says personal data was stolen in a cyberattack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you live in or deal with the City of Lausanne: this was a hack. The city says personal data was stolen, its website and Vélobox bike lockers are offline, and affected people will be told. Emergency and utility services kept running.",
+   "if_not": "Nothing for you to do.",
+   "source": "Keystone-SDA via swissinfo.ch, Dec 30, 2026",
+   "reported_by": "a Swiss news agency",
+   "links": [
+    "https://www.swissinfo.ch/eng/various/city-of-lausanne-data-breach-confirmed-following-the-cyberattack/92614151"
+   ]
+  },
+  {
+   "id": "ri-courts-2026-12",
+   "date": "2026-12-27",
+   "title": "Rhode Island courts' website and e-filing are down",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have court business in Rhode Island: a cyberattack took down the courts' website, email, e-filing and public portal. Local news says to call the clerk's office, and that jurors will be contacted once the systems are back.",
+   "if_not": "Nothing for you to do.",
+   "source": "WJAR (turnto10), Dec 30, 2026; The Boston Globe, Dec 28, 2026",
+   "reported_by": "local news",
+   "links": [
+    "https://turnto10.com/news/local/jury-duty-in-rhode-island-counties-canceled-next-monday-tuesday-after-cyberattack-court-system-communication-december-30-2026",
+    "https://bostonglobe.com/2026/12/28/metro/rhode-island-judiciary-technology-outage-cyber-incident/"
+   ]
+  },
+  {
+   "id": "philadelphia-parking-2026-12",
+   "date": "2026-12-28",
+   "title": "Philadelphia parking ticket payments are down until Jan 4",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you owe a Philadelphia parking, red-light or speed camera ticket: online and phone payments are down after a cyber incident at the payment vendor. The parking authority says no late penalties will be added, no cars booted, and to keep your notice and pay once it's back.",
+   "if_not": "Nothing for you to do.",
+   "source": "PhillyVoice, Dec 28, 2026",
+   "reported_by": "a Philadelphia news site",
+   "links": [
+    "https://www.phillyvoice.com/ppa-payment-cyberattack-offline-parking-violations-duncan-solutions/"
+   ]
+  },
+  {
+   "id": "florida-fwc-licenses-2026-12",
+   "date": "2026-12-26",
+   "title": "Florida hunting and fishing license vendor was hacked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bought a Florida hunting or fishing license: this was a hack at the vendor behind Go Outdoors Florida, which serves many states. The FWC says some customer information was taken, not card details, and suggests watching your accounts and considering a credit freeze.",
+   "if_not": "Nothing for you to do.",
+   "source": "Florida Fish and Wildlife Conservation Commission, Dec 2026",
+   "links": [
+    "https://myfwc.com/news/dec-26-security-incident/"
+   ]
+  },
+  {
+   "id": "mount-alvernia-2026-12",
+   "date": "2026-12-24",
+   "title": "Singapore's Mount Alvernia Hospital had patient data accessed",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're a Mount Alvernia Hospital patient in Singapore: this was a hack. The hospital says about 12,300 patients' names, phone numbers, encrypted NRIC and birth dates may have been accessed, not medical or financial records. It says it never asks for passwords or 2FA codes.",
+   "if_not": "Nothing for you to do.",
+   "source": "Malay Mail (AsiaOne), Dec 29, 2026",
+   "reported_by": "Singapore and Malaysian news sites",
+   "links": [
+    "https://www.malaymail.com/news/singapore/2026/12/29/names-phone-numbers-and-birth-dates-12300-patients-potentially-affected-by-singapore-hospital-data-breach/248822"
+   ]
+  },
   {
    "id": "michelin-2027-01",
    "date": "2027-01-01",
@@ -681,11 +837,12 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you're a Saxo client in Italy, now or in the past: this was a hack at a supplier, Xchanging Italy. Saxo says files with names, tax codes, addresses and ID numbers were copied, but accounts and logins weren't touched. It says to check any unexpected request by contacting Saxo directly.",
+   "if_affected": "If you're a Saxo client in Italy, now or in the past: this was a hack at a supplier, Xchanging Italy. Reuters says about 30 Italian financial firms were hit, including Deutsche Bank's Italian unit and Eurizon. Saxo says files with names, tax codes, addresses and ID numbers were copied, but accounts and logins weren't touched. It says to check any unexpected request by contacting Saxo directly.",
    "if_not": "Nothing for you to do.",
-   "source": "Saxo SIM, customer notice, Dec 21, 2026",
+   "source": "Saxo SIM, customer notice, Dec 21, 2026; Reuters, Dec 30, 2026",
    "links": [
-    "https://www.home.saxo/it-it/legal/privacy-policy/notices"
+    "https://www.home.saxo/it-it/legal/privacy-policy/notices",
+    "https://live.euronext.com/en/financial-news/exclusive-cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say"
    ]
   },
   {
@@ -1259,11 +1416,11 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you bank with Bank of India: Indian news sites say the bank paused online transfers and adding new payees on Dec 24 after an attempted attack, and suspects a few customers' logins were exposed. It hasn't said when the services return.",
+   "if_affected": "If you bank with Bank of India: Bloomberg says the bank paused online transfers and adding new payees after an attempted attack, and told the stock exchange a few customers' logins may have been exposed. It hasn't said when the services return.",
    "if_not": "Nothing for you to do.",
-   "source": "The Week, Dec 25, 2026",
-   "reported_by": "Indian news sites",
+   "source": "Bloomberg via Insurance Journal, Dec 25, 2026; The Week, Dec 25, 2026",
    "links": [
+    "https://www.insurancejournal.com/news/international/2026/12/28/897128.htm",
     "https://www.theweek.in/news/biz-tech/2026/12/25/bank-of-india-cyber-incident-digital-banking-outage.html"
    ]
   },
@@ -1284,22 +1441,6 @@
    ]
   },
   {
-   "id": "indian-bank-2026-12",
-   "date": "2026-12-23",
-   "title": "Indian Bank shut online banking after bot traffic",
-   "kind": "hack",
-   "affects": [],
-   "verdict": "heads_up",
-   "reach": "maybe",
-   "if_affected": "If you bank with Indian Bank: an Indian news agency says the bank turned off internet banking for a time after a flood of malicious bot traffic, and it was back early Dec 23. Its IndSMART app kept working. The report doesn't say any data or money was taken.",
-   "if_not": "Nothing for you to do.",
-   "source": "IANS (via NewKerala), Dec 24, 2026",
-   "reported_by": "an Indian news agency",
-   "links": [
-    "https://www.newkerala.com/news/a/indian-bank-restores-internet-banking-services-after-bot-based-404.htm"
-   ]
-  },
-  {
    "id": "quickfetch-skimmer-2026-12",
    "date": "2026-12-23",
    "title": "Card-stealing code hit DigiCert's checkout and store scripts",
@@ -1312,22 +1453,6 @@
    "source": "BleepingComputer, Dec 23, 2026",
    "links": [
     "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
-   ]
-  },
-  {
-   "id": "yahoo-mail-outage-2026-12",
-   "date": "2026-12-24",
-   "title": "Yahoo Mail went down in Europe on Christmas Eve",
-   "kind": "outage",
-   "affects": [],
-   "verdict": "heads_up",
-   "reach": "maybe",
-   "if_affected": "If you use Yahoo Mail: this wasn't a hack. Yahoo told the Daily Mail a power cut at a data centre in Dublin knocked out Yahoo Mail for some users in Europe, and that service was recovering. Nothing to update.",
-   "if_not": "Nothing for you to do.",
-   "source": "Daily Mail (via NewsBreak), Dec 24, 2026",
-   "reported_by": "a UK newspaper",
-   "links": [
-    "https://www.newsbreak.com/daily-mail-560402/5089352619200-yahoo-outage-sees-millions-locked-out-of-their-emails-on-christmas-eve"
    ]
   },
   {
@@ -1570,11 +1695,12 @@
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you filed for unemployment in Kansas since July 2018: this was a hack. Kansas says an AI agent took data that may include Social Security and bank details. The governor's emergency order lets claims missed during the outage be backdated. Be wary of unexpected calls, texts or emails.",
+   "if_affected": "If you filed for unemployment in Kansas since July 2018: this was a hack. Kansas says an AI agent took data that may include Social Security and bank details. The governor's emergency order lets claims missed during the outage be backdated. WIBW says new claims can be filed by phone since Dec 28. Be wary of unexpected calls, texts or emails.",
    "if_not": "Nothing for you to do.",
-   "source": "Kansas Office of the Governor, Dec 21, 2026",
+   "source": "Kansas Office of the Governor, Dec 21, 2026; WIBW, Dec 28, 2026",
    "links": [
-    "https://www.governor.ks.gov/Home/Components/News/News/1192/56"
+    "https://www.governor.ks.gov/Home/Components/News/News/1192/56",
+    "https://www.wibw.com/2026/12/28/kansas-unemployment-services-return-stages-after-cyberattack/"
    ]
   },
   {
