@@ -160,6 +160,100 @@
  },
  "items": [
   {
+   "id": "ios27-d0wnp0ur-2027-01",
+   "date": "2027-01-02",
+   "title": "Hacked sites target iPhones not yet on iOS 27.3",
+   "kind": "hack",
+   "affects": [
+    "iphone",
+    "ipad"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "If your iPhone or iPad runs iOS 27.0 to 27.2.1: this is a hacking kit in use. The Hacker News says researchers found websites trying it through Safari, but haven't seen it steal data yet. Apple fixed the main flaw in iOS 27.3. Update in Settings › General › Software Update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Apple security notes for iOS 27.3, Dec 14, 2026; The Hacker News, Jan 2, 2027",
+   "links": [
+    "https://support.apple.com/en-us/150141",
+    "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+   ]
+  },
+  {
+   "id": "zapier-2026-12",
+   "date": "2026-12-31",
+   "title": "Zapier says a hacker looked up customer records",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use Zapier: this was a hack. Zapier says someone used a staff account from March to July 2026 to look up names, emails, scrambled passwords and Zap settings. It says to change any keys or passwords typed straight into a Zap step, and turn on two-step login.",
+   "if_not": "Nothing for you to do.",
+   "source": "Zapier security bulletin, Dec 31, 2026 (updated Jan 1, 2027)",
+   "links": [
+    "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool"
+   ]
+  },
+  {
+   "id": "claude-sift-titles-2027-01",
+   "date": "2027-01-01",
+   "title": "Anthropic says it sent Claude chat titles to a vendor",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use Claude: not a hack. Anthropic says it mistakenly sent chat titles, and sometimes app location, to its fraud-check vendor Sift from June 2024 to December 2026, but not full chats. It says to update the phone app to 1.260709 or later, and restart the desktop app.",
+   "if_not": "Nothing for you to do.",
+   "source": "Anthropic (Claude help center), Jan 1, 2027; The Hacker News, Jan 1, 2027",
+   "links": [
+    "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+    "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+   ]
+  },
+  {
+   "id": "princess-cruises-phish-2026-12",
+   "date": "2026-12-30",
+   "title": "Fake Princess Cruises emails use real booking details",
+   "kind": "scam",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've booked with Princess Cruises: fake \"payment incomplete\" emails with real booking details are reaching guests. Princess says it never calls, emails or texts demanding immediate payment. Don't use the email's button; Princess says to contact it through its own website or a number you know.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer (Princess Cruises statement), Dec 30, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+   ]
+  },
+  {
+   "id": "datadog-partners-2026-12",
+   "date": "2026-12-31",
+   "title": "Datadog says a leaked login exposed some partner accounts",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use Datadog at work as a partner or reseller: this was a hack. Reuters says Datadog told a small number of partners that a leaked staff login let someone reach some partner accounts. Datadog says it's fixed and other customers weren't affected. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters (via SRN News), Dec 31, 2026",
+   "links": [
+    "https://srnnews.com/hackers-breached-datadog-system-and-accessed-partner-data-the-information-reports/"
+   ]
+  },
+  {
+   "id": "canada-disruption-checklist-2026-12",
+   "date": "2026-12-15",
+   "title": "Canada says keep small bills and supplies for outages",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you live in Canada: this isn't a hack. Canada's cyber centre says to get ready for digital disruptions: keep a small amount of emergency cash in small bills, print your bank account details, and keep supplies for at least 72 hours. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Canadian Centre for Cyber Security, Digital disruption checklist, updated Dec 15, 2026",
+   "links": [
+    "https://cyber.gc.ca/en/guidance/digital-disruption-checklist"
+   ]
+  },
+  {
    "id": "bank-of-valletta-2026-12",
    "date": "2026-12-27",
    "title": "Bank of Valletta paused online banking after a breach",
