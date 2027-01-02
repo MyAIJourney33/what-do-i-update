@@ -220,6 +220,82 @@
    ]
   },
   {
+   "id": "mississippi-mdes-2026-12",
+   "date": "2026-12-14",
+   "title": "Mississippi's unemployment system is offline after an attack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you get unemployment in Mississippi: MDES took its system offline after a cyberattack and has no date for it to return. MDES says to file claims and weekly certifications by calling UI Support during business hours, and that your benefits won't be penalized.",
+   "if_not": "Nothing for you to do.",
+   "source": "Mississippi Department of Employment Security, update page (read Dec 29, 2026)",
+   "links": [
+    "https://www.mdes.ms.gov/important-update"
+   ]
+  },
+  {
+   "id": "mistral-vibe-2026-12",
+   "date": "2026-12-24",
+   "title": "Mistral says hackers got into some Vibe workspaces",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use Mistral's Vibe: this was a hack. Mistral says someone reached some Vibe cloud workspaces made Nov 3 and 4, which may have held code, uploaded files and session history. Mistral told affected customers to replace any passwords or keys kept there.",
+   "if_not": "Nothing for you to do.",
+   "source": "SecurityWeek, Dec 28, 2026",
+   "links": [
+    "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+   ]
+  },
+  {
+   "id": "bank-negara-malaysia-2026-12",
+   "date": "2026-12-20",
+   "title": "Malaysia's central bank warns of short banking disruptions",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank in Malaysia: this is a warning, not a reported hack. Bank Negara Malaysia says banks are adding safety steps against cyber threats that may briefly disrupt some digital services, and deposits are safe. It says to report suspicious transactions to your bank right away. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Bank Negara Malaysia, statement, Dec 20, 2026",
+   "links": [
+    "https://www.bnm.gov.my/news/ensuring-safe-and-reliable-access-to-financial-services/"
+   ]
+  },
+  {
+   "id": "connecticut-reemployct-2026-12",
+   "date": "2026-12-13",
+   "title": "Connecticut says a hack exposed 66,000 jobless filers' data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've filed for unemployment in Connecticut: this was a hack. The state says about 66,000 filers' personal and bank details were exposed, and they'll get a letter offering credit monitoring. ReEmployCT is still offline, but weekly certifications can be filed by phone. The state never handles claims by text.",
+   "if_not": "Nothing for you to do.",
+   "source": "Connecticut Department of Labor, ReEmployCT recovery page, updated Dec 24, 2026",
+   "links": [
+    "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery"
+   ]
+  },
+  {
+   "id": "georgia-unemployment-2026-12",
+   "date": "2026-12-18",
+   "title": "Georgia's jobless site was hacked and is back online",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you claim unemployment in Georgia: this was a hack of some claimants' details, and the state will mail anyone affected. The site is back. Georgia says to submit last week's payment request and verify with ID.me when asked. It never calls, texts or emails for passwords or codes.",
+   "if_not": "Nothing for you to do.",
+   "source": "Georgia Department of Labor, Dec 21, 2026; CBS News Atlanta, Dec 21, 2026",
+   "links": [
+    "https://dol.georgia.gov/blog-post/2026-12-21/unemployment-insurance-system-back-online",
+    "https://www.cbsnews.com/atlanta/news/georgias-unemployment-insurance-portals-remain-offline-as-officials-investigate-security-breach/"
+   ]
+  },
+  {
    "id": "vodafone-uk-2026-12",
    "date": "2026-12-27",
    "title": "Vodafone UK says a hack reached some customers' bank details",
@@ -275,21 +351,6 @@
    "source": "Reuters (via The Star), Dec 24, 2026",
    "links": [
     "https://www.thestar.com.my/news/world/2026/12/24/data-breach-at-south-korean-power-corp-leads-to-leak-of-classified-military-documents"
-   ]
-  },
-  {
-   "id": "mississippi-mdes-2026-12",
-   "date": "2026-12-14",
-   "title": "Mississippi's unemployment system is offline after an attack",
-   "kind": "hack",
-   "affects": [],
-   "verdict": "heads_up",
-   "reach": "maybe",
-   "if_affected": "If you get unemployment in Mississippi: MDES took its system offline after a cyberattack and has no date for it to return. MDES says to file claims and weekly certifications by calling UI Support during business hours, and that your benefits won't be penalized.",
-   "if_not": "Nothing for you to do.",
-   "source": "Mississippi Department of Employment Security, update page (read Dec 29, 2026)",
-   "links": [
-    "https://www.mdes.ms.gov/important-update"
    ]
   },
   {

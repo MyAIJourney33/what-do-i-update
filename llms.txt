@@ -4,15 +4,15 @@
 
 Alerts come from CISA's Known Exploited Vulnerabilities catalog (flaws used in real attacks), refreshed hourly. News items lead with the maker's or a government's own notice; items not yet confirmed by the company or an agency are labeled Unconfirmed. We never send download links.
 
-Data updated Dec 30, 2026.
+Data updated Jan 1, 2027.
 
 ## Current alerts
 
 - [Update your iPhone or iPad to 27.3.1](https://whatdoiupdate.com/alerts/update-your-iphone-or-ipad-to-27-3-1-cve-2026-145459.html): Do now: hackers are using this flaw. Affects iPhone, iPad. Added Dec 22, 2026.
-- [Install Windows' December update](https://whatdoiupdate.com/alerts/install-windows-december-update-cve-2026-145705.html): Do now: hackers are using this flaw. Affects Windows PC. Added Dec 16, 2026.
-- [Make sure Chrome is up to date](https://whatdoiupdate.com/alerts/make-sure-chrome-is-up-to-date-cve-2024-3157.html): Do now: hackers are using this flaw. Affects Chromebook, Chrome, Microsoft Edge, Brave, Opera or Vivaldi. Added Dec 16, 2026.
-- [Make sure your Apple devices are up to date](https://whatdoiupdate.com/alerts/make-sure-your-apple-devices-are-up-to-date-cve-2022-32793.html): Do now: hackers are using this flaw. Affects iPhone, iPad, Apple Watch, Apple TV, Mac. Added Dec 16, 2026.
-- [Make sure your Apple devices are up to date](https://whatdoiupdate.com/alerts/make-sure-your-apple-devices-are-up-to-date-cve-2022-26771.html): Do now: hackers are using this flaw. Affects iPhone, iPad, Apple Watch, Apple TV. Added Dec 16, 2026.
+- [Install Windows' December update](https://whatdoiupdate.com/alerts/install-windows-december-update-cve-2026-145705.html): Update this week: hackers are using this flaw. Affects Windows PC. Added Dec 16, 2026.
+- [Make sure Chrome is up to date](https://whatdoiupdate.com/alerts/make-sure-chrome-is-up-to-date-cve-2024-3157.html): Update this week: hackers are using this flaw. Affects Chromebook, Chrome, Microsoft Edge, Brave, Opera or Vivaldi. Added Dec 16, 2026.
+- [Make sure your Apple devices are up to date](https://whatdoiupdate.com/alerts/make-sure-your-apple-devices-are-up-to-date-cve-2022-32793.html): Update this week: hackers are using this flaw. Affects iPhone, iPad, Apple Watch, Apple TV, Mac. Added Dec 16, 2026.
+- [Make sure your Apple devices are up to date](https://whatdoiupdate.com/alerts/make-sure-your-apple-devices-are-up-to-date-cve-2022-26771.html): Update this week: hackers are using this flaw. Affects iPhone, iPad, Apple Watch, Apple TV. Added Dec 16, 2026.
 - [Install Windows' emergency update and restart](https://whatdoiupdate.com/alerts/install-windows-emergency-update-and-restart-cve-2026-105519.html): Update this week: hackers are using this flaw. Affects Windows PC. Added Dec 10, 2026.
 - [Update WhatsApp on Android](https://whatdoiupdate.com/alerts/update-whatsapp-on-android-cve-2026-23871.html): Update this week: hackers are using this flaw. Affects WhatsApp. Added Dec 9, 2026.
 - [Install Windows' December update](https://whatdoiupdate.com/alerts/install-windows-december-update-cve-2026-142748.html): Update this week: hackers are using this flaw. Affects Windows PC. Added Dec 9, 2026.
@@ -48,8 +48,8 @@ Data updated Dec 30, 2026.
 - [Spotify fixed a Christmas Eve playback problem](https://whatdoiupdate.com/news/spotify-outage-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
 - [Seoul National University Hospital says payment data leaked](https://whatdoiupdate.com/news/snuh-payment-vendor-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
 - [NHG Health hack exposed 1.1M Singapore residents' details](https://whatdoiupdate.com/news/nhg-health-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
+- [Mistral says hackers got into some Vibe workspaces](https://whatdoiupdate.com/news/mistral-vibe-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
 - [KEPCO says a hack leaked classified military files](https://whatdoiupdate.com/news/kepco-military-files-2026-12.html): Heads up. Not home devices. Dec 24, 2026.
-- [HelloFresh says hackers got some customer details](https://whatdoiupdate.com/news/hellofresh-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
@@ -58,11 +58,11 @@ Data updated Dec 30, 2026.
 - [ASUS router](https://whatdoiupdate.com/devices/router-asus.html): no urgent update
 - [Adobe Acrobat / Reader](https://whatdoiupdate.com/devices/adobe-reader.html): no urgent update
 - [Android phone (any brand)](https://whatdoiupdate.com/devices/android.html): update this week
-- [Apple TV](https://whatdoiupdate.com/devices/apple-tv.html): update now
-- [Apple Watch](https://whatdoiupdate.com/devices/apple-watch.html): update now
-- [Brave, Opera or Vivaldi](https://whatdoiupdate.com/devices/other-chromium.html): update now
-- [Chrome](https://whatdoiupdate.com/devices/chrome.html): update now
-- [Chromebook](https://whatdoiupdate.com/devices/chromebook.html): update now
+- [Apple TV](https://whatdoiupdate.com/devices/apple-tv.html): update this week
+- [Apple Watch](https://whatdoiupdate.com/devices/apple-watch.html): update this week
+- [Brave, Opera or Vivaldi](https://whatdoiupdate.com/devices/other-chromium.html): update this week
+- [Chrome](https://whatdoiupdate.com/devices/chrome.html): update this week
+- [Chromebook](https://whatdoiupdate.com/devices/chromebook.html): update this week
 - [D-Link camera or recorder](https://whatdoiupdate.com/devices/camera-dlink.html): no urgent update
 - [D-Link router](https://whatdoiupdate.com/devices/router-dlink.html): no urgent update
 - [Dahua camera or recorder](https://whatdoiupdate.com/devices/camera-dahua.html): no urgent update
@@ -72,10 +72,10 @@ Data updated Dec 30, 2026.
 - [Hikvision camera or recorder](https://whatdoiupdate.com/devices/camera-hikvision.html): no urgent update
 - [Home storage drive (Synology, QNAP)](https://whatdoiupdate.com/devices/nas.html): update this week
 - [Java](https://whatdoiupdate.com/devices/java.html): no urgent update
-- [Mac](https://whatdoiupdate.com/devices/mac.html): update now
-- [Microsoft Edge](https://whatdoiupdate.com/devices/edge.html): update now
+- [Mac](https://whatdoiupdate.com/devices/mac.html): update this week
+- [Microsoft Edge](https://whatdoiupdate.com/devices/edge.html): update this week
 - [Microsoft Office (Word, Excel, PowerPoint)](https://whatdoiupdate.com/devices/office.html): update this week
-- [Microsoft Surface](https://whatdoiupdate.com/devices/surface.html): update now
+- [Microsoft Surface](https://whatdoiupdate.com/devices/surface.html): update this week
 - [Motorola phone](https://whatdoiupdate.com/devices/motorola.html): update this week
 - [Netgear router](https://whatdoiupdate.com/devices/router-netgear.html): no urgent update
 - [Notepad++](https://whatdoiupdate.com/devices/notepad-plus.html): no urgent update
@@ -90,7 +90,7 @@ Data updated Dec 30, 2026.
 - [Ubiquiti (UniFi / AmpliFi)](https://whatdoiupdate.com/devices/router-ubiquiti.html): no urgent update
 - [WhatsApp](https://whatdoiupdate.com/devices/whatsapp.html): update this week
 - [WinRAR](https://whatdoiupdate.com/devices/winrar.html): no urgent update
-- [Windows PC](https://whatdoiupdate.com/devices/windows.html): update now
+- [Windows PC](https://whatdoiupdate.com/devices/windows.html): update this week
 - [Zyxel router or modem](https://whatdoiupdate.com/devices/router-zyxel.html): no urgent update
 - [iPad](https://whatdoiupdate.com/devices/ipad.html): update now
 - [iPhone](https://whatdoiupdate.com/devices/iphone.html): update now
