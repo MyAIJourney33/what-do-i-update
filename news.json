@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "plain": {
   "CVE-2026-145459": {
    "title": "Update your iPhone or iPad to 27.3.1",
@@ -159,6 +159,82 @@
   }
  },
  "items": [
+  {
+   "id": "minnesota-revenue-site-2026-12",
+   "date": "2026-12-28",
+   "title": "Minnesota's tax agency says its website was breached",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you sent a form through the Minnesota Department of Revenue's website: this was a hack. The department says outsiders may have reached form submissions, about 300 of them with a Social Security number. It will contact affected people in the coming weeks and warns not to put personal details in its web forms.",
+   "if_not": "Nothing for you to do.",
+   "source": "Minnesota Department of Revenue, news release, Dec 28, 2026",
+   "links": [
+    "https://revenue.state.mn.us/press-release/2026-12-28/minnesota-department-revenue-discovers-unauthorized-access-public-website"
+   ]
+  },
+  {
+   "id": "wyoming-cyber-emergency-2026-12",
+   "date": "2026-12-28",
+   "title": "Wyoming declared a cyber emergency as state sites stay down",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use Wyoming state websites: this was a hack. The governor declared a cyber emergency on Dec 28, and many state sites are still offline or limited. The state says it is still checking whether personal data was reached and will contact affected people. It warns of calls, texts or emails claiming to be the state.",
+   "if_not": "Nothing for you to do.",
+   "source": "Wyoming Department of Enterprise Technology Services, Dec 30, 2026; BleepingComputer, Dec 29, 2026",
+   "links": [
+    "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update",
+    "https://bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks"
+   ]
+  },
+  {
+   "id": "matilda-hospital-hk-2026-12",
+   "date": "2026-12-27",
+   "title": "Hong Kong's Matilda hospital had patient data accessed",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're a patient of Matilda and War Memorial Hospital in Hong Kong: this was a hack. Hong Kong's Department of Health says some patients' names, ID card numbers and phone numbers on the hospital's website were accessed on Dec 27, and the hospital says it told affected patients. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Hong Kong Department of Health, press release, Dec 29, 2026",
+   "links": [
+    "https://www.info.gov.hk/gia/general/202612/29/P2026122900521.htm"
+   ]
+  },
+  {
+   "id": "oscar-health-2026-12",
+   "date": "2026-12-23",
+   "title": "Oscar Health says member data was taken",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have Oscar health insurance: this was a hack. Oscar says outsiders copied member details that can include Social Security numbers and health information, and it's mailing letters with free identity monitoring. It says to check your benefit statements for services you don't recognize and call Oscar if something looks off.",
+   "if_not": "Nothing for you to do.",
+   "source": "Oscar Health, data security notice, updated Dec 23, 2026",
+   "links": [
+    "https://www.hioscar.com/datasecuritynotice"
+   ]
+  },
+  {
+   "id": "saxo-xchanging-italy-2026-12",
+   "date": "2026-12-21",
+   "title": "Italian broker Saxo says a supplier hack exposed client data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're a Saxo client in Italy, now or in the past: this was a hack at a supplier, Xchanging Italy. Saxo says files with names, tax codes, addresses and ID numbers were copied, but accounts and logins weren't touched. It says to check any unexpected request by contacting Saxo directly.",
+   "if_not": "Nothing for you to do.",
+   "source": "Saxo SIM, customer notice, Dec 21, 2026",
+   "links": [
+    "https://www.home.saxo/it-it/legal/privacy-policy/notices"
+   ]
+  },
   {
    "id": "baylor-scott-white-2026-12",
    "date": "2026-12-30",
@@ -1107,21 +1183,6 @@
    "source": "The Hacker News, Dec 23, 2026",
    "links": [
     "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
-   ]
-  },
-  {
-   "id": "apple-safepay-claim-2026-12",
-   "date": "2026-12-22",
-   "title": "Ransomware gang claims it stole Apple design files",
-   "kind": "hack",
-   "affects": [],
-   "verdict": "heads_up",
-   "if_affected": "",
-   "if_not": "A gang's claim about Apple's internal engineering files, not your devices or Apple account. Apple hasn't commented, and the claim isn't confirmed. Nothing to update.",
-   "source": "Escudo Digital, Dec 22, 2026",
-   "reported_by": "a tech news site",
-   "links": [
-    "https://escudodigital.com/en/cybersecurity/ransomware-gang-claims-apple-data-breach-alleging-theft-of-confidential-blueprints-and-thousands-of-internal-records.html"
    ]
   },
   {
