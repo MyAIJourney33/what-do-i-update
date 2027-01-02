@@ -44,12 +44,12 @@ Data updated Jan 1, 2027.
 - [Spotify fixed a Christmas Eve playback problem](https://whatdoiupdate.com/news/spotify-outage-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
 - [Seoul National University Hospital says payment data leaked](https://whatdoiupdate.com/news/snuh-payment-vendor-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
 - [NHG Health hack exposed 1.1M Singapore residents' details](https://whatdoiupdate.com/news/nhg-health-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
+- [Mistral says hackers got into some Vibe workspaces](https://whatdoiupdate.com/news/mistral-vibe-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
 - [KEPCO says a hack leaked classified military files](https://whatdoiupdate.com/news/kepco-military-files-2026-12.html): Heads up. Not home devices. Dec 24, 2026.
 - [HelloFresh says hackers got some customer details](https://whatdoiupdate.com/news/hellofresh-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
 - [France paused online fine payments after a hack claim](https://whatdoiupdate.com/news/france-fines-site-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
 - [Greece's DIAS payment system says some personal data leaked](https://whatdoiupdate.com/news/dias-greece-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
 - [Hackers hit over 50 Chinese payment firms, Reuters says](https://whatdoiupdate.com/news/china-payment-firms-2026-12.html): Heads up. Not home devices. Dec 24, 2026.
-- [Bank of India paused online transfers after an attack](https://whatdoiupdate.com/news/bank-of-india-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 

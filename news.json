@@ -160,6 +160,36 @@
  },
  "items": [
   {
+   "id": "mistral-vibe-2026-12",
+   "date": "2026-12-24",
+   "title": "Mistral says hackers got into some Vibe workspaces",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use Mistral's Vibe: this was a hack. Mistral says someone reached some Vibe cloud workspaces made Nov 3 and 4, which may have held code, uploaded files and session history. Mistral told affected customers to replace any passwords or keys kept there.",
+   "if_not": "Nothing for you to do.",
+   "source": "SecurityWeek, Dec 28, 2026",
+   "links": [
+    "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+   ]
+  },
+  {
+   "id": "bank-negara-malaysia-2026-12",
+   "date": "2026-12-20",
+   "title": "Malaysia's central bank warns of short banking disruptions",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank in Malaysia: this is a warning, not a reported hack. Bank Negara Malaysia says banks are adding safety steps against cyber threats that may briefly disrupt some digital services, and deposits are safe. It says to report suspicious transactions to your bank right away. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Bank Negara Malaysia, statement, Dec 20, 2026",
+   "links": [
+    "https://www.bnm.gov.my/news/ensuring-safe-and-reliable-access-to-financial-services/"
+   ]
+  },
+  {
    "id": "connecticut-reemployct-2026-12",
    "date": "2026-12-13",
    "title": "Connecticut says a hack exposed 66,000 jobless filers' data",
