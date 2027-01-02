@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "plain": {
   "CVE-2026-145459": {
    "title": "Update your iPhone or iPad to 27.3.1",
@@ -159,6 +159,76 @@
   }
  },
  "items": [
+  {
+   "id": "apple-tls-tool-2027-01",
+   "date": "2027-01-01",
+   "title": "Free tools can now snoop on un-updated Apple devices",
+   "kind": "fix",
+   "affects": [
+    "iphone",
+    "ipad",
+    "mac",
+    "apple-watch",
+    "apple-tv"
+   ],
+   "verdict": "heads_up",
+   "if_affected": "Not a hack. Apple's Dec 21 updates fixed a flaw that could let someone on your network read your secure web traffic. The Hacker News says free tools that do this are now public. Install the latest update on each Apple device: iOS 27.3.1, or 18.7.13 on older iPhones.",
+   "if_not": "Nothing for you to do.",
+   "source": "Apple security notes, Dec 21, 2026; The Hacker News, Jan 1, 2027",
+   "links": [
+    "https://support.apple.com/en-us/150281",
+    "https://support.apple.com/en-us/150283",
+    "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+   ]
+  },
+  {
+   "id": "virginia-emergency-2026-12",
+   "date": "2026-12-31",
+   "title": "Virginia declared a state of emergency over cyberattacks",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you live in Virginia: this follows a series of recent hacks on state agencies. Governor Spanberger declared a state of emergency on Dec 31 and called up National Guard cyber teams. Her office hasn't said which services were hit or given any steps for residents.",
+   "if_not": "Nothing for you to do.",
+   "source": "Office of the Governor of Virginia, Dec 31, 2026 (Executive Order 27)",
+   "links": [
+    "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html",
+    "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf"
+   ]
+  },
+  {
+   "id": "cse-italy-banks-2026-12",
+   "date": "2026-12-31",
+   "title": "Over 200 Italian banks' online banking is off until Jan 4",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank in Italy with a bank that uses CSE, like Banca Generali or Banca Popolare Pugliese: not a new hack. Reuters says CSE switched off online banking from Dec 31 at 6 PM until Jan 4 at 7 AM Italian time for extra maintenance, after a cyberattack over Christmas.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters, Dec 31, 2026",
+   "links": [
+    "https://wtbx.com/2026/12/31/italian-banking-it-provider-cse-to-suspend-online-services/"
+   ]
+  },
+  {
+   "id": "woolworths-stores-2026-12",
+   "date": "2026-12-31",
+   "title": "Woolworths says online shopping returns by end of January",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you shop with Woolworths in Australia or New Zealand: this follows the hack. On Dec 31 Woolworths said online shopping in Australia should be back before the end of January. You can already browse products and prices on its website, and some deliveries run through Milkrun and DoorDash. It earlier said credit cards weren't accessed and warned of scam messages using its name. Australia's government advises passkeys, multi-factor sign-in and updating software.",
+   "if_not": "Nothing for you to do.",
+   "source": "Woolworths Group ASX update, Dec 31, 2026; Woolworths Group CEO update, Dec 16, 2026; Prime Minister of Australia, press conference with the Australian Signals Directorate, Dec 22, 2026",
+   "links": [
+    "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-31-dec-update-on-Woolworths-Group-cyber-incidents.html",
+    "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-Woolworths-Group-provides-further-update-on-criminal-cyber-incidents.html",
+    "https://www.pm.gov.au/media/press-conference-sydney-42"
+   ]
+  },
   {
    "id": "france-titres-2026-12",
    "date": "2026-12-31",
@@ -2394,23 +2464,6 @@
    "links": [
     "https://nextsupport.getmailbird.com/hc/en-us/articles/45749954894359-Security-notice-Mailbird-Next-for-Windows-4-38-2",
     "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
-   ]
-  },
-  {
-   "id": "woolworths-stores-2026-12",
-   "date": "2026-12-16",
-   "title": "Woolworths online shopping won't return until the new year",
-   "kind": "hack",
-   "affects": [],
-   "verdict": "heads_up",
-   "reach": "maybe",
-   "if_affected": "If you shop with Woolworths in Australia or New Zealand: this follows the hack. Woolworths says online shopping returns in stages in the new year; some products can be delivered through DoorDash meanwhile. Stores are open with some gaps. It says credit cards weren't accessed and warns of scam messages using its name. Australia's government blames offshore criminals after money, not a foreign government, and advises passkeys, multi-factor sign-in and updating software.",
-   "if_not": "Nothing for you to do.",
-   "source": "Woolworths Group CEO update, Dec 16, 2026; Prime Minister of Australia, press conference with the Australian Signals Directorate, Dec 22, 2026; BleepingComputer, Dec 15, 2026",
-   "links": [
-    "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-Woolworths-Group-provides-further-update-on-criminal-cyber-incidents.html",
-    "https://www.pm.gov.au/media/press-conference-sydney-42",
-    "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
    ]
   },
   {
@@ -5360,22 +5413,6 @@
     "https://source.android.com/docs/security/bulletin/2026/2026-11-01"
    ],
    "kind": "fix"
-  },
-  {
-   "id": "jaxa-2026-11",
-   "date": "2026-11-01",
-   "date_label": "November 2026",
-   "title": "Japan's space agency JAXA says hackers saw user data",
-   "kind": "hack",
-   "affects": [],
-   "verdict": "heads_up",
-   "reach": "maybe",
-   "if_affected": "If you have an account with JAXA, Japan's space agency: this was a hack. JAXA said late last month an attack reached satellite data and user information. Nothing to update.",
-   "if_not": "Nothing for you to do.",
-   "source": "Reuters, Dec 7, 2026",
-   "links": [
-    "https://www.internazionale.it/ultime-notizie-reuters/2026/12/07/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans"
-   ]
   }
  ]
 }

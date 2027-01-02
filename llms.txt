@@ -25,8 +25,12 @@ Data updated Jan 1, 2027.
 
 ## News
 
+- [Free tools can now snoop on un-updated Apple devices](https://whatdoiupdate.com/news/apple-tls-tool-2027-01.html): Heads up. Affects: iPhone, iPad, Mac, Apple Watch, Apple TV. Jan 1, 2027.
+- [Woolworths says online shopping returns by end of January](https://whatdoiupdate.com/news/woolworths-stores-2026-12.html): Heads up. Might affect you. Dec 31, 2026.
+- [Virginia declared a state of emergency over cyberattacks](https://whatdoiupdate.com/news/virginia-emergency-2026-12.html): Heads up. Might affect you. Dec 31, 2026.
 - [Leaked Vail Resorts data includes 8.9M guest emails](https://whatdoiupdate.com/news/vail-resorts-2026-12.html): Heads up. Might affect you. Dec 31, 2026.
 - [France shut its ID and passport site after a data breach](https://whatdoiupdate.com/news/france-titres-2026-12.html): Heads up. Might affect you. Dec 31, 2026.
+- [Over 200 Italian banks' online banking is off until Jan 4](https://whatdoiupdate.com/news/cse-italy-banks-2026-12.html): Heads up. Might affect you. Dec 31, 2026.
 - [Zoho says hackers copied customer contact records](https://whatdoiupdate.com/news/zoho-2026-12.html): Heads up. Might affect you. Dec 30, 2026.
 - [France's lower house website went down in attacks](https://whatdoiupdate.com/news/france-national-assembly-2026-12.html): Heads up. Not home devices. Dec 30, 2026.
 - [Baylor Scott & White hack exposed nearly 8 million Texans](https://whatdoiupdate.com/news/baylor-scott-white-2026-12.html): Heads up. Might affect you. Dec 30, 2026.
@@ -46,10 +50,6 @@ Data updated Jan 1, 2027.
 - [Blackboard went offline worldwide after a security incident](https://whatdoiupdate.com/news/blackboard-offline-2026-12.html): Heads up. Might affect you. Dec 26, 2026.
 - [Greek bank Snappi says 20,737 customers' data may be exposed](https://whatdoiupdate.com/news/snappi-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
 - [PointClickCare took nursing home records offline](https://whatdoiupdate.com/news/pointclickcare-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
-- [Italy's Nexi says hackers stole card payment data](https://whatdoiupdate.com/news/nexi-card-data-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
-- [Japan's My Number Portal hack may have hit 300,000 people](https://whatdoiupdate.com/news/mynaportal-japan-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
-- [South Korea's customs site hack hit 860,000 travelers](https://whatdoiupdate.com/news/korea-customs-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
-- [Japan Post Bank says its overseas transfer site was hacked](https://whatdoiupdate.com/news/japan-post-bank-remittance-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
