@@ -160,6 +160,38 @@
  },
  "items": [
   {
+   "id": "baylor-scott-white-2026-12",
+   "date": "2026-12-30",
+   "title": "Baylor Scott & White hack exposed nearly 8 million Texans",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If Baylor Scott & White Health has your information: it told Texas someone got into its systems Nov 7 to 11 and took names, addresses, birth dates and Social Security numbers. It's mailing letters with free credit monitoring and says to check statements from your doctors and insurer.",
+   "if_not": "Nothing for you to do.",
+   "source": "Texas Attorney General breach reports, Dec 30, 2026; CBS News Texas, Dec 30, 2026",
+   "links": [
+    "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage",
+    "https://www.cbsnews.com/texas/news/baylor-scott-white-data-breach-12-30-2026/"
+   ]
+  },
+  {
+   "id": "citrix-cem-2026-12",
+   "date": "2026-12-28",
+   "title": "Citrix says hackers copied data from its work-phone service",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If your employer manages your work phone with Citrix Endpoint Management: this was a hack on Dec 24. Citrix says names, emails, phone numbers and device locations may be exposed. It tells companies to reset keys and passwords, and to warn staff about phishing that uses their name or number.",
+   "if_not": "Nothing for you to do.",
+   "source": "Citrix security update, Dec 28, 2026; BleepingComputer, Dec 29, 2026",
+   "links": [
+    "https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/",
+    "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+   ]
+  },
+  {
    "id": "papercut-ngmf-2026-12",
    "date": "2026-12-29",
    "title": "PaperCut fixed print server flaws hackers are using",
