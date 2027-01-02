@@ -4,7 +4,7 @@
 
 Alerts come from CISA's Known Exploited Vulnerabilities catalog (flaws used in real attacks), refreshed hourly. News items lead with the maker's or a government's own notice; items not yet confirmed by the company or an agency are labeled Unconfirmed. We never send download links.
 
-Data updated Dec 31, 2026.
+Data updated Jan 1, 2027.
 
 ## Current alerts
 
@@ -25,8 +25,14 @@ Data updated Dec 31, 2026.
 
 ## News
 
+- [Baylor Scott & White hack exposed nearly 8 million Texans](https://whatdoiupdate.com/news/baylor-scott-white-2026-12.html): Heads up. Might affect you. Dec 30, 2026.
+- [PaperCut fixed print server flaws hackers are using](https://whatdoiupdate.com/news/papercut-ngmf-2026-12.html): Heads up. Might affect you. Dec 29, 2026.
+- [Google says a hacker copied code from two Gemini models](https://whatdoiupdate.com/news/google-gemini-code-2026-12.html): Heads up. Not home devices. Dec 29, 2026.
 - [Wyoming declared a cyber emergency as state sites stay down](https://whatdoiupdate.com/news/wyoming-cyber-emergency-2026-12.html): Heads up. Might affect you. Dec 28, 2026.
+- [Nature and Springer sites went offline after a cyber incident](https://whatdoiupdate.com/news/springer-nature-2026-12.html): Heads up. Might affect you. Dec 28, 2026.
 - [Minnesota's tax agency says its website was breached](https://whatdoiupdate.com/news/minnesota-revenue-site-2026-12.html): Heads up. Might affect you. Dec 28, 2026.
+- [HaloPSA help desk servers are under attack](https://whatdoiupdate.com/news/halopsa-halo2shell-2026-12.html): Heads up. Might affect you. Dec 28, 2026.
+- [Citrix says hackers copied data from its work-phone service](https://whatdoiupdate.com/news/citrix-cem-2026-12.html): Heads up. Might affect you. Dec 28, 2026.
 - [Vodafone UK says a hack reached some customers' bank details](https://whatdoiupdate.com/news/vodafone-uk-2026-12.html): Heads up. Might affect you. Dec 27, 2026.
 - [Hong Kong's Matilda hospital had patient data accessed](https://whatdoiupdate.com/news/matilda-hospital-hk-2026-12.html): Heads up. Might affect you. Dec 27, 2026.
 - [Telstra mobile data went down in NSW and the ACT](https://whatdoiupdate.com/news/telstra-data-outage-2026-12.html): Heads up. Might affect you. Dec 26, 2026.
@@ -44,12 +50,6 @@ Data updated Dec 31, 2026.
 - [Yahoo Mail went down in Europe on Christmas Eve](https://whatdoiupdate.com/news/yahoo-mail-outage-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
 - [University of Arizona paused NetID sign-in after an incident](https://whatdoiupdate.com/news/university-of-arizona-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
 - [Supré shoppers' card details stolen in a website hack](https://whatdoiupdate.com/news/supre-skimming-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
-- [Spotify fixed a Christmas Eve playback problem](https://whatdoiupdate.com/news/spotify-outage-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
-- [Seoul National University Hospital says payment data leaked](https://whatdoiupdate.com/news/snuh-payment-vendor-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
-- [NHG Health hack exposed 1.1M Singapore residents' details](https://whatdoiupdate.com/news/nhg-health-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
-- [KEPCO says a hack leaked classified military files](https://whatdoiupdate.com/news/kepco-military-files-2026-12.html): Heads up. Not home devices. Dec 24, 2026.
-- [HelloFresh says hackers got some customer details](https://whatdoiupdate.com/news/hellofresh-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
-- [France paused online fine payments after a hack claim](https://whatdoiupdate.com/news/france-fines-site-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
