@@ -26,15 +26,20 @@ Data updated Jan 1, 2027.
 ## News
 
 - [Mizuho paused online banking from Jan 1 to 3](https://whatdoiupdate.com/news/mizuho-online-pause-2027-01.html): Heads up. Might affect you. Jan 1, 2027.
+- [Michelin says a cyber incident hit some of its systems](https://whatdoiupdate.com/news/michelin-2027-01.html): Heads up. Might affect you. Jan 1, 2027.
 - [Virginia declared a state of emergency over cyberattacks](https://whatdoiupdate.com/news/virginia-emergency-2026-12.html): Heads up. Might affect you. Dec 31, 2026.
 - [Foxit says hackers got into its Admin Console](https://whatdoiupdate.com/news/foxit-admin-console-2026-12.html): Heads up. Might affect you. Dec 31, 2026.
 - [TSB's app and online banking went down for hours](https://whatdoiupdate.com/news/tsb-outage-2026-12.html): Heads up. Might affect you. Dec 30, 2026.
 - [RS Group took its shopping sites offline after a hack](https://whatdoiupdate.com/news/rs-group-2026-12.html): Heads up. Might affect you. Dec 30, 2026.
+- [New Caledonia's government says personal data was copied](https://whatdoiupdate.com/news/new-caledonia-gov-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 30, 2026.
+- [French gyms Neoness and Keepcool report a data leak](https://whatdoiupdate.com/news/neoness-keepcool-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 30, 2026.
 - [Jio Payments Bank reports a hack at a vendor](https://whatdoiupdate.com/news/jio-payments-bank-2026-12.html): Heads up. Might affect you. Dec 30, 2026.
 - [ezTaxReturn says hackers got into its systems](https://whatdoiupdate.com/news/eztaxreturn-2026-12.html): Heads up. Might affect you. Dec 30, 2026.
+- [Crypto network Bittensor lost about $39 million in a hack](https://whatdoiupdate.com/news/bittensor-tao-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 30, 2026.
 - [Basecamp and HEY maker says account details leaked](https://whatdoiupdate.com/news/37signals-2026-12.html): Heads up. Might affect you. Dec 30, 2026.
 - [Slovakia's government office was hit by a cyberattack](https://whatdoiupdate.com/news/slovak-gov-office-2026-12.html): Heads up. Not home devices. Dec 29, 2026.
 - [Solar maker Fronius says ransomware hit its systems](https://whatdoiupdate.com/news/fronius-2026-12.html): Heads up. Might affect you. Dec 29, 2026.
+- [Town utility bill payments went offline after a vendor hack](https://whatdoiupdate.com/news/caselle-utility-billing-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 29, 2026.
 - [Vodafone UK says a hack reached some customers' bank details](https://whatdoiupdate.com/news/vodafone-uk-2026-12.html): Heads up. Might affect you. Dec 27, 2026.
 - [Telstra mobile data went down in NSW and the ACT](https://whatdoiupdate.com/news/telstra-data-outage-2026-12.html): Heads up. Might affect you. Dec 26, 2026.
 - [Rogers says a hack hit some internet and TV customers](https://whatdoiupdate.com/news/rogers-eastern-canada-2026-12.html): Heads up. Might affect you. Dec 26, 2026.
@@ -45,11 +50,6 @@ Data updated Jan 1, 2027.
 - [Japan's My Number Portal hack may have hit 300,000 people](https://whatdoiupdate.com/news/mynaportal-japan-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
 - [South Korea's customs site hack hit 860,000 travelers](https://whatdoiupdate.com/news/korea-customs-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
 - [Japan Post Bank says its overseas transfer site was hacked](https://whatdoiupdate.com/news/japan-post-bank-remittance-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
-- [Coinbase says a bug let someone take company cash](https://whatdoiupdate.com/news/coinbase-deposit-bug-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
-- [Backdoor found in a Linux tool on Ubuntu 26.10](https://whatdoiupdate.com/news/anacron-backdoor-2026-12.html): Heads up. Might affect you. Dec 25, 2026.
-- [ZeroTier says hackers got into its systems](https://whatdoiupdate.com/news/zerotier-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
-- [Yahoo Mail went down in Europe on Christmas Eve](https://whatdoiupdate.com/news/yahoo-mail-outage-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 24, 2026.
-- [University of Arizona paused NetID sign-in after an incident](https://whatdoiupdate.com/news/university-of-arizona-2026-12.html): Heads up. Might affect you. Dec 24, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
