@@ -160,6 +160,283 @@
  },
  "items": [
   {
+   "id": "michelin-2027-01",
+   "date": "2027-01-01",
+   "title": "Michelin says a cyber incident hit some of its systems",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you buy from or work with Michelin: Michelin says a cybersecurity incident hit part of its systems and that its protective steps may disrupt some services. It hasn't said whether customer data was affected. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Michelin press release (GlobeNewswire), Jan 1, 2027",
+   "links": [
+    "https://www.globenewswire.com/news-release/2027/01/01/3429004/0/en/michelin-information-concerning-a-cybersecurity-incident.html"
+   ]
+  },
+  {
+   "id": "mizuho-online-pause-2027-01",
+   "date": "2027-01-01",
+   "title": "Mizuho paused online banking from Jan 1 to 3",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank with Mizuho in Japan: this isn't a hack. Mizuho paused internet banking, its app and phone banking from 2 am Jan 1 to 8 am Jan 3, Japan time, as a precaution, and says it found no unauthorized access. For urgent transfers, it asks customers to use an ATM.",
+   "if_not": "Nothing for you to do.",
+   "source": "Mizuho Bank, New Year service notice, Dec 29, 2026",
+   "links": [
+    "https://www.mizuhobank.co.jp/oshirase/nenmatsu2026.html"
+   ]
+  },
+  {
+   "id": "foxit-admin-console-2026-12",
+   "date": "2026-12-31",
+   "title": "Foxit says hackers got into its Admin Console",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If your workplace uses Foxit Admin Console: this was a hack. Foxit says attackers reached some customers' sign-in settings and keys. It tells admins to delete the Foxit directory sync secret and check sign-ins, even with no sign of trouble. Foxit lists no steps for its PDF apps.",
+   "if_not": "Nothing for you to do.",
+   "source": "Foxit security advisory, Dec 31, 2026",
+   "links": [
+    "https://www.foxit.com/support/security-advisories/"
+   ]
+  },
+  {
+   "id": "virginia-emergency-2026-12",
+   "date": "2026-12-31",
+   "title": "Virginia declared a state of emergency over cyberattacks",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you live in Virginia: this follows a series of hacks on state agencies. Governor Spanberger declared a state of emergency on Dec 31. Social Services says some of its online services are still down, CommonHelp works again, and January TANF benefits go out one day late.",
+   "if_not": "Nothing for you to do.",
+   "source": "Office of the Governor of Virginia, Dec 31, 2026 (Executive Order 27); Virginia Department of Social Services notice, Jan 1, 2027",
+   "links": [
+    "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html",
+    "https://dss.virginia.gov/newsroom/all-news/press-release/2026/",
+    "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf"
+   ]
+  },
+  {
+   "id": "bittensor-tao-2026-12",
+   "date": "2026-12-30",
+   "title": "Crypto network Bittensor lost about $39 million in a hack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you hold TAO on Bittensor: this was a hack. Its co-founder says attackers used a flaw in a third-party tool to take about $39 million in TAO, and pledged to repay affected users in TAO. The network paused while it was fixed. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Cointelegraph, Dec 30, 2026",
+   "reported_by": "a crypto news site",
+   "links": [
+    "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack"
+   ]
+  },
+  {
+   "id": "new-caledonia-gov-2026-12",
+   "date": "2026-12-30",
+   "title": "New Caledonia's government says personal data was copied",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use New Caledonia government services: this was a hack, Dec 24 to 27. The government says documents and personal data on its online tools, including NC Connect, were viewed or copied. It asks NC Connect users to change their password through the official site and watch for scams.",
+   "if_not": "Nothing for you to do.",
+   "source": "Les Nouvelles Calédoniennes (government statement), Dec 30, 2026",
+   "reported_by": "a local newspaper",
+   "links": [
+    "https://www.lnc.nc/article/le-gouvernement-vise-par-une-cyberattaque-des-donnees-personnelles-piratees"
+   ]
+  },
+  {
+   "id": "neoness-keepcool-2026-12",
+   "date": "2026-12-30",
+   "title": "French gyms Neoness and Keepcool report a data leak",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're a Neoness or Keepcool gym member in France: this was a hack. Clubic says the gyms told members that names, contact details, bank details (IBAN) and ID document numbers were taken, but not health data. Neither has said how many members were hit. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Clubic (Neoness and Keepcool notices to members), Dec 30, 2026",
+   "reported_by": "a French tech news site",
+   "links": [
+    "https://www.clubic.com/actualite-646219-cyberattaque-neoness-gravement-compromise-avec-la-fuite-d-informations-bancaires-et-de-pieces-d-identite.html"
+   ]
+  },
+  {
+   "id": "eztaxreturn-2026-12",
+   "date": "2026-12-30",
+   "title": "ezTaxReturn says hackers got into its systems",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you filed taxes with ezTaxReturn: this was a hack. SecurityWeek says state filings list about 2.6 million people, with names, Social Security numbers and W-2 details. ezTaxReturn says it contained it and will contact people whose information was involved. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "SecurityWeek (ezTaxReturn statement), Dec 30, 2026",
+   "links": [
+    "https://securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people"
+   ]
+  },
+  {
+   "id": "37signals-2026-12",
+   "date": "2026-12-30",
+   "title": "Basecamp and HEY maker says account details leaked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use Basecamp, HEY or Fizzy: this was a leak. 37signals says a key left in public code exposed details of about 76,000 accounts, like names, emails and some billing details, but no passwords or full card numbers. It says you don't need to change anything, but watch for fake emails.",
+   "if_not": "Nothing for you to do.",
+   "source": "37signals notice, Dec 30, 2026",
+   "links": [
+    "https://37signals.com/notice/2026-12-30"
+   ]
+  },
+  {
+   "id": "tsb-outage-2026-12",
+   "date": "2026-12-30",
+   "title": "TSB's app and online banking went down for hours",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank with TSB in the UK: TSB called it an operational issue, not a hack. Its app and online banking were down on the morning of Dec 30 and came back around midday, a TSB spokesperson told ITV News. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "ITV News (TSB statement), Dec 30, 2026",
+   "links": [
+    "https://www.itv.com/news/2027-12-30/tsb-web-and-mobile-banking-services-restored-after-outage"
+   ]
+  },
+  {
+   "id": "rs-group-2026-12",
+   "date": "2026-12-30",
+   "title": "RS Group took its shopping sites offline after a hack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you buy parts from RS (RS Components) in Europe, Africa, the Middle East or Asia Pacific: Reuters says RS Group had a cyber security incident and took its shopping sites offline as a precaution. They're back, with other services returning over the coming weeks. It hasn't said whether customer data was taken.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters (RS Group statement), Dec 30, 2026",
+   "links": [
+    "https://live.euronext.com/en/financial-news/uk-industrial-supplier-rs-group-expects-profit-sales-hit-after-cyber-security"
+   ]
+  },
+  {
+   "id": "jio-payments-bank-2026-12",
+   "date": "2026-12-30",
+   "title": "Jio Payments Bank reports a hack at a vendor",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank with Jio Payments Bank in India: this was a hack of a vendor's system, found Dec 19 and shut down within 32 minutes, Jio Financial told Reuters. It says there's no material impact and hasn't said whether customers were affected. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters (Jio Financial Services statement), Dec 30, 2026",
+   "links": [
+    "https://www.thestar.com.my/tech/tech-news/2026/12/30/india039s-jio-financial-services-reports-cyber-incident-at-payments-bank-unit-"
+   ]
+  },
+  {
+   "id": "caselle-utility-billing-2026-12",
+   "date": "2026-12-29",
+   "title": "Town utility bill payments went offline after a vendor hack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If your town bills water or utilities through Caselle: the vendor had a hack. Woodstock, Illinois says names, account numbers, addresses and billing history may be exposed, not full card or bank numbers. It says you can pay by mail or in person while online payments are down.",
+   "if_not": "Nothing for you to do.",
+   "source": "Northwest Herald (City of Woodstock release), Dec 29, 2026",
+   "reported_by": "local news",
+   "links": [
+    "https://www.shawlocal.com/northwest-herald/2026/12/29/woodstock-utility-customer-data-exposed-in-caselle-cybersecurity-incident/"
+   ]
+  },
+  {
+   "id": "fronius-2026-12",
+   "date": "2026-12-29",
+   "title": "Solar maker Fronius says ransomware hit its systems",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have Fronius solar gear: this was a hack of the company, which it says was contained quickly. Fronius says its products and central services keep working and no customer data is affected so far. It says customers don't need to do anything right now.",
+   "if_not": "Nothing for you to do.",
+   "source": "Fronius cybersecurity notice, Dec 29, 2026",
+   "links": [
+    "https://www.fronius.com/en/cybersecurity/ongoing-containment-efforts-following-a-limited-ransomware-attack"
+   ]
+  },
+  {
+   "id": "slovak-gov-office-2026-12",
+   "date": "2026-12-29",
+   "title": "Slovakia's government office was hit by a cyberattack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "Slovakia's government office, not your devices or accounts. Reuters says the office shut some systems as a precaution and basic services for citizens kept running. Nothing to update.",
+   "source": "Reuters, Dec 29, 2026",
+   "links": [
+    "https://www.thestar.com.my/tech/tech-news/2026/12/30/slovak-government-office-hit-by-cyberattack-basic-services-unaffected"
+   ]
+  },
+  {
+   "id": "a2a-outage-2026-12",
+   "date": "2026-12-24",
+   "title": "Italy's A2A took its site and app offline after an attack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're an A2A energy customer in Italy: A2A says an attempted cyberattack made its website, customer area and MyA2A app unavailable from Dec 24. It hasn't said whether customer data was taken or when they'll be back. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Cybersecurity360 (A2A customer notice), Dec 25, 2026",
+   "reported_by": "an Italian cybersecurity news site",
+   "links": [
+    "https://www.cybersecurity360.it/nuove-minacce/attacco-ad-a2a-a-natale-chiariamo-le-conseguenze/"
+   ]
+  },
+  {
+   "id": "unieuro-club-2026-12",
+   "date": "2026-12-23",
+   "title": "Unieuro says hackers took loyalty members' details",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're in Unieuro Club in Italy: Unieuro's email to members says a Dec 15 to 17 attack took names, birth dates, card numbers and points balances, but not passwords. It has told Italy's privacy regulator. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "TuttoTech (Unieuro's email to members), Dec 23, 2026",
+   "reported_by": "an Italian tech news site",
+   "links": [
+    "https://www.tuttotech.net/news/2026/12/23/unieuro-club-violato-dettagli.html"
+   ]
+  },
+  {
+   "id": "dhl-data-access-2026-12",
+   "date": "2026-12-10",
+   "title": "DHL says hackers took some business customer data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If your business ships with DHL: this was a hack. DHL says two staff accounts were used to download internal files, including limited business customer and employee data. It says private customers' data isn't affected and services are normal. DHL says it will never ask for your password.",
+   "if_not": "Nothing for you to do.",
+   "source": "DHL Group statement, Dec 10, 2026",
+   "links": [
+    "https://www.dhl.com/us-en/home/important-information/2026/statement-regarding-an-unauthorized-third-party-data-access.html"
+   ]
+  },
+  {
    "id": "apple-tls-tool-2027-01",
    "date": "2027-01-01",
    "title": "Free tools can now snoop on un-updated Apple devices",
@@ -179,22 +456,6 @@
     "https://support.apple.com/en-us/150281",
     "https://support.apple.com/en-us/150283",
     "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
-   ]
-  },
-  {
-   "id": "virginia-emergency-2026-12",
-   "date": "2026-12-31",
-   "title": "Virginia declared a state of emergency over cyberattacks",
-   "kind": "hack",
-   "affects": [],
-   "verdict": "heads_up",
-   "reach": "maybe",
-   "if_affected": "If you live in Virginia: this follows a series of recent hacks on state agencies. Governor Spanberger declared a state of emergency on Dec 31 and called up National Guard cyber teams. Her office hasn't said which services were hit or given any steps for residents.",
-   "if_not": "Nothing for you to do.",
-   "source": "Office of the Governor of Virginia, Dec 31, 2026 (Executive Order 27)",
-   "links": [
-    "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html",
-    "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf"
    ]
   },
   {
