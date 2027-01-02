@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-30",
  "plain": {
   "CVE-2026-145459": {
    "title": "Update your iPhone or iPad to 27.3.1",
@@ -159,6 +159,81 @@
   }
  },
  "items": [
+  {
+   "id": "papercut-ngmf-2026-12",
+   "date": "2026-12-29",
+   "title": "PaperCut fixed print server flaws hackers are using",
+   "kind": "fix",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If your workplace or school runs PaperCut NG or MF print servers: PaperCut says attackers are breaking into servers reachable from the internet. The fix is version 26.0.8 or 25.0.15. PaperCut says to block internet access to these servers until updated; version 24 and older get no fix.",
+   "if_not": "Nothing for you to do.",
+   "source": "PaperCut security bulletin, Dec 29, 2026; BleepingComputer, Dec 24, 2026",
+   "links": [
+    "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+    "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+   ]
+  },
+  {
+   "id": "google-gemini-code-2026-12",
+   "date": "2026-12-29",
+   "title": "Google says a hacker copied code from two Gemini models",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "A Google test system, not your account. Google told the SEC an attacker used an employee's login to copy code from two Gemini AI models on Dec 24 and 25, and it sees no sign customer or user data was reached. Nothing to update.",
+   "source": "Alphabet SEC filing (8-K Item 1.05), Dec 29, 2026",
+   "links": [
+    "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+   ]
+  },
+  {
+   "id": "springer-nature-2026-12",
+   "date": "2026-12-28",
+   "title": "Nature and Springer sites went offline after a cyber incident",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you read or publish with Nature, Springer Nature Link or BioMed Central: this was a cyber incident found Dec 24. Springer Nature took the sites offline, says it has no evidence research records were affected, and plans to restore access in phases. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 28, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+   ]
+  },
+  {
+   "id": "halopsa-halo2shell-2026-12",
+   "date": "2026-12-28",
+   "title": "HaloPSA help desk servers are under attack",
+   "kind": "fix",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If your workplace's IT team runs its own HaloPSA server: hackers are using a newly published flaw to take over unpatched servers. Halo patched the copies it hosts and found no sign they were breached. Halo says to take unpatched self-hosted servers offline and install its fix.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 28, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+   ]
+  },
+  {
+   "id": "mississippi-mdes-2026-12",
+   "date": "2026-12-14",
+   "title": "Mississippi's unemployment system is offline after an attack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you get unemployment in Mississippi: MDES took its system offline after a cyberattack and has no date for it to return. MDES says to file claims and weekly certifications by calling UI Support during business hours, and that your benefits won't be penalized.",
+   "if_not": "Nothing for you to do.",
+   "source": "Mississippi Department of Employment Security, update page (read Dec 29, 2026)",
+   "links": [
+    "https://www.mdes.ms.gov/important-update"
+   ]
+  },
   {
    "id": "mistral-vibe-2026-12",
    "date": "2026-12-24",
@@ -5086,23 +5161,6 @@
    "links": [
     "https://www.internazionale.it/ultime-notizie-reuters/2026/12/07/cyberattacks-hamper-asia-inc-from-factory-floors-to-ipo-plans"
    ]
-  },
-  {
-   "id": "binance-2026-10",
-   "date": "2026-10-29",
-   "title": "$6.3 billion stolen from Binance",
-   "affects": [
-    "crypto-exchange"
-   ],
-   "verdict": "heads_up",
-   "if_affected": "If you use Binance: the exchange says it refilled affected wallets. Ignore messages offering refunds or asking you to \"verify\" your account.",
-   "if_not": "Nothing for you to do.",
-   "source": "FBI cyber alert, Nov 2026; TRM Labs, Oct 30, 2026",
-   "links": [
-    "https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack",
-    "https://www.trmlabs.com/resources/blog/north-korea-steals-usd-6-36-billion-from-binance-in-the-largest-hack-in-history"
-   ],
-   "kind": "hack"
   }
  ]
 }
