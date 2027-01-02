@@ -198,6 +198,21 @@
    ]
   },
   {
+   "id": "cse-italy-banks-2026-12",
+   "date": "2026-12-31",
+   "title": "Over 200 Italian banks' online banking is off until Jan 4",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank in Italy with a bank that uses CSE, like Banca Generali or Banca Popolare Pugliese: not a new hack. Reuters says CSE switched off online banking from Dec 31 at 6 PM until Jan 4 at 7 AM Italian time for extra maintenance, after a cyberattack over Christmas.",
+   "if_not": "Nothing for you to do.",
+   "source": "Reuters, Dec 31, 2026",
+   "links": [
+    "https://wtbx.com/2026/12/31/italian-banking-it-provider-cse-to-suspend-online-services/"
+   ]
+  },
+  {
    "id": "woolworths-stores-2026-12",
    "date": "2026-12-31",
    "title": "Woolworths says online shopping returns by end of January",
@@ -1801,6 +1816,22 @@
    "links": [
     "https://announcements.asx.com.au/asxpdf/20261216/pdf/077x5sg0mn48qj.pdf",
     "https://www.insurancejournal.com/news/international/2026/12/16/896067.htm"
+   ]
+  },
+  {
+   "id": "cdiscount-2026-12",
+   "date": "2026-12-16",
+   "title": "Cdiscount says some shoppers' details were captured",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you shop on Cdiscount in France: Cdiscount says details a small share of customers typed on its site may have been captured by an outsider. Ouest-France reports names, birth dates, addresses and passwords may have been taken; Cdiscount says bank details weren't. It has already reset passwords. If you used your Cdiscount password anywhere else, change it there.",
+   "if_not": "Nothing for you to do.",
+   "source": "Ouest-France, Dec 16, 2026",
+   "reported_by": "French news",
+   "links": [
+    "https://www.ouest-france.fr/societe/cyberattaque/le-site-de-commerce-en-ligne-cdiscount-victime-dune-cyberattaque-les-donnees-bancaires-des-clients-nont-pas-ete-compromises-aa7ea89e-f943-11f1-bc35-f5b0b2963f67"
    ]
   },
   {
