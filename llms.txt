@@ -25,18 +25,23 @@ Data updated Jan 2, 2027.
 
 ## News
 
+- [Hacked sites target iPhones not yet on iOS 27.3](https://whatdoiupdate.com/news/ios27-d0wnp0ur-2027-01.html): Heads up. Affects: iPhone, iPad. Jan 2, 2027.
 - [Mizuho paused online banking from Jan 1 to 3](https://whatdoiupdate.com/news/mizuho-online-pause-2027-01.html): Heads up. Might affect you. Jan 1, 2027.
 - [Michelin says a cyber incident hit some of its systems](https://whatdoiupdate.com/news/michelin-2027-01.html): Heads up. Might affect you. Jan 1, 2027.
+- [Anthropic says it sent Claude chat titles to a vendor](https://whatdoiupdate.com/news/claude-sift-titles-2027-01.html): Heads up. Might affect you. Jan 1, 2027.
 - [Free tools can now snoop on un-updated Apple devices](https://whatdoiupdate.com/news/apple-tls-tool-2027-01.html): Heads up. Affects: iPhone, iPad, Mac, Apple Watch, Apple TV. Jan 1, 2027.
+- [Zapier says a hacker looked up customer records](https://whatdoiupdate.com/news/zapier-2026-12.html): Heads up. Might affect you. Dec 31, 2026.
 - [Woolworths says online shopping returns by end of January](https://whatdoiupdate.com/news/woolworths-stores-2026-12.html): Heads up. Might affect you. Dec 31, 2026.
 - [Virginia declared a state of emergency over cyberattacks](https://whatdoiupdate.com/news/virginia-emergency-2026-12.html): Heads up. Might affect you. Dec 31, 2026.
 - [Leaked Vail Resorts data includes 8.9M guest emails](https://whatdoiupdate.com/news/vail-resorts-2026-12.html): Heads up. Might affect you. Dec 31, 2026.
 - [France shut its ID and passport site after a data breach](https://whatdoiupdate.com/news/france-titres-2026-12.html): Heads up. Might affect you. Dec 31, 2026.
 - [Foxit says hackers got into its Admin Console](https://whatdoiupdate.com/news/foxit-admin-console-2026-12.html): Heads up. Might affect you. Dec 31, 2026.
+- [Datadog says a leaked login exposed some partner accounts](https://whatdoiupdate.com/news/datadog-partners-2026-12.html): Heads up. Might affect you. Dec 31, 2026.
 - [Over 200 Italian banks' online banking is off until Jan 4](https://whatdoiupdate.com/news/cse-italy-banks-2026-12.html): Heads up. Might affect you. Dec 31, 2026.
 - [Zoho says hackers copied customer contact records](https://whatdoiupdate.com/news/zoho-2026-12.html): Heads up. Might affect you. Dec 30, 2026.
 - [TSB's app and online banking went down for hours](https://whatdoiupdate.com/news/tsb-outage-2026-12.html): Heads up. Might affect you. Dec 30, 2026.
 - [RS Group took its shopping sites offline after a hack](https://whatdoiupdate.com/news/rs-group-2026-12.html): Heads up. Might affect you. Dec 30, 2026.
+- [Fake Princess Cruises emails use real booking details](https://whatdoiupdate.com/news/princess-cruises-phish-2026-12.html): Heads up. Might affect you. Dec 30, 2026.
 - [New Caledonia's government says personal data was copied](https://whatdoiupdate.com/news/new-caledonia-gov-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 30, 2026.
 - [French gyms Neoness and Keepcool report a data leak](https://whatdoiupdate.com/news/neoness-keepcool-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 30, 2026.
 - [Jio Payments Bank reports a hack at a vendor](https://whatdoiupdate.com/news/jio-payments-bank-2026-12.html): Heads up. Might affect you. Dec 30, 2026.
@@ -45,11 +50,6 @@ Data updated Jan 2, 2027.
 - [Crypto network Bittensor lost about $39 million in a hack](https://whatdoiupdate.com/news/bittensor-tao-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 30, 2026.
 - [Baylor Scott & White hack exposed nearly 8 million Texans](https://whatdoiupdate.com/news/baylor-scott-white-2026-12.html): Heads up. Might affect you. Dec 30, 2026.
 - [Basecamp and HEY maker says account details leaked](https://whatdoiupdate.com/news/37signals-2026-12.html): Heads up. Might affect you. Dec 30, 2026.
-- [Slovakia's government office was hit by a cyberattack](https://whatdoiupdate.com/news/slovak-gov-office-2026-12.html): Heads up. Not home devices. Dec 29, 2026.
-- [PaperCut fixed print server flaws hackers are using](https://whatdoiupdate.com/news/papercut-ngmf-2026-12.html): Heads up. Might affect you. Dec 29, 2026.
-- [Google says a hacker copied code from two Gemini models](https://whatdoiupdate.com/news/google-gemini-code-2026-12.html): Heads up. Not home devices. Dec 29, 2026.
-- [Solar maker Fronius says ransomware hit its systems](https://whatdoiupdate.com/news/fronius-2026-12.html): Heads up. Might affect you. Dec 29, 2026.
-- [Town utility bill payments went offline after a vendor hack](https://whatdoiupdate.com/news/caselle-utility-billing-2026-12.html): Heads up (unconfirmed). Might affect you. Dec 29, 2026.
 
 ## Do I need to update? (one page per device, checked daily)
 
