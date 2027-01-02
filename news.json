@@ -230,6 +230,372 @@
    ]
   },
   {
+   "id": "france-titres-2026-12",
+   "date": "2026-12-31",
+   "title": "France shut its ID and passport site after a data breach",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use France Titres (ANTS) for an ID, passport or licence: this was a hack. The Interior Ministry says personal data from the site appears compromised and took it offline. No action is needed, it says, but be wary of texts, calls or emails claiming to be France Titres.",
+   "if_not": "Nothing for you to do.",
+   "source": "French Interior Ministry, press release, Dec 31, 2026",
+   "links": [
+    "https://www.interieur.gouv.fr/actualites/communiques-de-presse/france-titres-suspension-temporaire-du-site-des-services-en-ligne-a-suite-dun-incident-de-securite"
+   ]
+  },
+  {
+   "id": "vail-resorts-2026-12",
+   "date": "2026-12-31",
+   "title": "Leaked Vail Resorts data includes 8.9M guest emails",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have an Epic Pass or a Vail Resorts account: this was a hack. BleepingComputer says the leaked data includes names, contact details, birth dates, pass purchases and partial card details, with 8.9 million emails. Vail told staff it contained the intrusion. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 31, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+   ]
+  },
+  {
+   "id": "france-national-assembly-2026-12",
+   "date": "2026-12-30",
+   "title": "France's lower house website went down in attacks",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "France's parliament website, not your devices or accounts. Reuters says it was still down on Dec 30 amid a wave of cyberattacks on French sites. Nothing to update.",
+   "source": "Reuters, Dec 30, 2026",
+   "links": [
+    "https://wsau.com/2026/12/30/france-facing-wave-of-cyberattacks-of-unprecedented-intensity-pm-lecornu-says/"
+   ]
+  },
+  {
+   "id": "zoho-2026-12",
+   "date": "2026-12-30",
+   "title": "Zoho says hackers copied customer contact records",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If your business uses Zoho: this was a hack of two staff accounts. Zoho says contact details, invoices and contracts from its sales and support records were copied, not data in your Zoho apps, passwords or card numbers. It says to check any payment request, especially new bank details.",
+   "if_not": "Nothing for you to do.",
+   "source": "Zoho, security notice, Dec 30, 2026; BleepingComputer, Dec 31, 2026",
+   "links": [
+    "https://www.zoho.com/blog/general/security-notice.html",
+    "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+   ]
+  },
+  {
+   "id": "booster-nz-2026-12",
+   "date": "2026-12-27",
+   "title": "KiwiSaver provider Booster says customer data was taken",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're a Booster KiwiSaver or super member in New Zealand: this was a hack. Booster says old records like names, addresses, IRD numbers and balances were accessed, not logins or money. It has contacted those affected and says to be wary of messages about your account.",
+   "if_not": "Nothing for you to do.",
+   "source": "Booster, customer notice, Dec 28, 2026 (updated Dec 31)",
+   "links": [
+    "https://www.booster.co.nz/blog/our-data-security-incident-what-happened-and-what-you-can-do"
+   ]
+  },
+  {
+   "id": "singapore-pools-2026-12",
+   "date": "2026-12-26",
+   "title": "Singapore Pools says a hack exposed 494,000 customers",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have a Singapore Pools account: this was a hack of its sign-up checks. It says names, ID numbers, addresses and birth dates of about 494,000 people were exposed, not betting accounts or balances. It's notifying people by email or text, with no links, and never asks for codes.",
+   "if_not": "Nothing for you to do.",
+   "source": "Singapore Pools, statement, Dec 29, 2026 (updated Dec 31); Anadolu Agency, Dec 29, 2026",
+   "links": [
+    "https://www.singaporepools.com.sg/en/pr/Pages/Cybersecurity2026.aspx",
+    "https://aa.com.tr/en/asia-pacific/cyberattack-compromises-data-of-494-000-customers-at-singapore-lottery-operator/4174719"
+   ]
+  },
+  {
+   "id": "france-cadastre-2026-12",
+   "date": "2026-12-24",
+   "title": "France's online land registry was hacked",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've used France's online land registry (cadastre) site: this was a hack. France's public finances agency says an intruder got in overnight Dec 23 and accessed land parcel data, so it shut the site Dec 24. It says personal tax accounts weren't affected and it will notify affected users.",
+   "if_not": "Nothing for you to do.",
+   "source": "French Ministry of Economy and Finance, DGFiP press release, Dec 28, 2026; Reuters, Dec 30, 2026",
+   "links": [
+    "https://presse.economie.gouv.fr/acces-illegitimes-au-service-de-consultation-du-plan-cadastral-de-la-direction-generale-des-finances-publiques/",
+    "https://wsau.com/2026/12/30/france-facing-wave-of-cyberattacks-of-unprecedented-intensity-pm-lecornu-says/"
+   ]
+  },
+  {
+   "id": "maybank-singapore-2026-12",
+   "date": "2026-12-24",
+   "title": "Maybank Singapore paused web banking after a hack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank with Maybank in Singapore: this was a hack. Maybank says about 1,160 customers saw unauthorised activity, web banking is suspended, and it will reimburse unauthorised transfers. Its app still works with lower limits. It says never share your passwords, PINs or one-time codes with anyone.",
+   "if_not": "Nothing for you to do.",
+   "source": "Maybank Singapore, customer notice, Dec 27, 2026",
+   "links": [
+    "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page"
+   ]
+  },
+  {
+   "id": "minnesota-revenue-site-2026-12",
+   "date": "2026-12-28",
+   "title": "Minnesota's tax agency says its website was breached",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you sent a form through the Minnesota Department of Revenue's website: this was a hack. The department says outsiders may have reached form submissions, about 300 of them with a Social Security number. It will contact affected people in the coming weeks and warns not to put personal details in its web forms.",
+   "if_not": "Nothing for you to do.",
+   "source": "Minnesota Department of Revenue, news release, Dec 28, 2026",
+   "links": [
+    "https://revenue.state.mn.us/press-release/2026-12-28/minnesota-department-revenue-discovers-unauthorized-access-public-website"
+   ]
+  },
+  {
+   "id": "wyoming-cyber-emergency-2026-12",
+   "date": "2026-12-28",
+   "title": "Wyoming declared a cyber emergency as state sites stay down",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use Wyoming state websites: this was a hack. The governor declared a cyber emergency on Dec 28, and many state sites are still offline or limited. The state says it is still checking whether personal data was reached and will contact affected people. It warns of calls, texts or emails claiming to be the state.",
+   "if_not": "Nothing for you to do.",
+   "source": "Wyoming Department of Enterprise Technology Services, Dec 30, 2026; BleepingComputer, Dec 29, 2026",
+   "links": [
+    "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update",
+    "https://bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks"
+   ]
+  },
+  {
+   "id": "matilda-hospital-hk-2026-12",
+   "date": "2026-12-27",
+   "title": "Hong Kong's Matilda hospital had patient data accessed",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're a patient of Matilda and War Memorial Hospital in Hong Kong: this was a hack. Hong Kong's Department of Health says some patients' names, ID card numbers and phone numbers on the hospital's website were accessed on Dec 27, and the hospital says it told affected patients. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Hong Kong Department of Health, press release, Dec 29, 2026",
+   "links": [
+    "https://www.info.gov.hk/gia/general/202612/29/P2026122900521.htm"
+   ]
+  },
+  {
+   "id": "oscar-health-2026-12",
+   "date": "2026-12-23",
+   "title": "Oscar Health says member data was taken",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you have Oscar health insurance: this was a hack. Oscar says outsiders copied member details that can include Social Security numbers and health information, and it's mailing letters with free identity monitoring. It says to check your benefit statements for services you don't recognize and call Oscar if something looks off.",
+   "if_not": "Nothing for you to do.",
+   "source": "Oscar Health, data security notice, updated Dec 23, 2026",
+   "links": [
+    "https://www.hioscar.com/datasecuritynotice"
+   ]
+  },
+  {
+   "id": "saxo-xchanging-italy-2026-12",
+   "date": "2026-12-21",
+   "title": "Italian broker Saxo says a supplier hack exposed client data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you're a Saxo client in Italy, now or in the past: this was a hack at a supplier, Xchanging Italy. Saxo says files with names, tax codes, addresses and ID numbers were copied, but accounts and logins weren't touched. It says to check any unexpected request by contacting Saxo directly.",
+   "if_not": "Nothing for you to do.",
+   "source": "Saxo SIM, customer notice, Dec 21, 2026",
+   "links": [
+    "https://www.home.saxo/it-it/legal/privacy-policy/notices"
+   ]
+  },
+  {
+   "id": "baylor-scott-white-2026-12",
+   "date": "2026-12-30",
+   "title": "Baylor Scott & White hack exposed nearly 8 million Texans",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If Baylor Scott & White Health has your information: it told Texas someone got into its systems Nov 7 to 11 and took names, addresses, birth dates and Social Security numbers. It's mailing letters with free credit monitoring and says to check statements from your doctors and insurer.",
+   "if_not": "Nothing for you to do.",
+   "source": "Texas Attorney General breach reports, Dec 30, 2026; CBS News Texas, Dec 30, 2026",
+   "links": [
+    "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage",
+    "https://www.cbsnews.com/texas/news/baylor-scott-white-data-breach-12-30-2026/"
+   ]
+  },
+  {
+   "id": "citrix-cem-2026-12",
+   "date": "2026-12-28",
+   "title": "Citrix says hackers copied data from its work-phone service",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If your employer manages your work phone with Citrix Endpoint Management: this was a hack on Dec 24. Citrix says names, emails, phone numbers and device locations may be exposed. It tells companies to reset keys and passwords, and to warn staff about phishing that uses their name or number.",
+   "if_not": "Nothing for you to do.",
+   "source": "Citrix security update, Dec 28, 2026; BleepingComputer, Dec 29, 2026",
+   "links": [
+    "https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/",
+    "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+   ]
+  },
+  {
+   "id": "papercut-ngmf-2026-12",
+   "date": "2026-12-29",
+   "title": "PaperCut fixed print server flaws hackers are using",
+   "kind": "fix",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If your workplace or school runs PaperCut NG or MF print servers: PaperCut says attackers are breaking into servers reachable from the internet. The fix is version 26.0.8 or 25.0.15. PaperCut says to block internet access to these servers until updated; version 24 and older get no fix.",
+   "if_not": "Nothing for you to do.",
+   "source": "PaperCut security bulletin, Dec 29, 2026; BleepingComputer, Dec 24, 2026",
+   "links": [
+    "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+    "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+   ]
+  },
+  {
+   "id": "google-gemini-code-2026-12",
+   "date": "2026-12-29",
+   "title": "Google says a hacker copied code from two Gemini models",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "if_affected": "",
+   "if_not": "A Google test system, not your account. Google told the SEC an attacker used an employee's login to copy code from two Gemini AI models on Dec 24 and 25, and it sees no sign customer or user data was reached. Nothing to update.",
+   "source": "Alphabet SEC filing (8-K Item 1.05), Dec 29, 2026",
+   "links": [
+    "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+   ]
+  },
+  {
+   "id": "springer-nature-2026-12",
+   "date": "2026-12-28",
+   "title": "Nature and Springer sites went offline after a cyber incident",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you read or publish with Nature, Springer Nature Link or BioMed Central: this was a cyber incident found Dec 24. Springer Nature took the sites offline, says it has no evidence research records were affected, and plans to restore access in phases. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 28, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+   ]
+  },
+  {
+   "id": "halopsa-halo2shell-2026-12",
+   "date": "2026-12-28",
+   "title": "HaloPSA help desk servers are under attack",
+   "kind": "fix",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If your workplace's IT team runs its own HaloPSA server: hackers are using a newly published flaw to take over unpatched servers. Halo patched the copies it hosts and found no sign they were breached. Halo says to take unpatched self-hosted servers offline and install its fix.",
+   "if_not": "Nothing for you to do.",
+   "source": "BleepingComputer, Dec 28, 2026",
+   "links": [
+    "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+   ]
+  },
+  {
+   "id": "mississippi-mdes-2026-12",
+   "date": "2026-12-14",
+   "title": "Mississippi's unemployment system is offline after an attack",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you get unemployment in Mississippi: MDES took its system offline after a cyberattack and has no date for it to return. MDES says to file claims and weekly certifications by calling UI Support during business hours, and that your benefits won't be penalized.",
+   "if_not": "Nothing for you to do.",
+   "source": "Mississippi Department of Employment Security, update page (read Dec 29, 2026)",
+   "links": [
+    "https://www.mdes.ms.gov/important-update"
+   ]
+  },
+  {
+   "id": "mistral-vibe-2026-12",
+   "date": "2026-12-24",
+   "title": "Mistral says hackers got into some Vibe workspaces",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you use Mistral's Vibe: this was a hack. Mistral says someone reached some Vibe cloud workspaces made Nov 3 and 4, which may have held code, uploaded files and session history. Mistral told affected customers to replace any passwords or keys kept there.",
+   "if_not": "Nothing for you to do.",
+   "source": "SecurityWeek, Dec 28, 2026",
+   "links": [
+    "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+   ]
+  },
+  {
+   "id": "bank-negara-malaysia-2026-12",
+   "date": "2026-12-20",
+   "title": "Malaysia's central bank warns of short banking disruptions",
+   "kind": "outage",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you bank in Malaysia: this is a warning, not a reported hack. Bank Negara Malaysia says banks are adding safety steps against cyber threats that may briefly disrupt some digital services, and deposits are safe. It says to report suspicious transactions to your bank right away. Nothing to update.",
+   "if_not": "Nothing for you to do.",
+   "source": "Bank Negara Malaysia, statement, Dec 20, 2026",
+   "links": [
+    "https://www.bnm.gov.my/news/ensuring-safe-and-reliable-access-to-financial-services/"
+   ]
+  },
+  {
+   "id": "connecticut-reemployct-2026-12",
+   "date": "2026-12-13",
+   "title": "Connecticut says a hack exposed 66,000 jobless filers' data",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you've filed for unemployment in Connecticut: this was a hack. The state says about 66,000 filers' personal and bank details were exposed, and they'll get a letter offering credit monitoring. ReEmployCT is still offline, but weekly certifications can be filed by phone. The state never handles claims by text.",
+   "if_not": "Nothing for you to do.",
+   "source": "Connecticut Department of Labor, ReEmployCT recovery page, updated Dec 24, 2026",
+   "links": [
+    "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery"
+   ]
+  },
+  {
+   "id": "georgia-unemployment-2026-12",
+   "date": "2026-12-18",
+   "title": "Georgia's jobless site was hacked and is back online",
+   "kind": "hack",
+   "affects": [],
+   "verdict": "heads_up",
+   "reach": "maybe",
+   "if_affected": "If you claim unemployment in Georgia: this was a hack of some claimants' details, and the state will mail anyone affected. The site is back. Georgia says to submit last week's payment request and verify with ID.me when asked. It never calls, texts or emails for passwords or codes.",
+   "if_not": "Nothing for you to do.",
+   "source": "Georgia Department of Labor, Dec 21, 2026; CBS News Atlanta, Dec 21, 2026",
+   "links": [
+    "https://dol.georgia.gov/blog-post/2026-12-21/unemployment-insurance-system-back-online",
+    "https://www.cbsnews.com/atlanta/news/georgias-unemployment-insurance-portals-remain-offline-as-officials-investigate-security-breach/"
+   ]
+  },
+  {
    "id": "vodafone-uk-2026-12",
    "date": "2026-12-27",
    "title": "Vodafone UK says a hack reached some customers' bank details",
@@ -643,16 +1009,16 @@
   {
    "id": "france-fines-site-2026-12",
    "date": "2026-12-24",
-   "title": "France paused online fine payments after a hack claim",
+   "title": "France reopened online fine payments after a pause",
    "kind": "hack",
    "affects": [],
    "verdict": "heads_up",
    "reach": "maybe",
-   "if_affected": "If you pay French traffic fines online: France paused online fine payments on Dec 24 after a hack claim. The Interior Ministry says nothing shows its fine agency was breached and no personal data is involved. It also confirmed a break-in at fewer than 20 staff accounts.",
+   "if_affected": "If you pay French traffic or parking fines online: payments reopened on Dec 30 after a pause on Dec 24 over a suspected leak. The Interior Ministry says no personal data was compromised, and anyone whose deadline fell during the pause gets 12 extra days.",
    "if_not": "Nothing for you to do.",
-   "source": "RFI with AFP (via Yahoo Actualités), Dec 24, 2026",
-   "reported_by": "French radio RFI and AFP",
+   "source": "French Interior Ministry, press release, Dec 30, 2026; RFI with AFP (via Yahoo Actualités), Dec 24, 2026",
    "links": [
+    "https://www.interieur.gouv.fr/actualites/communiques-de-presse/reouverture-des-services-de-telepaiement-des-amendes-et-des-forfais-de-post-stationnement",
     "https://fr.news.yahoo.com/france-syst%C3%A8me-messagerie-minist%C3%A8re-lint%C3%A9rieur-223718476.html"
    ]
   },
